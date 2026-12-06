@@ -1,0 +1,12 @@
+title: Optimización numérica, metaheurística y combinatoria
+description: Trabajo académico - Universidad Nacional de Colombia
+theme: jekyll-theme-cayman
+markdown: kramdown
+
+kramdown:
+  math_engine: mathjax
+
+exclude:
+  - .venv
+  - .venv_respaldo
+  - requirements.txt
