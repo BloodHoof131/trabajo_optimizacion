@@ -29,23 +29,43 @@ Se busca minimizar $f(x)$ para $x\in [l,u]^n$, con $n\in\{2,3\}$. Se utilizan la
 
 ### 3.1. Rosenbrock
 
-$$f(x)=\sum_{i=1}^{n-1}[100(x_{i+1}-x_i^2)^2+(1-x_i)^2].$$
+$$
+f(x)=\sum_{i=1}^{n-1}[100(x_{i+1}-x_i^2)^2+(1-x_i)^2].
+$$
 
 Dominio experimental: $[-5,10]^n$. El mínimo global es cero en $x=(1,\ldots,1)$, pues cada sumando es no negativo y todos se anulan allí. El gradiente tiene componentes:
 
-$$g_1=-400x_1(x_2-x_1^2)+2(x_1-1),$$
-$$g_i=200(x_i-x_{i-1}^2)-400x_i(x_{i+1}-x_i^2)+2(x_i-1),\quad 1<i<n,$$
-$$g_n=200(x_n-x_{n-1}^2).$$
+$$
+g_1=-400x_1(x_2-x_1^2)+2(x_1-1),
+$$
 
-En dos dimensiones, la Hessiana en el mínimo es $\begin{pmatrix}802&-400\\-400&200\end{pmatrix}$; es definida positiva, pero sus autovalores son aproximadamente 1001,6 y 0,399, con condición cercana a 2508. La curvatura desigual explica el avance lento a lo largo del valle y la necesidad de controlar el paso. La convexidad local no implica convexidad global.
+$$
+g_i=200(x_i-x_{i-1}^2)-400x_i(x_{i+1}-x_i^2)+2(x_i-1),\quad 1<i<n,
+$$
+
+$$
+g_n=200(x_n-x_{n-1}^2).
+$$
+
+En dos dimensiones, la Hessiana en el mínimo es:
+
+$$
+H=\begin{pmatrix}802 & -400 \\ -400 & 200\end{pmatrix}
+$$
+
+Es definida positiva, pero sus autovalores son aproximadamente 1001,6 y 0,399, con condición cercana a 2508. La curvatura desigual explica el avance lento a lo largo del valle y la necesidad de controlar el paso. La convexidad local no implica convexidad global.
 
 ### 3.2. Rastrigin
 
-$$f(x)=10n+\sum_{i=1}^n[x_i^2-10\cos(2\pi x_i)].$$
+$$
+f(x)=10n+\sum_{i=1}^n[x_i^2-10\cos(2\pi x_i)].
+$$
 
 Dominio: $[-5.12,5.12]^n$. Cada término $x_i^2+10(1-\cos(2\pi x_i))$ es no negativo; el mínimo global único es cero en el origen.
 
-$$g_i=2x_i+20\pi\sin(2\pi x_i).$$
+$$
+g_i=2x_i+20\pi\sin(2\pi x_i).
+$$
 
 La Hessiana diagonal tiene entradas $2+40\pi^2\cos(2\pi x_i)$, que cambian de signo. La función es separable y multimodal; los mínimos locales pueden atraer al descenso aun cuando el gradiente sea casi cero. No se presupone un conteo exacto de mínimos locales sin resolver las raíces de cada componente.
 
@@ -55,7 +75,9 @@ Se contrastaron los gradientes analíticos con diferencias centrales, $g_i\appro
 
 ### 3.4. Descenso de gradiente
 
-$$x_{k+1}=\Pi_{[l,u]^n}(x_k-\alpha_k\nabla f(x_k)).$$
+$$
+x_{k+1}=\Pi_{[l,u]^n}(x_k-\alpha_k\nabla f(x_k)).
+$$
 
 La proyección limita cada coordenada al dominio. La búsqueda de Armijo reduce el paso hasta obtener descenso suficiente; en forma proyectada se expresa como $f(y)\le f(x)+c\nabla f(x)^T(y-x)$, con $y$ el candidato proyectado. El paso inicial se configura por función (0,001 Rosenbrock y 0,01 Rastrigin). Se detiene por tolerancia, presupuesto o límite de iteraciones. La búsqueda de paso reduce el riesgo de divergencia, pero no garantiza alcanzar el mínimo global (Nocedal & Wright, 2006).
 
@@ -65,8 +87,13 @@ La población contiene 50 vectores. Se seleccionan padres por torneo de tres ind
 
 ### 3.6. Enjambre de partículas
 
-$$v_i^{k+1}=wv_i^k+c_1r_1\odot(p_i-x_i^k)+c_2r_2\odot(g-x_i^k),$$
-$$x_i^{k+1}=\Pi(x_i^k+v_i^{k+1}).$$
+$$
+v_i^{k+1}=wv_i^k+c_1r_1\odot(p_i-x_i^k)+c_2r_2\odot(g-x_i^k),
+$$
+
+$$
+x_i^{k+1}=\Pi(x_i^k+v_i^{k+1}).
+$$
 
 $p_i$ es la mejor posición individual y $g$ la mejor global del enjambre; los factores aleatorios son uniformes. Se usan 50 partículas, $w=0.729$, $c_1=c_2=1.49445$, y velocidades limitadas al 20 % de la amplitud del dominio. El intercambio de información acelera la explotación, pero puede reducir diversidad (Kennedy & Eberhart, 1995).
 
@@ -74,8 +101,13 @@ $p_i$ es la mejor posición individual y $g$ la mejor global del enjambre; los f
 
 Se usa DE/rand/1/bin con 50 individuos:
 
-$$v_i=x_{r_1}+F(x_{r_2}-x_{r_3}),\qquad F=0.8.$$
-$$u_{ij}=\begin{cases}v_{ij}&r_j\le CR\text{ o }j=j_{rand}\\x_{ij}&\text{en otro caso}\end{cases},\quad CR=0.9.$$
+$$
+v_i=x_{r_1}+F(x_{r_2}-x_{r_3}),\qquad F=0.8.
+$$
+
+$$
+u_{ij}=\begin{cases}v_{ij}&r_j\le CR\text{ o }j=j_{rand}\\x_{ij}&\text{en otro caso}\end{cases},\quad CR=0.9.
+$$
 
 Se eligen tres índices distintos entre sí y del objetivo, se fuerza al menos una coordenada del mutante y se aplica selección voraz entre candidato y objetivo. Las diferencias de población adaptan la escala de búsqueda (Storn & Price, 1997).
 
@@ -167,8 +199,13 @@ Las Figuras 1–4 ilustran las trayectorias de GD y PSO en ambas funciones (semi
 
 Se consideran 47 capitales peninsulares, excluyendo las insulares y las ciudades autónomas. Madrid se fija como origen sin restringir los ciclos posibles, pues cualquier ciclo puede rotarse. Para una permutación $\pi$ de las ciudades con $\pi_0=\text{Madrid}$ y $\pi_{47}=\pi_0$:
 
-$$\min_\pi Z(\pi;H)=\sum_{k=0}^{46} C_{\pi_k,\pi_{k+1}}(H),$$
-$$C_{ij}(H)=HT_{ij}+\frac{qp}{100}D_{ij}+P_{ij}.$$
+$$
+\min_\pi Z(\pi;H)=\sum_{k=0}^{46} C_{\pi_k,\pi_{k+1}}(H),
+$$
+
+$$
+C_{ij}(H)=HT_{ij}+\frac{qp}{100}D_{ij}+P_{ij}.
+$$
 
 $T$ está en horas, $D$ en km, $q$ en L/100 km, $p$ en EUR/L y $P$ en EUR. El costo es dirigido: $C_{ij}$ no necesariamente coincide con $C_{ji}$. El espacio contiene $46!$ órdenes posibles; los algoritmos heurísticos no certifican el óptimo global.
 
@@ -229,8 +266,13 @@ Cada individuo es una permutación con Madrid fijo. Se selecciona el ganador de 
 
 El algoritmo Ant System utiliza feromonas dirigidas y heurística inversa al costo (Dorigo et al., 1996). Para una hormiga en $i$ con conjunto de ciudades no visitadas $U$:
 
-$$p_{ij}=\frac{\tau_{ij}^{\alpha}\eta_{ij}^{\beta}}{\sum_{k\in U}\tau_{ik}^{\alpha}\eta_{ik}^{\beta}},\qquad \eta_{ij}=1/\max(C_{ij},10^{-12}).$$
-$$\tau_{ij}\leftarrow(1-\rho)\tau_{ij}+\sum_{a:(i,j)\in\pi_a}\frac{Q}{\max(Z(\pi_a),10^{-12})}.$$
+$$
+p_{ij}=\frac{\tau_{ij}^{\alpha}\eta_{ij}^{\beta}}{\sum_{k\in U}\tau_{ik}^{\alpha}\eta_{ik}^{\beta}},\qquad \eta_{ij}=1/\max(C_{ij},10^{-12}).
+$$
+
+$$
+\tau_{ij}\leftarrow(1-\rho)\tau_{ij}+\sum_{a:(i,j)\in\pi_a}\frac{Q}{\max(Z(\pi_a),10^{-12})}.
+$$
 
 Se usan 50 hormigas, $\alpha=1$, $\beta=3$, $\rho=0.2$, $Q=100$. Se incluye la arista de regreso a Madrid y no se deposita automáticamente en el sentido inverso. Se vectoriza la construcción de rutas mediante máscaras de disponibilidad y muestreo acumulado. La vectorización reduce sobrecarga, sin garantizar la misma secuencia aleatoria que la versión escalar.
 
