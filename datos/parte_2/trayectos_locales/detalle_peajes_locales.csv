@@ -1,0 +1,2276 @@
+origen,destino,referencia,estado,condicion,km
+A Coruña,Albacete,AP-36,si,,118.5608711939573
+A Coruña,Albacete,AP-6,si,,56.35103048936333
+A Coruña,Albacete,AP-9,si,,7.784202990238501
+A Coruña,Albacete,AP-9M,si,,2.550082916093552
+A Coruña,Albacete,R-4,si,,29.022807818911147
+A Coruña,Albacete,SIN REFERENCIA,si,,0.8783468302750279
+A Coruña,Alicante,AP-36,si,,118.5608711939573
+A Coruña,Alicante,AP-6,si,,56.35103048936333
+A Coruña,Alicante,AP-9,si,,7.784202990238501
+A Coruña,Alicante,AP-9M,si,,2.550082916093552
+A Coruña,Alicante,R-4,si,,29.022807818911147
+A Coruña,Alicante,SIN REFERENCIA,si,,0.8783468302750279
+A Coruña,Almería,AP-6,si,,56.35103048936333
+A Coruña,Almería,AP-9,si,,7.784202990238501
+A Coruña,Almería,AP-9M,si,,2.550082916093552
+A Coruña,Almería,R-4,si,,52.88072074206467
+A Coruña,Ávila,AP-9,si,,7.784202990238501
+A Coruña,Ávila,AP-9M,si,,2.550082916093552
+A Coruña,Badajoz,AP-9,si,,7.784202990238501
+A Coruña,Badajoz,AP-9M,si,,2.550082916093552
+A Coruña,Barcelona,AP-71,si,,34.312482028765714
+A Coruña,Barcelona,AP-9,si,,7.784202990238501
+A Coruña,Barcelona,AP-9M,si,,2.550082916093552
+A Coruña,Bilbao,AP-9,si,,7.784202990238501
+A Coruña,Bilbao,AP-9M,si,,2.550082916093552
+A Coruña,Burgos,AP-71,si,,34.312482028765714
+A Coruña,Burgos,AP-9,si,,7.784202990238501
+A Coruña,Burgos,AP-9M,si,,2.550082916093552
+A Coruña,Cáceres,AP-9,si,,7.784202990238501
+A Coruña,Cáceres,AP-9M,si,,2.550082916093552
+A Coruña,Cádiz,AP-9,si,,7.784202990238501
+A Coruña,Cádiz,AP-9M,si,,2.550082916093552
+A Coruña,Castellón de la Plana,AP-6,si,,56.35103048936333
+A Coruña,Castellón de la Plana,AP-9,si,,7.784202990238501
+A Coruña,Castellón de la Plana,AP-9M,si,,2.550082916093552
+A Coruña,Castellón de la Plana,R-3,si,,25.320749694144055
+A Coruña,Ciudad Real,AP-6,si,,56.35103048936333
+A Coruña,Ciudad Real,AP-9,si,,7.784202990238501
+A Coruña,Ciudad Real,AP-9M,si,,2.550082916093552
+A Coruña,Ciudad Real,R-4,si,,52.88072074206467
+A Coruña,Córdoba,AP-6,si,,56.35103048936333
+A Coruña,Córdoba,AP-9,si,,7.784202990238501
+A Coruña,Córdoba,AP-9M,si,,2.550082916093552
+A Coruña,Córdoba,R-4,si,,52.88072074206467
+A Coruña,Cuenca,AP-6,si,,56.35103048936333
+A Coruña,Cuenca,AP-9,si,,7.784202990238501
+A Coruña,Cuenca,AP-9M,si,,2.550082916093552
+A Coruña,Cuenca,R-3,si,,25.320749694144055
+A Coruña,Donostia-San Sebastián,AP-1;AP-8,si,,41.79006724136876
+A Coruña,Donostia-San Sebastián,AP-8,si,,45.61474802450334
+A Coruña,Donostia-San Sebastián,AP-9,si,,7.784202990238501
+A Coruña,Donostia-San Sebastián,AP-9M,si,,2.550082916093552
+A Coruña,Donostia-San Sebastián,SIN REFERENCIA,si,,4.11231949256676
+A Coruña,Girona,AP-71,si,,34.312482028765714
+A Coruña,Girona,AP-9,si,,7.784202990238501
+A Coruña,Girona,AP-9M,si,,2.550082916093552
+A Coruña,Granada,AP-6,si,,56.35103048936333
+A Coruña,Granada,AP-9,si,,7.784202990238501
+A Coruña,Granada,AP-9M,si,,2.550082916093552
+A Coruña,Granada,R-4,si,,52.88072074206467
+A Coruña,Guadalajara,AP-6,si,,56.35103048936333
+A Coruña,Guadalajara,AP-9,si,,7.784202990238501
+A Coruña,Guadalajara,AP-9M,si,,2.550082916093552
+A Coruña,Huelva,AP-9,si,,7.784202990238501
+A Coruña,Huelva,AP-9M,si,,2.550082916093552
+A Coruña,Huesca,AP-71,si,,34.312482028765714
+A Coruña,Huesca,AP-9,si,,7.784202990238501
+A Coruña,Huesca,AP-9M,si,,2.550082916093552
+A Coruña,Jaén,AP-6,si,,56.35103048936333
+A Coruña,Jaén,AP-9,si,,7.784202990238501
+A Coruña,Jaén,AP-9M,si,,2.550082916093552
+A Coruña,Jaén,R-4,si,,52.88072074206467
+A Coruña,León,AP-71,si,,34.87693933563355
+A Coruña,León,AP-9,si,,7.784202990238501
+A Coruña,León,AP-9M,si,,2.550082916093552
+A Coruña,Lleida,AP-71,si,,34.312482028765714
+A Coruña,Lleida,AP-9,si,,7.784202990238501
+A Coruña,Lleida,AP-9M,si,,2.550082916093552
+A Coruña,Logroño,AP-71,si,,34.312482028765714
+A Coruña,Logroño,AP-9,si,,7.784202990238501
+A Coruña,Logroño,AP-9M,si,,2.550082916093552
+A Coruña,Lugo,AP-9,si,,7.784202990238501
+A Coruña,Lugo,AP-9M,si,,2.550082916093552
+A Coruña,Madrid,AP-6,si,,56.35103048936333
+A Coruña,Madrid,AP-9,si,,7.784202990238501
+A Coruña,Madrid,AP-9M,si,,2.550082916093552
+A Coruña,Málaga,AP-6,si,,56.35103048936333
+A Coruña,Málaga,AP-9,si,,7.784202990238501
+A Coruña,Málaga,AP-9M,si,,2.550082916093552
+A Coruña,Málaga,R-4,si,,52.88072074206467
+A Coruña,Murcia,AP-36,si,,118.5608711939573
+A Coruña,Murcia,AP-6,si,,56.35103048936333
+A Coruña,Murcia,AP-9,si,,7.784202990238501
+A Coruña,Murcia,AP-9M,si,,2.550082916093552
+A Coruña,Murcia,R-4,si,,29.022807818911147
+A Coruña,Murcia,SIN REFERENCIA,si,,0.8783468302750279
+A Coruña,Ourense,AP-53,si,,40.31349409322823
+A Coruña,Ourense,AP-9,si,,57.77775140487681
+A Coruña,Oviedo,AP-9,si,,7.784202990238501
+A Coruña,Oviedo,AP-9M,si,,2.550082916093552
+A Coruña,Palencia,AP-71,si,,34.312482028765714
+A Coruña,Palencia,AP-9,si,,7.784202990238501
+A Coruña,Palencia,AP-9M,si,,2.550082916093552
+A Coruña,Pamplona,AP-15,si,,11.61963612971142
+A Coruña,Pamplona,AP-71,si,,34.312482028765714
+A Coruña,Pamplona,AP-9,si,,7.784202990238501
+A Coruña,Pamplona,AP-9M,si,,2.550082916093552
+A Coruña,Pamplona,PA-34,si,,0.010509972288029724
+A Coruña,Pamplona,SIN REFERENCIA,si,,1.2871180140545457
+A Coruña,Pontevedra,AP-9,si,,111.47621485146162
+A Coruña,Salamanca,AP-9,si,,7.784202990238501
+A Coruña,Salamanca,AP-9M,si,,2.550082916093552
+A Coruña,Santander,AP-9,si,,7.784202990238501
+A Coruña,Santander,AP-9M,si,,2.550082916093552
+A Coruña,Segovia,AP-9,si,,7.784202990238501
+A Coruña,Segovia,AP-9M,si,,2.550082916093552
+A Coruña,Sevilla,AP-9,si,,7.784202990238501
+A Coruña,Sevilla,AP-9M,si,,2.550082916093552
+A Coruña,Soria,AP-71,si,,34.312482028765714
+A Coruña,Soria,AP-9,si,,7.784202990238501
+A Coruña,Soria,AP-9M,si,,2.550082916093552
+A Coruña,Tarragona,AP-71,si,,34.312482028765714
+A Coruña,Tarragona,AP-9,si,,7.784202990238501
+A Coruña,Tarragona,AP-9M,si,,2.550082916093552
+A Coruña,Teruel,AP-6,si,,56.35103048936333
+A Coruña,Teruel,AP-9,si,,7.784202990238501
+A Coruña,Teruel,AP-9M,si,,2.550082916093552
+A Coruña,Toledo,AP-6,si,,56.35103048936333
+A Coruña,Toledo,AP-9,si,,7.784202990238501
+A Coruña,Toledo,AP-9M,si,,2.550082916093552
+A Coruña,Valencia,AP-6,si,,56.35103048936333
+A Coruña,Valencia,AP-9,si,,7.784202990238501
+A Coruña,Valencia,AP-9M,si,,2.550082916093552
+A Coruña,Valencia,R-3,si,,25.320749694144055
+A Coruña,Valladolid,AP-9,si,,7.784202990238501
+A Coruña,Valladolid,AP-9M,si,,2.550082916093552
+A Coruña,Vitoria-Gasteiz,AP-71,si,,34.312482028765714
+A Coruña,Vitoria-Gasteiz,AP-9,si,,7.784202990238501
+A Coruña,Vitoria-Gasteiz,AP-9M,si,,2.550082916093552
+A Coruña,Zamora,AP-9,si,,7.784202990238501
+A Coruña,Zamora,AP-9M,si,,2.550082916093552
+A Coruña,Zaragoza,AP-71,si,,34.312482028765714
+A Coruña,Zaragoza,AP-9,si,,7.784202990238501
+A Coruña,Zaragoza,AP-9M,si,,2.550082916093552
+Albacete,A Coruña,AP-36,si,,118.58227346919485
+Albacete,A Coruña,AP-6,si,,57.388109946824656
+Albacete,A Coruña,AP-9,si,,8.103699323663914
+Albacete,A Coruña,AP-9M,si,,3.1185433720825975
+Albacete,A Coruña,R-4,si,,50.94871507833042
+Albacete,Ávila,AP-36,si,,118.58227346919485
+Albacete,Ávila,AP-51,si,,23.130485929878688
+Albacete,Ávila,AP-6,si,,28.846515603936737
+Albacete,Ávila,R-4,si,,50.94871507833042
+Albacete,Barcelona,C-32,si,,32.46770758095132
+Albacete,Bilbao,AP-68,si,,68.13423128789289
+Albacete,Bilbao,R-3,si,,14.731722004331873
+Albacete,Bilbao,SIN REFERENCIA,si,,2.2737403645618506
+Albacete,Burgos,R-3,si,,14.731722004331873
+Albacete,Donostia-San Sebastián,AP-1,si,,39.07137868036988
+Albacete,Donostia-San Sebastián,AP-1;AP-8,si,,41.79006724136876
+Albacete,Donostia-San Sebastián,R-3,si,,14.731722004331873
+Albacete,Donostia-San Sebastián,SIN REFERENCIA,si,,1.0049016862789535
+Albacete,Guadalajara,R-3,si,,14.678350922688532
+Albacete,León,AP-36,si,,118.58227346919485
+Albacete,León,AP-6,si,,57.388109946824656
+Albacete,León,R-4,si,,50.94871507833042
+Albacete,Logroño,R-3,si,,14.678350922688532
+Albacete,Lugo,AP-36,si,,118.58227346919485
+Albacete,Lugo,AP-6,si,,57.388109946824656
+Albacete,Lugo,R-4,si,,50.94871507833042
+Albacete,Ourense,AP-36,si,,118.58227346919485
+Albacete,Ourense,AP-6,si,,57.388109946824656
+Albacete,Ourense,R-4,si,,50.94871507833042
+Albacete,Oviedo,A-66,si,,0.4337582934844001
+Albacete,Oviedo,AP-36,si,,118.58227346919485
+Albacete,Oviedo,AP-6,si,,57.388109946824656
+Albacete,Oviedo,AP-66,si,,76.5726824551002
+Albacete,Oviedo,R-4,si,,50.94871507833042
+Albacete,Oviedo,SIN REFERENCIA,si,,0.19176745047282864
+Albacete,Palencia,AP-36,si,,118.58227346919485
+Albacete,Palencia,AP-6,si,,57.388109946824656
+Albacete,Palencia,R-4,si,,50.94871507833042
+Albacete,Pamplona,AP-15,si,,68.70687168072405
+Albacete,Pamplona,SIN REFERENCIA,si,,0.008170951084131567
+Albacete,Pontevedra,AP-36,si,,118.58227346919485
+Albacete,Pontevedra,AP-6,si,,57.388109946824656
+Albacete,Pontevedra,R-4,si,,50.94871507833042
+Albacete,Salamanca,AP-36,si,,118.58227346919485
+Albacete,Salamanca,AP-51,si,,23.130485929878688
+Albacete,Salamanca,AP-6,si,,28.846515603936737
+Albacete,Salamanca,R-4,si,,50.94871507833042
+Albacete,Santander,R-3,si,,14.731722004331873
+Albacete,Segovia,AP-36,si,,118.58227346919485
+Albacete,Segovia,AP-6,si,,9.089070224290072
+Albacete,Segovia,AP-61,si,,25.564709883398393
+Albacete,Segovia,R-4,si,,50.94871507833042
+Albacete,Soria,R-3,si,,14.678350922688532
+Albacete,Valladolid,AP-36,si,,118.58227346919485
+Albacete,Valladolid,AP-6,si,,9.089070224290072
+Albacete,Valladolid,AP-61,si,,25.564709883398393
+Albacete,Valladolid,R-4,si,,50.94871507833042
+Albacete,Vitoria-Gasteiz,R-3,si,,14.731722004331873
+Albacete,Zamora,AP-36,si,,118.58227346919485
+Albacete,Zamora,AP-6,si,,57.388109946824656
+Albacete,Zamora,R-4,si,,50.94871507833042
+Alicante,A Coruña,AP-36,si,,118.58227346919485
+Alicante,A Coruña,AP-6,si,,57.388109946824656
+Alicante,A Coruña,AP-9,si,,8.103699323663914
+Alicante,A Coruña,AP-9M,si,,3.1185433720825975
+Alicante,A Coruña,R-4,si,,50.94871507833042
+Alicante,Ávila,AP-36,si,,118.58227346919485
+Alicante,Ávila,AP-51,si,,23.130485929878688
+Alicante,Ávila,AP-6,si,,28.846515603936737
+Alicante,Ávila,R-4,si,,50.94871507833042
+Alicante,Barcelona,C-32,si,,32.46770758095132
+Alicante,Bilbao,AP-68,si,,72.99038709537305
+Alicante,Burgos,R-3,si,,14.731722004331873
+Alicante,Donostia-San Sebastián,AP-15,si,,81.08846204230473
+Alicante,Donostia-San Sebastián,SIN REFERENCIA,si,,0.008170951084131567
+Alicante,Guadalajara,R-3,si,,14.678350922688532
+Alicante,León,AP-36,si,,118.58227346919485
+Alicante,León,AP-6,si,,57.388109946824656
+Alicante,León,R-4,si,,50.94871507833042
+Alicante,Lugo,AP-36,si,,118.58227346919485
+Alicante,Lugo,AP-6,si,,57.388109946824656
+Alicante,Lugo,R-4,si,,50.94871507833042
+Alicante,Ourense,AP-36,si,,118.58227346919485
+Alicante,Ourense,AP-6,si,,57.388109946824656
+Alicante,Ourense,R-4,si,,50.94871507833042
+Alicante,Oviedo,A-66,si,,0.4337582934844001
+Alicante,Oviedo,AP-36,si,,118.58227346919485
+Alicante,Oviedo,AP-6,si,,57.388109946824656
+Alicante,Oviedo,AP-66,si,,76.5726824551002
+Alicante,Oviedo,R-4,si,,50.94871507833042
+Alicante,Oviedo,SIN REFERENCIA,si,,0.19176745047282864
+Alicante,Palencia,AP-36,si,,118.58227346919485
+Alicante,Palencia,AP-6,si,,57.388109946824656
+Alicante,Palencia,R-4,si,,50.94871507833042
+Alicante,Pamplona,AP-15,si,,68.70687168072405
+Alicante,Pamplona,SIN REFERENCIA,si,,0.008170951084131567
+Alicante,Pontevedra,AP-36,si,,118.58227346919485
+Alicante,Pontevedra,AP-6,si,,57.388109946824656
+Alicante,Pontevedra,R-4,si,,50.94871507833042
+Alicante,Salamanca,AP-36,si,,118.58227346919485
+Alicante,Salamanca,AP-51,si,,23.130485929878688
+Alicante,Salamanca,AP-6,si,,28.846515603936737
+Alicante,Salamanca,R-4,si,,50.94871507833042
+Alicante,Santander,R-3,si,,14.731722004331873
+Alicante,Segovia,AP-36,si,,118.58227346919485
+Alicante,Segovia,AP-6,si,,9.089070224290072
+Alicante,Segovia,AP-61,si,,25.564709883398393
+Alicante,Segovia,R-4,si,,50.94871507833042
+Alicante,Valladolid,AP-36,si,,118.58227346919485
+Alicante,Valladolid,AP-6,si,,9.089070224290072
+Alicante,Valladolid,AP-61,si,,25.564709883398393
+Alicante,Valladolid,R-4,si,,50.94871507833042
+Alicante,Zamora,AP-36,si,,118.58227346919485
+Alicante,Zamora,AP-6,si,,57.388109946824656
+Alicante,Zamora,R-4,si,,50.94871507833042
+Almería,A Coruña,AP-6,si,,57.388109946824656
+Almería,A Coruña,AP-9,si,,8.103699323663914
+Almería,A Coruña,AP-9M,si,,3.1185433720825975
+Almería,A Coruña,R-4,si,,52.81183212218603
+Almería,Ávila,AP-51,si,,23.130485929878688
+Almería,Ávila,AP-6,si,,28.846515603936737
+Almería,Ávila,R-4,si,,52.81183212218603
+Almería,Barcelona,C-32,si,,32.46770758095132
+Almería,Bilbao,AP-68,si,,68.13423128789289
+Almería,Bilbao,R-3,si,,14.731722004331873
+Almería,Bilbao,SIN REFERENCIA,si,,2.2737403645618506
+Almería,Burgos,R-3,si,,14.731722004331873
+Almería,Cádiz,AP-7,si,,74.68990108002761
+Almería,Donostia-San Sebastián,AP-15,si,,81.08846204230473
+Almería,Donostia-San Sebastián,SIN REFERENCIA,si,,0.008170951084131567
+Almería,Guadalajara,R-3,si,,14.678350922688532
+Almería,León,AP-6,si,,57.388109946824656
+Almería,León,R-4,si,,52.81183212218603
+Almería,Lugo,AP-6,si,,57.388109946824656
+Almería,Lugo,R-4,si,,52.81183212218603
+Almería,Murcia,AP-7,si,,66.60441110064403
+Almería,Murcia,SIN REFERENCIA,si,,1.852304005673167
+Almería,Ourense,AP-6,si,,57.388109946824656
+Almería,Ourense,R-4,si,,52.81183212218603
+Almería,Oviedo,A-66,si,,0.4337582934844001
+Almería,Oviedo,AP-6,si,,57.388109946824656
+Almería,Oviedo,AP-66,si,,76.5726824551002
+Almería,Oviedo,R-4,si,,52.81183212218603
+Almería,Oviedo,SIN REFERENCIA,si,,0.19176745047282864
+Almería,Palencia,AP-6,si,,57.388109946824656
+Almería,Palencia,R-4,si,,52.81183212218603
+Almería,Pamplona,AP-15,si,,68.70687168072405
+Almería,Pamplona,SIN REFERENCIA,si,,0.008170951084131567
+Almería,Pontevedra,AP-6,si,,57.388109946824656
+Almería,Pontevedra,R-4,si,,52.81183212218603
+Almería,Salamanca,AP-51,si,,23.130485929878688
+Almería,Salamanca,AP-6,si,,28.846515603936737
+Almería,Salamanca,R-4,si,,52.81183212218603
+Almería,Santander,AP-6,si,,57.388109946824656
+Almería,Santander,R-4,si,,52.81183212218603
+Almería,Segovia,AP-6,si,,9.089070224290072
+Almería,Segovia,AP-61,si,,25.564709883398393
+Almería,Segovia,R-4,si,,52.81183212218603
+Almería,Soria,R-3,si,,14.678350922688532
+Almería,Valladolid,AP-6,si,,9.089070224290072
+Almería,Valladolid,AP-61,si,,25.564709883398393
+Almería,Valladolid,R-4,si,,52.81183212218603
+Almería,Vitoria-Gasteiz,R-3,si,,14.731722004331873
+Almería,Zamora,AP-6,si,,57.388109946824656
+Almería,Zamora,R-4,si,,52.81183212218603
+Ávila,A Coruña,AP-9,si,,8.103699323663914
+Ávila,A Coruña,AP-9M,si,,3.1185433720825975
+Ávila,Albacete,AP-36,si,,118.5608711939573
+Ávila,Albacete,AP-51,si,,23.436159316334912
+Ávila,Albacete,AP-6,si,,27.534567198271994
+Ávila,Albacete,R-4,si,,29.022807818911147
+Ávila,Albacete,SIN REFERENCIA,si,,0.8783468302750279
+Ávila,Alicante,AP-36,si,,118.5608711939573
+Ávila,Alicante,AP-51,si,,23.436159316334912
+Ávila,Alicante,AP-6,si,,27.534567198271994
+Ávila,Alicante,R-4,si,,29.022807818911147
+Ávila,Alicante,SIN REFERENCIA,si,,0.8783468302750279
+Ávila,Almería,AP-51,si,,23.436159316334912
+Ávila,Almería,AP-6,si,,27.534567198271994
+Ávila,Almería,R-4,si,,52.88072074206467
+Ávila,Barcelona,AP-51,si,,23.436159316334912
+Ávila,Barcelona,AP-6,si,,27.534567198271994
+Ávila,Bilbao,AP-68,si,,68.13423128789289
+Ávila,Bilbao,SIN REFERENCIA,si,,2.2737403645618506
+Ávila,Castellón de la Plana,AP-51,si,,23.436159316334912
+Ávila,Castellón de la Plana,AP-6,si,,27.534567198271994
+Ávila,Castellón de la Plana,R-3,si,,25.320749694144055
+Ávila,Córdoba,AP-51,si,,23.436159316334912
+Ávila,Córdoba,AP-6,si,,27.534567198271994
+Ávila,Córdoba,R-4,si,,52.88072074206467
+Ávila,Cuenca,AP-51,si,,23.436159316334912
+Ávila,Cuenca,AP-6,si,,27.534567198271994
+Ávila,Cuenca,R-3,si,,25.320749694144055
+Ávila,Donostia-San Sebastián,AP-1,si,,39.07137868036988
+Ávila,Donostia-San Sebastián,AP-1;AP-8,si,,41.79006724136876
+Ávila,Donostia-San Sebastián,SIN REFERENCIA,si,,1.0049016862789535
+Ávila,Girona,AP-51,si,,23.436159316334912
+Ávila,Girona,AP-6,si,,27.534567198271994
+Ávila,Granada,AP-51,si,,23.436159316334912
+Ávila,Granada,AP-6,si,,27.534567198271994
+Ávila,Granada,R-4,si,,52.88072074206467
+Ávila,Guadalajara,AP-51,si,,23.436159316334912
+Ávila,Guadalajara,AP-6,si,,27.534567198271994
+Ávila,Huesca,AP-51,si,,23.436159316334912
+Ávila,Huesca,AP-6,si,,27.534567198271994
+Ávila,Jaén,AP-51,si,,23.436159316334912
+Ávila,Jaén,AP-6,si,,27.534567198271994
+Ávila,Jaén,R-4,si,,52.88072074206467
+Ávila,Lleida,AP-51,si,,23.436159316334912
+Ávila,Lleida,AP-6,si,,27.534567198271994
+Ávila,Madrid,AP-51,si,,23.436159316334912
+Ávila,Madrid,AP-6,si,,27.534567198271994
+Ávila,Málaga,AP-51,si,,23.436159316334912
+Ávila,Málaga,AP-6,si,,27.534567198271994
+Ávila,Málaga,R-4,si,,52.88072074206467
+Ávila,Murcia,AP-36,si,,118.5608711939573
+Ávila,Murcia,AP-51,si,,23.436159316334912
+Ávila,Murcia,AP-6,si,,27.534567198271994
+Ávila,Murcia,R-4,si,,29.022807818911147
+Ávila,Murcia,SIN REFERENCIA,si,,0.8783468302750279
+Ávila,Oviedo,A-66,si,,0.4337582934844001
+Ávila,Oviedo,AP-66,si,,76.5726824551002
+Ávila,Oviedo,SIN REFERENCIA,si,,0.19176745047282864
+Ávila,Pamplona,AP-15,si,,11.61963612971142
+Ávila,Pamplona,PA-34,si,,0.010509972288029724
+Ávila,Pamplona,SIN REFERENCIA,si,,1.2871180140545457
+Ávila,Segovia,AP-51,si,,22.43540201382113
+Ávila,Segovia,SIN REFERENCIA,si,,0.6290326280192609
+Ávila,Soria,AP-51,si,,22.43540201382113
+Ávila,Soria,SIN REFERENCIA,si,,0.6290326280192609
+Ávila,Tarragona,AP-51,si,,23.436159316334912
+Ávila,Tarragona,AP-6,si,,27.534567198271994
+Ávila,Teruel,AP-51,si,,23.436159316334912
+Ávila,Teruel,AP-6,si,,27.534567198271994
+Ávila,Valencia,AP-51,si,,23.436159316334912
+Ávila,Valencia,AP-6,si,,27.534567198271994
+Ávila,Valencia,R-3,si,,25.320749694144055
+Ávila,Zaragoza,AP-51,si,,23.436159316334912
+Ávila,Zaragoza,AP-6,si,,27.534567198271994
+Badajoz,A Coruña,AP-9,si,,8.103699323663914
+Badajoz,A Coruña,AP-9M,si,,3.1185433720825975
+Badajoz,Bilbao,AP-68,si,,68.13423128789289
+Badajoz,Bilbao,SIN REFERENCIA,si,,2.2737403645618506
+Badajoz,Donostia-San Sebastián,AP-1,si,,39.07137868036988
+Badajoz,Donostia-San Sebastián,AP-1;AP-8,si,,41.79006724136876
+Badajoz,Donostia-San Sebastián,SIN REFERENCIA,si,,1.0049016862789535
+Badajoz,Oviedo,A-66,si,,0.4337582934844001
+Badajoz,Oviedo,AP-66,si,,76.5726824551002
+Badajoz,Oviedo,SIN REFERENCIA,si,,0.19176745047282864
+Badajoz,Pamplona,AP-15,si,,11.61963612971142
+Badajoz,Pamplona,PA-34,si,,0.010509972288029724
+Badajoz,Pamplona,SIN REFERENCIA,si,,1.2871180140545457
+Badajoz,Segovia,AP-6,si,,9.089070224290072
+Badajoz,Segovia,AP-61,si,,25.564709883398393
+Barcelona,A Coruña,AP-71,si,,33.97364125606683
+Barcelona,A Coruña,AP-9,si,,8.103699323663914
+Barcelona,A Coruña,AP-9M,si,,3.1185433720825975
+Barcelona,A Coruña,SIN REFERENCIA,si,,1.1778216935009211
+Barcelona,Albacete,C-32,si,,32.18352501931209
+Barcelona,Alicante,C-32,si,,32.18352501931209
+Barcelona,Almería,C-32,si,,32.18352501931209
+Barcelona,Ávila,AP-51,si,,23.130485929878688
+Barcelona,Ávila,AP-6,si,,28.846515603936737
+Barcelona,Ávila,R-2,si,,55.65246944733111
+Barcelona,Bilbao,AP-68,si,,72.99038709537305
+Barcelona,Cádiz,C-32,si,,32.18352501931209
+Barcelona,Castellón de la Plana,C-32,si,,32.18352501931209
+Barcelona,Ciudad Real,C-32,si,,32.18352501931209
+Barcelona,Córdoba,C-32,si,,32.18352501931209
+Barcelona,Cuenca,C-32,si,,32.18352501931209
+Barcelona,Donostia-San Sebastián,AP-15,si,,12.381590361580669
+Barcelona,Granada,C-32,si,,32.18352501931209
+Barcelona,Huelva,C-32,si,,32.18352501931209
+Barcelona,Jaén,C-32,si,,32.18352501931209
+Barcelona,Lugo,AP-71,si,,33.97364125606683
+Barcelona,Lugo,SIN REFERENCIA,si,,1.1778216935009211
+Barcelona,Málaga,C-32,si,,32.18352501931209
+Barcelona,Murcia,C-32,si,,32.18352501931209
+Barcelona,Oviedo,AP-68,si,,70.72061483292026
+Barcelona,Oviedo,AP-8,si,,14.235795967975564
+Barcelona,Salamanca,AP-51,si,,23.130485929878688
+Barcelona,Salamanca,AP-6,si,,28.846515603936737
+Barcelona,Salamanca,R-2,si,,55.65246944733111
+Barcelona,Santander,AP-68,si,,70.72061483292026
+Barcelona,Santander,AP-8,si,,14.235795967975564
+Barcelona,Segovia,AP-6,si,,9.089070224290072
+Barcelona,Segovia,AP-61,si,,25.564709883398393
+Barcelona,Segovia,R-2,si,,55.65246944733111
+Barcelona,Sevilla,C-32,si,,32.18352501931209
+Barcelona,Tarragona,C-32,si,,32.18352501931209
+Barcelona,Teruel,C-32,si,,32.18352501931209
+Barcelona,Valencia,C-32,si,,32.18352501931209
+Bilbao,A Coruña,AP-9,si,,8.103699323663914
+Bilbao,A Coruña,AP-9M,si,,3.1185433720825975
+Bilbao,Albacete,AP-68,si,,68.02076435291158
+Bilbao,Albacete,R-3,si,,15.20311725613779
+Bilbao,Albacete,SIN REFERENCIA,si,,1.5903498263088967
+Bilbao,Alicante,AP-68,si,,72.56698331058043
+Bilbao,Almería,AP-68,si,,68.02076435291158
+Bilbao,Almería,SIN REFERENCIA,si,,1.5903498263088967
+Bilbao,Ávila,AP-68,si,,68.02076435291158
+Bilbao,Ávila,SIN REFERENCIA,si,,1.5903498263088967
+Bilbao,Badajoz,AP-68,si,,68.02076435291158
+Bilbao,Badajoz,SIN REFERENCIA,si,,1.5903498263088967
+Bilbao,Barcelona,AP-68,si,,72.56698331058043
+Bilbao,Burgos,AP-68,si,,68.02076435291158
+Bilbao,Burgos,SIN REFERENCIA,si,,1.5903498263088967
+Bilbao,Cáceres,AP-68,si,,68.02076435291158
+Bilbao,Cáceres,SIN REFERENCIA,si,,1.5903498263088967
+Bilbao,Cádiz,AP-68,si,,68.02076435291158
+Bilbao,Cádiz,SIN REFERENCIA,si,,1.5903498263088967
+Bilbao,Castellón de la Plana,AP-68,si,,72.56698331058043
+Bilbao,Ciudad Real,AP-68,si,,68.02076435291158
+Bilbao,Ciudad Real,SIN REFERENCIA,si,,1.5903498263088967
+Bilbao,Córdoba,AP-68,si,,68.02076435291158
+Bilbao,Córdoba,SIN REFERENCIA,si,,1.5903498263088967
+Bilbao,Cuenca,AP-68,si,,68.02076435291158
+Bilbao,Cuenca,R-3,si,,15.20311725613779
+Bilbao,Cuenca,SIN REFERENCIA,si,,1.5903498263088967
+Bilbao,Donostia-San Sebastián,AP-1;AP-8,si,,41.79006724136876
+Bilbao,Donostia-San Sebastián,AP-8,si,,31.2985850844651
+Bilbao,Donostia-San Sebastián,BI-626,si,,1.996689212606808
+Bilbao,Donostia-San Sebastián,SIN REFERENCIA,si,,2.777420774295457
+Bilbao,Girona,AP-68,si,,72.56698331058043
+Bilbao,Granada,AP-68,si,,68.02076435291158
+Bilbao,Granada,SIN REFERENCIA,si,,1.5903498263088967
+Bilbao,Guadalajara,AP-68,si,,68.02076435291158
+Bilbao,Guadalajara,R-2,si,,28.412678757236847
+Bilbao,Guadalajara,SIN REFERENCIA,si,,2.383700319328897
+Bilbao,Huelva,AP-68,si,,68.02076435291158
+Bilbao,Huelva,SIN REFERENCIA,si,,1.5903498263088967
+Bilbao,Huesca,AP-15,si,,12.799275176396574
+Bilbao,Huesca,AP-68,si,,35.56091127387737
+Bilbao,Huesca,N-622,si,,0.3738889417828222
+Bilbao,Huesca,SIN REFERENCIA,si,,1.231953488134864
+Bilbao,Jaén,AP-68,si,,68.02076435291158
+Bilbao,Jaén,SIN REFERENCIA,si,,1.5903498263088967
+Bilbao,León,AP-68,si,,68.02076435291158
+Bilbao,León,SIN REFERENCIA,si,,1.5903498263088967
+Bilbao,Lleida,AP-68,si,,72.56698331058043
+Bilbao,Logroño,AP-68,si,,72.56698331058043
+Bilbao,Madrid,AP-68,si,,68.02076435291158
+Bilbao,Madrid,SIN REFERENCIA,si,,1.5903498263088967
+Bilbao,Málaga,AP-68,si,,68.02076435291158
+Bilbao,Málaga,SIN REFERENCIA,si,,1.5903498263088967
+Bilbao,Murcia,AP-68,si,,68.02076435291158
+Bilbao,Murcia,R-3,si,,15.20311725613779
+Bilbao,Murcia,SIN REFERENCIA,si,,1.5903498263088967
+Bilbao,Ourense,AP-68,si,,68.02076435291158
+Bilbao,Ourense,SIN REFERENCIA,si,,1.5903498263088967
+Bilbao,Palencia,AP-68,si,,68.02076435291158
+Bilbao,Palencia,SIN REFERENCIA,si,,1.5903498263088967
+Bilbao,Pamplona,AP-15,si,,11.61963612971142
+Bilbao,Pamplona,AP-68,si,,35.56091127387737
+Bilbao,Pamplona,N-622,si,,0.3738889417828222
+Bilbao,Pamplona,PA-34,si,,0.010509972288029724
+Bilbao,Pamplona,SIN REFERENCIA,si,,2.51907150218941
+Bilbao,Pontevedra,AP-9,si,,102.9298977261074
+Bilbao,Pontevedra,AP-9M,si,,2.418551923968214
+Bilbao,Salamanca,AP-68,si,,68.02076435291158
+Bilbao,Salamanca,SIN REFERENCIA,si,,1.5903498263088967
+Bilbao,Segovia,AP-68,si,,68.02076435291158
+Bilbao,Segovia,SIN REFERENCIA,si,,1.5903498263088967
+Bilbao,Sevilla,AP-68,si,,68.02076435291158
+Bilbao,Sevilla,SIN REFERENCIA,si,,1.5903498263088967
+Bilbao,Soria,AP-68,si,,72.56698331058043
+Bilbao,Tarragona,AP-68,si,,72.56698331058043
+Bilbao,Teruel,AP-68,si,,72.56698331058043
+Bilbao,Toledo,AP-68,si,,68.02076435291158
+Bilbao,Toledo,SIN REFERENCIA,si,,1.5903498263088967
+Bilbao,Valencia,AP-68,si,,72.56698331058043
+Bilbao,Valladolid,AP-68,si,,68.02076435291158
+Bilbao,Valladolid,SIN REFERENCIA,si,,1.5903498263088967
+Bilbao,Vitoria-Gasteiz,AP-68,si,,35.56091127387737
+Bilbao,Vitoria-Gasteiz,N-622,si,,0.3738889417828222
+Bilbao,Vitoria-Gasteiz,SIN REFERENCIA,si,,1.231953488134864
+Bilbao,Zamora,AP-68,si,,68.02076435291158
+Bilbao,Zamora,SIN REFERENCIA,si,,1.5903498263088967
+Bilbao,Zaragoza,AP-68,si,,72.56698331058043
+Burgos,A Coruña,AP-71,si,,33.97364125606683
+Burgos,A Coruña,AP-9,si,,8.103699323663914
+Burgos,A Coruña,AP-9M,si,,3.1185433720825975
+Burgos,A Coruña,SIN REFERENCIA,si,,1.1778216935009211
+Burgos,Albacete,R-3,si,,15.20311725613779
+Burgos,Alicante,R-3,si,,15.20311725613779
+Burgos,Bilbao,AP-68,si,,68.13423128789289
+Burgos,Bilbao,SIN REFERENCIA,si,,2.2737403645618506
+Burgos,Cuenca,R-3,si,,15.20311725613779
+Burgos,Donostia-San Sebastián,AP-1,si,,39.07137868036988
+Burgos,Donostia-San Sebastián,AP-1;AP-8,si,,41.79006724136876
+Burgos,Donostia-San Sebastián,SIN REFERENCIA,si,,1.0049016862789535
+Burgos,Guadalajara,R-2,si,,28.412678757236847
+Burgos,Guadalajara,SIN REFERENCIA,si,,0.7933504930200003
+Burgos,Lugo,AP-71,si,,33.97364125606683
+Burgos,Lugo,SIN REFERENCIA,si,,1.1778216935009211
+Burgos,Murcia,R-3,si,,15.20311725613779
+Burgos,Oviedo,A-66,si,,0.4337582934844001
+Burgos,Oviedo,AP-66,si,,76.5726824551002
+Burgos,Oviedo,SIN REFERENCIA,si,,0.19176745047282864
+Burgos,Pamplona,AP-15,si,,11.61963612971142
+Burgos,Pamplona,PA-34,si,,0.010509972288029724
+Burgos,Pamplona,SIN REFERENCIA,si,,1.2871180140545457
+Burgos,Valencia,R-3,si,,15.20311725613779
+Cáceres,A Coruña,AP-9,si,,8.103699323663914
+Cáceres,A Coruña,AP-9M,si,,3.1185433720825975
+Cáceres,Bilbao,AP-68,si,,68.13423128789289
+Cáceres,Bilbao,SIN REFERENCIA,si,,2.2737403645618506
+Cáceres,Donostia-San Sebastián,AP-1,si,,39.07137868036988
+Cáceres,Donostia-San Sebastián,AP-1;AP-8,si,,41.79006724136876
+Cáceres,Donostia-San Sebastián,SIN REFERENCIA,si,,1.0049016862789535
+Cáceres,Oviedo,A-66,si,,0.4337582934844001
+Cáceres,Oviedo,AP-66,si,,76.5726824551002
+Cáceres,Oviedo,SIN REFERENCIA,si,,0.19176745047282864
+Cáceres,Pamplona,AP-15,si,,11.61963612971142
+Cáceres,Pamplona,PA-34,si,,0.010509972288029724
+Cáceres,Pamplona,SIN REFERENCIA,si,,1.2871180140545457
+Cáceres,Segovia,AP-51,si,,22.43540201382113
+Cáceres,Segovia,SIN REFERENCIA,si,,0.6290326280192609
+Cádiz,A Coruña,AP-9,si,,8.103699323663914
+Cádiz,A Coruña,AP-9M,si,,3.1185433720825975
+Cádiz,Almería,AP-7,si,,71.2975946036576
+Cádiz,Barcelona,C-32,si,,32.46770758095132
+Cádiz,Bilbao,AP-68,si,,68.13423128789289
+Cádiz,Bilbao,SIN REFERENCIA,si,,2.2737403645618506
+Cádiz,Donostia-San Sebastián,AP-1,si,,39.07137868036988
+Cádiz,Donostia-San Sebastián,AP-1;AP-8,si,,41.79006724136876
+Cádiz,Donostia-San Sebastián,SIN REFERENCIA,si,,1.0049016862789535
+Cádiz,Guadalajara,R-4,si,,52.81183212218603
+Cádiz,Huesca,R-4,si,,52.81183212218603
+Cádiz,Lleida,R-4,si,,52.81183212218603
+Cádiz,Málaga,AP-7,si,,71.2975946036576
+Cádiz,Oviedo,A-66,si,,0.4337582934844001
+Cádiz,Oviedo,AP-66,si,,76.5726824551002
+Cádiz,Oviedo,SIN REFERENCIA,si,,0.19176745047282864
+Cádiz,Pamplona,AP-15,si,,11.61963612971142
+Cádiz,Pamplona,PA-34,si,,0.010509972288029724
+Cádiz,Pamplona,SIN REFERENCIA,si,,1.2871180140545457
+Cádiz,Segovia,AP-6,si,,9.089070224290072
+Cádiz,Segovia,AP-61,si,,25.564709883398393
+Cádiz,Soria,R-4,si,,52.81183212218603
+Cádiz,Zaragoza,R-4,si,,52.81183212218603
+Castellón de la Plana,A Coruña,AP-6,si,,57.388109946824656
+Castellón de la Plana,A Coruña,AP-9,si,,8.103699323663914
+Castellón de la Plana,A Coruña,AP-9M,si,,3.1185433720825975
+Castellón de la Plana,Ávila,AP-51,si,,23.130485929878688
+Castellón de la Plana,Ávila,AP-6,si,,28.846515603936737
+Castellón de la Plana,Barcelona,C-32,si,,32.46770758095132
+Castellón de la Plana,Bilbao,AP-68,si,,72.99038709537305
+Castellón de la Plana,Cáceres,R-4,si,,4.744848399161171
+Castellón de la Plana,Cáceres,SIN REFERENCIA,si,,0.9470669056401533
+Castellón de la Plana,Donostia-San Sebastián,AP-15,si,,81.08846204230473
+Castellón de la Plana,Donostia-San Sebastián,SIN REFERENCIA,si,,0.008170951084131567
+Castellón de la Plana,León,AP-6,si,,57.388109946824656
+Castellón de la Plana,Lugo,AP-6,si,,57.388109946824656
+Castellón de la Plana,Ourense,AP-6,si,,57.388109946824656
+Castellón de la Plana,Oviedo,A-66,si,,0.4337582934844001
+Castellón de la Plana,Oviedo,AP-6,si,,57.388109946824656
+Castellón de la Plana,Oviedo,AP-66,si,,76.5726824551002
+Castellón de la Plana,Oviedo,SIN REFERENCIA,si,,0.19176745047282864
+Castellón de la Plana,Pamplona,AP-15,si,,68.70687168072405
+Castellón de la Plana,Pamplona,SIN REFERENCIA,si,,0.008170951084131567
+Castellón de la Plana,Pontevedra,AP-6,si,,57.388109946824656
+Castellón de la Plana,Salamanca,AP-51,si,,23.130485929878688
+Castellón de la Plana,Salamanca,AP-6,si,,28.846515603936737
+Castellón de la Plana,Santander,AP-68,si,,70.72061483292026
+Castellón de la Plana,Santander,AP-8,si,,14.235795967975564
+Castellón de la Plana,Segovia,AP-6,si,,9.089070224290072
+Castellón de la Plana,Segovia,AP-61,si,,25.564709883398393
+Castellón de la Plana,Valladolid,AP-6,si,,9.089070224290072
+Castellón de la Plana,Valladolid,AP-61,si,,25.564709883398393
+Castellón de la Plana,Zamora,AP-6,si,,57.388109946824656
+Ciudad Real,A Coruña,AP-6,si,,57.388109946824656
+Ciudad Real,A Coruña,AP-9,si,,8.103699323663914
+Ciudad Real,A Coruña,AP-9M,si,,3.1185433720825975
+Ciudad Real,Barcelona,C-32,si,,32.46770758095132
+Ciudad Real,Bilbao,AP-68,si,,68.13423128789289
+Ciudad Real,Bilbao,M-12,si,,3.448221038309856
+Ciudad Real,Bilbao,SIN REFERENCIA,si,,2.7954514553074823
+Ciudad Real,Burgos,M-12,si,,3.448221038309856
+Ciudad Real,Burgos,SIN REFERENCIA,si,,0.5217110907456313
+Ciudad Real,Donostia-San Sebastián,AP-1,si,,39.07137868036988
+Ciudad Real,Donostia-San Sebastián,AP-1;AP-8,si,,41.79006724136876
+Ciudad Real,Donostia-San Sebastián,M-12,si,,3.448221038309856
+Ciudad Real,Donostia-San Sebastián,SIN REFERENCIA,si,,1.5266127770245848
+Ciudad Real,León,AP-6,si,,57.388109946824656
+Ciudad Real,Lugo,AP-6,si,,57.388109946824656
+Ciudad Real,Ourense,AP-6,si,,57.388109946824656
+Ciudad Real,Oviedo,A-66,si,,0.4337582934844001
+Ciudad Real,Oviedo,AP-6,si,,57.388109946824656
+Ciudad Real,Oviedo,AP-66,si,,76.5726824551002
+Ciudad Real,Oviedo,SIN REFERENCIA,si,,0.19176745047282864
+Ciudad Real,Palencia,AP-6,si,,57.388109946824656
+Ciudad Real,Pamplona,AP-15,si,,60.56420534700082
+Ciudad Real,Pontevedra,AP-6,si,,57.388109946824656
+Ciudad Real,Santander,AP-6,si,,57.388109946824656
+Ciudad Real,Segovia,AP-6,si,,9.089070224290072
+Ciudad Real,Segovia,AP-61,si,,25.564709883398393
+Ciudad Real,Valladolid,AP-6,si,,9.089070224290072
+Ciudad Real,Valladolid,AP-61,si,,25.564709883398393
+Ciudad Real,Vitoria-Gasteiz,M-12,si,,3.448221038309856
+Ciudad Real,Vitoria-Gasteiz,SIN REFERENCIA,si,,0.5217110907456313
+Ciudad Real,Zamora,AP-6,si,,57.388109946824656
+Córdoba,A Coruña,AP-6,si,,57.388109946824656
+Córdoba,A Coruña,AP-9,si,,8.103699323663914
+Córdoba,A Coruña,AP-9M,si,,3.1185433720825975
+Córdoba,A Coruña,R-4,si,,52.81183212218603
+Córdoba,Ávila,AP-51,si,,23.130485929878688
+Córdoba,Ávila,AP-6,si,,28.846515603936737
+Córdoba,Ávila,R-4,si,,52.81183212218603
+Córdoba,Barcelona,C-32,si,,32.46770758095132
+Córdoba,Bilbao,AP-68,si,,68.13423128789289
+Córdoba,Bilbao,M-12,si,,3.448221038309856
+Córdoba,Bilbao,SIN REFERENCIA,si,,2.7954514553074823
+Córdoba,Burgos,M-12,si,,3.448221038309856
+Córdoba,Burgos,SIN REFERENCIA,si,,0.5217110907456313
+Córdoba,Donostia-San Sebastián,AP-1,si,,39.07137868036988
+Córdoba,Donostia-San Sebastián,AP-1;AP-8,si,,41.79006724136876
+Córdoba,Donostia-San Sebastián,M-12,si,,3.448221038309856
+Córdoba,Donostia-San Sebastián,SIN REFERENCIA,si,,1.5266127770245848
+Córdoba,Guadalajara,R-4,si,,52.81183212218603
+Córdoba,Huesca,R-4,si,,52.81183212218603
+Córdoba,León,AP-6,si,,57.388109946824656
+Córdoba,León,R-4,si,,52.81183212218603
+Córdoba,Lleida,R-4,si,,52.81183212218603
+Córdoba,Logroño,R-4,si,,52.81183212218603
+Córdoba,Lugo,AP-6,si,,57.388109946824656
+Córdoba,Lugo,R-4,si,,52.81183212218603
+Córdoba,Ourense,AP-6,si,,57.388109946824656
+Córdoba,Ourense,R-4,si,,52.81183212218603
+Córdoba,Oviedo,A-66,si,,0.4337582934844001
+Córdoba,Oviedo,AP-6,si,,57.388109946824656
+Córdoba,Oviedo,AP-66,si,,76.5726824551002
+Córdoba,Oviedo,R-4,si,,52.81183212218603
+Córdoba,Oviedo,SIN REFERENCIA,si,,0.19176745047282864
+Córdoba,Palencia,AP-6,si,,57.388109946824656
+Córdoba,Palencia,R-4,si,,52.81183212218603
+Córdoba,Pamplona,AP-15,si,,60.56420534700082
+Córdoba,Pamplona,R-4,si,,52.81183212218603
+Córdoba,Pontevedra,AP-6,si,,57.388109946824656
+Córdoba,Pontevedra,R-4,si,,52.81183212218603
+Córdoba,Santander,AP-6,si,,57.388109946824656
+Córdoba,Santander,R-4,si,,52.81183212218603
+Córdoba,Segovia,AP-6,si,,9.089070224290072
+Córdoba,Segovia,AP-61,si,,25.564709883398393
+Córdoba,Segovia,R-4,si,,52.81183212218603
+Córdoba,Soria,R-4,si,,52.81183212218603
+Córdoba,Valladolid,AP-6,si,,9.089070224290072
+Córdoba,Valladolid,AP-61,si,,25.564709883398393
+Córdoba,Valladolid,R-4,si,,52.81183212218603
+Córdoba,Vitoria-Gasteiz,M-12,si,,3.448221038309856
+Córdoba,Vitoria-Gasteiz,SIN REFERENCIA,si,,0.5217110907456313
+Córdoba,Zaragoza,R-4,si,,52.81183212218603
+Cuenca,A Coruña,AP-6,si,,57.388109946824656
+Cuenca,A Coruña,AP-9,si,,8.103699323663914
+Cuenca,A Coruña,AP-9M,si,,3.1185433720825975
+Cuenca,Ávila,AP-51,si,,23.130485929878688
+Cuenca,Ávila,AP-6,si,,28.846515603936737
+Cuenca,Badajoz,R-4,si,,4.744848399161171
+Cuenca,Badajoz,SIN REFERENCIA,si,,0.9470669056401533
+Cuenca,Barcelona,C-32,si,,32.46770758095132
+Cuenca,Bilbao,AP-68,si,,68.13423128789289
+Cuenca,Bilbao,R-3,si,,14.731722004331873
+Cuenca,Bilbao,SIN REFERENCIA,si,,2.2737403645618506
+Cuenca,Burgos,R-3,si,,14.731722004331873
+Cuenca,Cáceres,R-4,si,,4.744848399161171
+Cuenca,Cáceres,SIN REFERENCIA,si,,0.9470669056401533
+Cuenca,Donostia-San Sebastián,AP-1,si,,39.07137868036988
+Cuenca,Donostia-San Sebastián,AP-1;AP-8,si,,41.79006724136876
+Cuenca,Donostia-San Sebastián,R-3,si,,14.731722004331873
+Cuenca,Donostia-San Sebastián,SIN REFERENCIA,si,,1.0049016862789535
+Cuenca,León,AP-6,si,,57.388109946824656
+Cuenca,Lugo,AP-6,si,,57.388109946824656
+Cuenca,Ourense,AP-6,si,,57.388109946824656
+Cuenca,Oviedo,A-66,si,,0.4337582934844001
+Cuenca,Oviedo,AP-6,si,,57.388109946824656
+Cuenca,Oviedo,AP-66,si,,76.5726824551002
+Cuenca,Oviedo,SIN REFERENCIA,si,,0.19176745047282864
+Cuenca,Palencia,AP-6,si,,57.388109946824656
+Cuenca,Pamplona,AP-15,si,,60.56420534700082
+Cuenca,Pontevedra,AP-6,si,,57.388109946824656
+Cuenca,Salamanca,AP-51,si,,23.130485929878688
+Cuenca,Salamanca,AP-6,si,,28.846515603936737
+Cuenca,Santander,R-3,si,,14.731722004331873
+Cuenca,Segovia,AP-6,si,,9.089070224290072
+Cuenca,Segovia,AP-61,si,,25.564709883398393
+Cuenca,Toledo,R-4,si,,4.744848399161171
+Cuenca,Toledo,SIN REFERENCIA,si,,0.9470669056401533
+Cuenca,Valladolid,AP-6,si,,9.089070224290072
+Cuenca,Valladolid,AP-61,si,,25.564709883398393
+Cuenca,Vitoria-Gasteiz,R-3,si,,14.731722004331873
+Cuenca,Zamora,AP-6,si,,57.388109946824656
+Donostia-San Sebastián,A Coruña,AP-1;AP-8,si,,34.29935595832693
+Donostia-San Sebastián,A Coruña,AP-8,si,,31.45054151660657
+Donostia-San Sebastián,A Coruña,AP-9,si,,8.103699323663914
+Donostia-San Sebastián,A Coruña,AP-9M,si,,3.1185433720825975
+Donostia-San Sebastián,A Coruña,DO,si,,6.911271680409008
+Donostia-San Sebastián,A Coruña,GI-20,si,,2.584459962869035
+Donostia-San Sebastián,A Coruña,SIN REFERENCIA,si,,2.480488673903346
+Donostia-San Sebastián,Albacete,AP-1,si,,39.38254037168776
+Donostia-San Sebastián,Albacete,AP-1;AP-8,si,,34.29935595832693
+Donostia-San Sebastián,Albacete,DO,si,,6.911271680409008
+Donostia-San Sebastián,Albacete,GI-20,si,,2.584459962869035
+Donostia-San Sebastián,Albacete,R-3,si,,15.20311725613779
+Donostia-San Sebastián,Albacete,SIN REFERENCIA,si,,0.6218937927429662
+Donostia-San Sebastián,Alicante,AP-15,si,,82.24677063085518
+Donostia-San Sebastián,Almería,AP-15,si,,82.24677063085518
+Donostia-San Sebastián,Ávila,AP-1,si,,39.38254037168776
+Donostia-San Sebastián,Ávila,AP-1;AP-8,si,,34.29935595832693
+Donostia-San Sebastián,Ávila,DO,si,,6.911271680409008
+Donostia-San Sebastián,Ávila,GI-20,si,,2.584459962869035
+Donostia-San Sebastián,Ávila,SIN REFERENCIA,si,,0.6218937927429662
+Donostia-San Sebastián,Badajoz,AP-1,si,,39.38254037168776
+Donostia-San Sebastián,Badajoz,AP-1;AP-8,si,,34.29935595832693
+Donostia-San Sebastián,Badajoz,DO,si,,6.911271680409008
+Donostia-San Sebastián,Badajoz,GI-20,si,,2.584459962869035
+Donostia-San Sebastián,Badajoz,SIN REFERENCIA,si,,0.6218937927429662
+Donostia-San Sebastián,Barcelona,AP-15,si,,12.799275176396574
+Donostia-San Sebastián,Bilbao,AP-1;AP-8,si,,34.29935595832693
+Donostia-San Sebastián,Bilbao,AP-8,si,,31.45054151660657
+Donostia-San Sebastián,Bilbao,DO,si,,6.911271680409008
+Donostia-San Sebastián,Bilbao,GI-20,si,,2.584459962869035
+Donostia-San Sebastián,Bilbao,SIN REFERENCIA,si,,2.480488673903346
+Donostia-San Sebastián,Burgos,AP-1,si,,39.38254037168776
+Donostia-San Sebastián,Burgos,AP-1;AP-8,si,,34.29935595832693
+Donostia-San Sebastián,Burgos,DO,si,,6.911271680409008
+Donostia-San Sebastián,Burgos,GI-20,si,,2.584459962869035
+Donostia-San Sebastián,Burgos,SIN REFERENCIA,si,,0.6218937927429662
+Donostia-San Sebastián,Cáceres,AP-1,si,,39.38254037168776
+Donostia-San Sebastián,Cáceres,AP-1;AP-8,si,,34.29935595832693
+Donostia-San Sebastián,Cáceres,DO,si,,6.911271680409008
+Donostia-San Sebastián,Cáceres,GI-20,si,,2.584459962869035
+Donostia-San Sebastián,Cáceres,SIN REFERENCIA,si,,0.6218937927429662
+Donostia-San Sebastián,Cádiz,AP-1,si,,39.38254037168776
+Donostia-San Sebastián,Cádiz,AP-1;AP-8,si,,34.29935595832693
+Donostia-San Sebastián,Cádiz,DO,si,,6.911271680409008
+Donostia-San Sebastián,Cádiz,GI-20,si,,2.584459962869035
+Donostia-San Sebastián,Cádiz,SIN REFERENCIA,si,,0.6218937927429662
+Donostia-San Sebastián,Castellón de la Plana,AP-15,si,,82.24677063085518
+Donostia-San Sebastián,Ciudad Real,AP-1,si,,39.38254037168776
+Donostia-San Sebastián,Ciudad Real,AP-1;AP-8,si,,34.29935595832693
+Donostia-San Sebastián,Ciudad Real,DO,si,,6.911271680409008
+Donostia-San Sebastián,Ciudad Real,GI-20,si,,2.584459962869035
+Donostia-San Sebastián,Ciudad Real,SIN REFERENCIA,si,,0.6218937927429662
+Donostia-San Sebastián,Córdoba,AP-1,si,,39.38254037168776
+Donostia-San Sebastián,Córdoba,AP-1;AP-8,si,,34.29935595832693
+Donostia-San Sebastián,Córdoba,DO,si,,6.911271680409008
+Donostia-San Sebastián,Córdoba,GI-20,si,,2.584459962869035
+Donostia-San Sebastián,Córdoba,SIN REFERENCIA,si,,0.6218937927429662
+Donostia-San Sebastián,Cuenca,AP-1,si,,39.38254037168776
+Donostia-San Sebastián,Cuenca,AP-1;AP-8,si,,34.29935595832693
+Donostia-San Sebastián,Cuenca,DO,si,,6.911271680409008
+Donostia-San Sebastián,Cuenca,GI-20,si,,2.584459962869035
+Donostia-San Sebastián,Cuenca,R-3,si,,15.20311725613779
+Donostia-San Sebastián,Cuenca,SIN REFERENCIA,si,,0.6218937927429662
+Donostia-San Sebastián,Girona,AP-15,si,,12.799275176396574
+Donostia-San Sebastián,Granada,AP-1,si,,39.38254037168776
+Donostia-San Sebastián,Granada,AP-1;AP-8,si,,34.29935595832693
+Donostia-San Sebastián,Granada,DO,si,,6.911271680409008
+Donostia-San Sebastián,Granada,GI-20,si,,2.584459962869035
+Donostia-San Sebastián,Granada,SIN REFERENCIA,si,,0.6218937927429662
+Donostia-San Sebastián,Guadalajara,AP-15,si,,75.20234120525038
+Donostia-San Sebastián,Huelva,AP-1,si,,39.38254037168776
+Donostia-San Sebastián,Huelva,AP-1;AP-8,si,,34.29935595832693
+Donostia-San Sebastián,Huelva,DO,si,,6.911271680409008
+Donostia-San Sebastián,Huelva,GI-20,si,,2.584459962869035
+Donostia-San Sebastián,Huelva,SIN REFERENCIA,si,,0.6218937927429662
+Donostia-San Sebastián,Huesca,AP-15,si,,12.799275176396574
+Donostia-San Sebastián,Jaén,AP-1,si,,39.38254037168776
+Donostia-San Sebastián,Jaén,AP-1;AP-8,si,,34.29935595832693
+Donostia-San Sebastián,Jaén,DO,si,,6.911271680409008
+Donostia-San Sebastián,Jaén,GI-20,si,,2.584459962869035
+Donostia-San Sebastián,Jaén,SIN REFERENCIA,si,,0.6218937927429662
+Donostia-San Sebastián,León,AP-1,si,,39.38254037168776
+Donostia-San Sebastián,León,AP-1;AP-8,si,,34.29935595832693
+Donostia-San Sebastián,León,DO,si,,6.911271680409008
+Donostia-San Sebastián,León,GI-20,si,,2.584459962869035
+Donostia-San Sebastián,León,SIN REFERENCIA,si,,0.6218937927429662
+Donostia-San Sebastián,Lleida,AP-15,si,,12.799275176396574
+Donostia-San Sebastián,Logroño,AP-15,si,,12.799275176396574
+Donostia-San Sebastián,Lugo,AP-1,si,,39.38254037168776
+Donostia-San Sebastián,Lugo,AP-1;AP-8,si,,34.29935595832693
+Donostia-San Sebastián,Lugo,AP-71,si,,33.97364125606683
+Donostia-San Sebastián,Lugo,DO,si,,6.911271680409008
+Donostia-San Sebastián,Lugo,GI-20,si,,2.584459962869035
+Donostia-San Sebastián,Lugo,SIN REFERENCIA,si,,1.799715486243887
+Donostia-San Sebastián,Madrid,AP-1,si,,39.38254037168776
+Donostia-San Sebastián,Madrid,AP-1;AP-8,si,,34.29935595832693
+Donostia-San Sebastián,Madrid,DO,si,,6.911271680409008
+Donostia-San Sebastián,Madrid,GI-20,si,,2.584459962869035
+Donostia-San Sebastián,Madrid,SIN REFERENCIA,si,,0.6218937927429662
+Donostia-San Sebastián,Málaga,AP-1,si,,39.38254037168776
+Donostia-San Sebastián,Málaga,AP-1;AP-8,si,,34.29935595832693
+Donostia-San Sebastián,Málaga,DO,si,,6.911271680409008
+Donostia-San Sebastián,Málaga,GI-20,si,,2.584459962869035
+Donostia-San Sebastián,Málaga,SIN REFERENCIA,si,,0.6218937927429662
+Donostia-San Sebastián,Murcia,AP-15,si,,82.24677063085518
+Donostia-San Sebastián,Ourense,AP-1,si,,39.38254037168776
+Donostia-San Sebastián,Ourense,AP-1;AP-8,si,,34.29935595832693
+Donostia-San Sebastián,Ourense,DO,si,,6.911271680409008
+Donostia-San Sebastián,Ourense,GI-20,si,,2.584459962869035
+Donostia-San Sebastián,Ourense,SIN REFERENCIA,si,,0.6218937927429662
+Donostia-San Sebastián,Oviedo,AP-1;AP-8,si,,34.29935595832693
+Donostia-San Sebastián,Oviedo,AP-8,si,,31.45054151660657
+Donostia-San Sebastián,Oviedo,DO,si,,6.911271680409008
+Donostia-San Sebastián,Oviedo,GI-20,si,,2.584459962869035
+Donostia-San Sebastián,Oviedo,SIN REFERENCIA,si,,2.480488673903346
+Donostia-San Sebastián,Palencia,AP-1,si,,39.38254037168776
+Donostia-San Sebastián,Palencia,AP-1;AP-8,si,,34.29935595832693
+Donostia-San Sebastián,Palencia,DO,si,,6.911271680409008
+Donostia-San Sebastián,Palencia,GI-20,si,,2.584459962869035
+Donostia-San Sebastián,Palencia,SIN REFERENCIA,si,,0.6218937927429662
+Donostia-San Sebastián,Pamplona,AP-15,si,,11.61963612971142
+Donostia-San Sebastián,Pamplona,PA-34,si,,0.010509972288029724
+Donostia-San Sebastián,Pamplona,SIN REFERENCIA,si,,1.2871180140545457
+Donostia-San Sebastián,Pontevedra,AP-1;AP-8,si,,34.29935595832693
+Donostia-San Sebastián,Pontevedra,AP-8,si,,31.45054151660657
+Donostia-San Sebastián,Pontevedra,AP-9,si,,102.9298977261074
+Donostia-San Sebastián,Pontevedra,AP-9M,si,,2.418551923968214
+Donostia-San Sebastián,Pontevedra,DO,si,,6.911271680409008
+Donostia-San Sebastián,Pontevedra,GI-20,si,,2.584459962869035
+Donostia-San Sebastián,Pontevedra,SIN REFERENCIA,si,,2.480488673903346
+Donostia-San Sebastián,Salamanca,AP-1,si,,39.38254037168776
+Donostia-San Sebastián,Salamanca,AP-1;AP-8,si,,34.29935595832693
+Donostia-San Sebastián,Salamanca,DO,si,,6.911271680409008
+Donostia-San Sebastián,Salamanca,GI-20,si,,2.584459962869035
+Donostia-San Sebastián,Salamanca,SIN REFERENCIA,si,,0.6218937927429662
+Donostia-San Sebastián,Santander,AP-1;AP-8,si,,34.29935595832693
+Donostia-San Sebastián,Santander,AP-8,si,,31.45054151660657
+Donostia-San Sebastián,Santander,DO,si,,6.911271680409008
+Donostia-San Sebastián,Santander,GI-20,si,,2.584459962869035
+Donostia-San Sebastián,Santander,SIN REFERENCIA,si,,2.480488673903346
+Donostia-San Sebastián,Segovia,AP-1,si,,39.38254037168776
+Donostia-San Sebastián,Segovia,AP-1;AP-8,si,,34.29935595832693
+Donostia-San Sebastián,Segovia,DO,si,,6.911271680409008
+Donostia-San Sebastián,Segovia,GI-20,si,,2.584459962869035
+Donostia-San Sebastián,Segovia,SIN REFERENCIA,si,,0.6218937927429662
+Donostia-San Sebastián,Sevilla,AP-1,si,,39.38254037168776
+Donostia-San Sebastián,Sevilla,AP-1;AP-8,si,,34.29935595832693
+Donostia-San Sebastián,Sevilla,DO,si,,6.911271680409008
+Donostia-San Sebastián,Sevilla,GI-20,si,,2.584459962869035
+Donostia-San Sebastián,Sevilla,SIN REFERENCIA,si,,0.6218937927429662
+Donostia-San Sebastián,Soria,AP-15,si,,75.20234120525038
+Donostia-San Sebastián,Tarragona,AP-15,si,,82.24677063085518
+Donostia-San Sebastián,Teruel,AP-15,si,,82.24677063085518
+Donostia-San Sebastián,Toledo,AP-1,si,,39.38254037168776
+Donostia-San Sebastián,Toledo,AP-1;AP-8,si,,34.29935595832693
+Donostia-San Sebastián,Toledo,DO,si,,6.911271680409008
+Donostia-San Sebastián,Toledo,GI-20,si,,2.584459962869035
+Donostia-San Sebastián,Toledo,SIN REFERENCIA,si,,0.6218937927429662
+Donostia-San Sebastián,Valencia,AP-15,si,,82.24677063085518
+Donostia-San Sebastián,Valladolid,AP-1,si,,39.38254037168776
+Donostia-San Sebastián,Valladolid,AP-1;AP-8,si,,34.29935595832693
+Donostia-San Sebastián,Valladolid,DO,si,,6.911271680409008
+Donostia-San Sebastián,Valladolid,GI-20,si,,2.584459962869035
+Donostia-San Sebastián,Valladolid,SIN REFERENCIA,si,,0.6218937927429662
+Donostia-San Sebastián,Vitoria-Gasteiz,AP-1,si,,39.38254037168776
+Donostia-San Sebastián,Vitoria-Gasteiz,AP-1;AP-8,si,,34.29935595832693
+Donostia-San Sebastián,Vitoria-Gasteiz,DO,si,,6.911271680409008
+Donostia-San Sebastián,Vitoria-Gasteiz,GI-20,si,,2.584459962869035
+Donostia-San Sebastián,Vitoria-Gasteiz,SIN REFERENCIA,si,,0.6218937927429662
+Donostia-San Sebastián,Zamora,AP-1,si,,39.38254037168776
+Donostia-San Sebastián,Zamora,AP-1;AP-8,si,,34.29935595832693
+Donostia-San Sebastián,Zamora,DO,si,,6.911271680409008
+Donostia-San Sebastián,Zamora,GI-20,si,,2.584459962869035
+Donostia-San Sebastián,Zamora,SIN REFERENCIA,si,,0.6218937927429662
+Donostia-San Sebastián,Zaragoza,AP-15,si,,82.24677063085518
+Girona,A Coruña,AP-71,si,,33.97364125606683
+Girona,A Coruña,AP-9,si,,8.103699323663914
+Girona,A Coruña,AP-9M,si,,3.1185433720825975
+Girona,A Coruña,SIN REFERENCIA,si,,1.1778216935009211
+Girona,Ávila,AP-51,si,,23.130485929878688
+Girona,Ávila,AP-6,si,,28.846515603936737
+Girona,Ávila,R-2,si,,55.65246944733111
+Girona,Bilbao,AP-68,si,,72.99038709537305
+Girona,Donostia-San Sebastián,AP-15,si,,12.381590361580669
+Girona,Lugo,AP-71,si,,33.97364125606683
+Girona,Lugo,SIN REFERENCIA,si,,1.1778216935009211
+Girona,Oviedo,AP-68,si,,70.72061483292026
+Girona,Oviedo,AP-8,si,,14.235795967975564
+Girona,Salamanca,AP-51,si,,23.130485929878688
+Girona,Salamanca,AP-6,si,,28.846515603936737
+Girona,Salamanca,R-2,si,,55.65246944733111
+Girona,Santander,AP-68,si,,70.72061483292026
+Girona,Santander,AP-8,si,,14.235795967975564
+Girona,Segovia,AP-6,si,,9.089070224290072
+Girona,Segovia,AP-61,si,,25.564709883398393
+Girona,Segovia,R-2,si,,55.65246944733111
+Granada,A Coruña,AP-6,si,,57.388109946824656
+Granada,A Coruña,AP-9,si,,8.103699323663914
+Granada,A Coruña,AP-9M,si,,3.1185433720825975
+Granada,A Coruña,R-4,si,,52.81183212218603
+Granada,Ávila,AP-51,si,,23.130485929878688
+Granada,Ávila,AP-6,si,,28.846515603936737
+Granada,Ávila,R-4,si,,52.81183212218603
+Granada,Barcelona,C-32,si,,32.46770758095132
+Granada,Bilbao,AP-68,si,,68.13423128789289
+Granada,Bilbao,M-12,si,,3.448221038309856
+Granada,Bilbao,SIN REFERENCIA,si,,2.7954514553074823
+Granada,Burgos,M-12,si,,3.448221038309856
+Granada,Burgos,SIN REFERENCIA,si,,0.5217110907456313
+Granada,Donostia-San Sebastián,AP-1,si,,39.07137868036988
+Granada,Donostia-San Sebastián,AP-1;AP-8,si,,41.79006724136876
+Granada,Donostia-San Sebastián,M-12,si,,3.448221038309856
+Granada,Donostia-San Sebastián,SIN REFERENCIA,si,,1.5266127770245848
+Granada,Guadalajara,R-4,si,,52.81183212218603
+Granada,Huesca,R-4,si,,52.81183212218603
+Granada,León,AP-6,si,,57.388109946824656
+Granada,León,R-4,si,,52.81183212218603
+Granada,Logroño,R-4,si,,52.81183212218603
+Granada,Lugo,AP-6,si,,57.388109946824656
+Granada,Lugo,R-4,si,,52.81183212218603
+Granada,Ourense,AP-6,si,,57.388109946824656
+Granada,Ourense,R-4,si,,52.81183212218603
+Granada,Oviedo,A-66,si,,0.4337582934844001
+Granada,Oviedo,AP-6,si,,57.388109946824656
+Granada,Oviedo,AP-66,si,,76.5726824551002
+Granada,Oviedo,R-4,si,,52.81183212218603
+Granada,Oviedo,SIN REFERENCIA,si,,0.19176745047282864
+Granada,Palencia,AP-6,si,,57.388109946824656
+Granada,Palencia,R-4,si,,52.81183212218603
+Granada,Pamplona,AP-15,si,,60.56420534700082
+Granada,Pamplona,R-4,si,,52.81183212218603
+Granada,Pontevedra,AP-6,si,,57.388109946824656
+Granada,Pontevedra,R-4,si,,52.81183212218603
+Granada,Salamanca,AP-51,si,,23.130485929878688
+Granada,Salamanca,AP-6,si,,28.846515603936737
+Granada,Salamanca,R-4,si,,52.81183212218603
+Granada,Santander,AP-6,si,,57.388109946824656
+Granada,Santander,R-4,si,,52.81183212218603
+Granada,Segovia,AP-6,si,,9.089070224290072
+Granada,Segovia,AP-61,si,,25.564709883398393
+Granada,Segovia,R-4,si,,52.81183212218603
+Granada,Soria,R-4,si,,52.81183212218603
+Granada,Valladolid,AP-6,si,,9.089070224290072
+Granada,Valladolid,AP-61,si,,25.564709883398393
+Granada,Valladolid,R-4,si,,52.81183212218603
+Granada,Vitoria-Gasteiz,M-12,si,,3.448221038309856
+Granada,Vitoria-Gasteiz,SIN REFERENCIA,si,,0.5217110907456313
+Granada,Zamora,AP-6,si,,57.388109946824656
+Granada,Zamora,R-4,si,,52.81183212218603
+Granada,Zaragoza,R-4,si,,52.81183212218603
+Guadalajara,A Coruña,AP-6,si,,57.388109946824656
+Guadalajara,A Coruña,AP-9,si,,8.103699323663914
+Guadalajara,A Coruña,AP-9M,si,,3.1185433720825975
+Guadalajara,Albacete,R-3,si,,14.991954873591006
+Guadalajara,Alicante,R-3,si,,14.991954873591006
+Guadalajara,Ávila,AP-51,si,,23.130485929878688
+Guadalajara,Ávila,AP-6,si,,28.846515603936737
+Guadalajara,Bilbao,AP-68,si,,68.13423128789289
+Guadalajara,Bilbao,R-2,si,,17.449362352943787
+Guadalajara,Bilbao,SIN REFERENCIA,si,,3.5405322294145862
+Guadalajara,Burgos,R-2,si,,17.449362352943787
+Guadalajara,Burgos,SIN REFERENCIA,si,,1.2667918648527352
+Guadalajara,Donostia-San Sebastián,AP-15,si,,72.9457957085815
+Guadalajara,León,AP-6,si,,57.388109946824656
+Guadalajara,Lugo,AP-6,si,,57.388109946824656
+Guadalajara,Murcia,R-3,si,,14.991954873591006
+Guadalajara,Ourense,AP-6,si,,57.388109946824656
+Guadalajara,Oviedo,A-66,si,,0.4337582934844001
+Guadalajara,Oviedo,AP-6,si,,57.388109946824656
+Guadalajara,Oviedo,AP-66,si,,76.5726824551002
+Guadalajara,Oviedo,SIN REFERENCIA,si,,0.19176745047282864
+Guadalajara,Palencia,R-2,si,,17.449362352943787
+Guadalajara,Palencia,SIN REFERENCIA,si,,1.2667918648527352
+Guadalajara,Pamplona,AP-15,si,,60.56420534700082
+Guadalajara,Pontevedra,AP-6,si,,57.388109946824656
+Guadalajara,Salamanca,AP-51,si,,23.130485929878688
+Guadalajara,Salamanca,AP-6,si,,28.846515603936737
+Guadalajara,Santander,R-2,si,,17.449362352943787
+Guadalajara,Santander,SIN REFERENCIA,si,,1.2667918648527352
+Guadalajara,Segovia,AP-6,si,,9.089070224290072
+Guadalajara,Segovia,AP-61,si,,25.564709883398393
+Guadalajara,Valencia,R-3,si,,14.991954873591006
+Guadalajara,Valladolid,AP-6,si,,9.089070224290072
+Guadalajara,Valladolid,AP-61,si,,25.564709883398393
+Guadalajara,Vitoria-Gasteiz,R-2,si,,17.449362352943787
+Guadalajara,Vitoria-Gasteiz,SIN REFERENCIA,si,,1.2667918648527352
+Guadalajara,Zamora,AP-6,si,,57.388109946824656
+Huelva,A Coruña,AP-9,si,,8.103699323663914
+Huelva,A Coruña,AP-9M,si,,3.1185433720825975
+Huelva,Barcelona,C-32,si,,32.46770758095132
+Huelva,Bilbao,AP-68,si,,68.13423128789289
+Huelva,Bilbao,SIN REFERENCIA,si,,2.2737403645618506
+Huelva,Donostia-San Sebastián,AP-1,si,,39.07137868036988
+Huelva,Donostia-San Sebastián,AP-1;AP-8,si,,41.79006724136876
+Huelva,Donostia-San Sebastián,SIN REFERENCIA,si,,1.0049016862789535
+Huelva,Oviedo,A-66,si,,0.4337582934844001
+Huelva,Oviedo,AP-66,si,,76.5726824551002
+Huelva,Oviedo,SIN REFERENCIA,si,,0.19176745047282864
+Huelva,Pamplona,AP-15,si,,11.61963612971142
+Huelva,Pamplona,PA-34,si,,0.010509972288029724
+Huelva,Pamplona,SIN REFERENCIA,si,,1.2871180140545457
+Huelva,Segovia,AP-6,si,,9.089070224290072
+Huelva,Segovia,AP-61,si,,25.564709883398393
+Huesca,A Coruña,AP-71,si,,33.97364125606683
+Huesca,A Coruña,AP-9,si,,8.103699323663914
+Huesca,A Coruña,AP-9M,si,,3.1185433720825975
+Huesca,A Coruña,SIN REFERENCIA,si,,1.1778216935009211
+Huesca,Ávila,AP-51,si,,23.130485929878688
+Huesca,Ávila,AP-6,si,,28.846515603936737
+Huesca,Ávila,R-2,si,,55.65246944733111
+Huesca,Bilbao,AP-15,si,,12.381590361580669
+Huesca,Bilbao,AP-68,si,,35.821710986408796
+Huesca,Bilbao,N-622,si,,0.7229987617998674
+Huesca,Bilbao,SIN REFERENCIA,si,,0.9376296859347366
+Huesca,Donostia-San Sebastián,AP-15,si,,12.381590361580669
+Huesca,Lugo,AP-71,si,,33.97364125606683
+Huesca,Lugo,SIN REFERENCIA,si,,1.1778216935009211
+Huesca,Oviedo,AP-15,si,,12.381590361580669
+Huesca,Oviedo,AP-68,si,,33.551938723956006
+Huesca,Oviedo,AP-8,si,,14.235795967975564
+Huesca,Oviedo,N-622,si,,0.7229987617998674
+Huesca,Oviedo,SIN REFERENCIA,si,,0.9376296859347366
+Huesca,Salamanca,AP-51,si,,23.130485929878688
+Huesca,Salamanca,AP-6,si,,28.846515603936737
+Huesca,Salamanca,R-2,si,,55.65246944733111
+Huesca,Santander,AP-15,si,,12.381590361580669
+Huesca,Santander,AP-68,si,,33.551938723956006
+Huesca,Santander,AP-8,si,,14.235795967975564
+Huesca,Santander,N-622,si,,0.7229987617998674
+Huesca,Santander,SIN REFERENCIA,si,,0.9376296859347366
+Huesca,Segovia,AP-6,si,,9.089070224290072
+Huesca,Segovia,AP-61,si,,25.564709883398393
+Huesca,Segovia,R-2,si,,55.65246944733111
+Huesca,Vitoria-Gasteiz,AP-15,si,,12.381590361580669
+Jaén,A Coruña,AP-6,si,,57.388109946824656
+Jaén,A Coruña,AP-9,si,,8.103699323663914
+Jaén,A Coruña,AP-9M,si,,3.1185433720825975
+Jaén,A Coruña,R-4,si,,52.81183212218603
+Jaén,Ávila,AP-51,si,,23.130485929878688
+Jaén,Ávila,AP-6,si,,28.846515603936737
+Jaén,Ávila,R-4,si,,52.81183212218603
+Jaén,Barcelona,C-32,si,,32.46770758095132
+Jaén,Bilbao,AP-68,si,,68.13423128789289
+Jaén,Bilbao,M-12,si,,3.448221038309856
+Jaén,Bilbao,SIN REFERENCIA,si,,2.7954514553074823
+Jaén,Burgos,M-12,si,,3.448221038309856
+Jaén,Burgos,SIN REFERENCIA,si,,0.5217110907456313
+Jaén,Donostia-San Sebastián,AP-1,si,,39.07137868036988
+Jaén,Donostia-San Sebastián,AP-1;AP-8,si,,41.79006724136876
+Jaén,Donostia-San Sebastián,M-12,si,,3.448221038309856
+Jaén,Donostia-San Sebastián,SIN REFERENCIA,si,,1.5266127770245848
+Jaén,Guadalajara,R-4,si,,52.81183212218603
+Jaén,Huesca,R-4,si,,52.81183212218603
+Jaén,León,AP-6,si,,57.388109946824656
+Jaén,León,R-4,si,,52.81183212218603
+Jaén,Lleida,R-4,si,,52.81183212218603
+Jaén,Logroño,R-4,si,,52.81183212218603
+Jaén,Lugo,AP-6,si,,57.388109946824656
+Jaén,Lugo,R-4,si,,52.81183212218603
+Jaén,Ourense,AP-6,si,,57.388109946824656
+Jaén,Ourense,R-4,si,,52.81183212218603
+Jaén,Oviedo,A-66,si,,0.4337582934844001
+Jaén,Oviedo,AP-6,si,,57.388109946824656
+Jaén,Oviedo,AP-66,si,,76.5726824551002
+Jaén,Oviedo,R-4,si,,52.81183212218603
+Jaén,Oviedo,SIN REFERENCIA,si,,0.19176745047282864
+Jaén,Palencia,AP-6,si,,57.388109946824656
+Jaén,Palencia,R-4,si,,52.81183212218603
+Jaén,Pamplona,AP-15,si,,60.56420534700082
+Jaén,Pamplona,R-4,si,,52.81183212218603
+Jaén,Pontevedra,AP-6,si,,57.388109946824656
+Jaén,Pontevedra,R-4,si,,52.81183212218603
+Jaén,Salamanca,AP-51,si,,23.130485929878688
+Jaén,Salamanca,AP-6,si,,28.846515603936737
+Jaén,Salamanca,R-4,si,,52.81183212218603
+Jaén,Santander,AP-6,si,,57.388109946824656
+Jaén,Santander,R-4,si,,52.81183212218603
+Jaén,Segovia,AP-6,si,,9.089070224290072
+Jaén,Segovia,AP-61,si,,25.564709883398393
+Jaén,Segovia,R-4,si,,52.81183212218603
+Jaén,Soria,R-4,si,,52.81183212218603
+Jaén,Valladolid,AP-6,si,,9.089070224290072
+Jaén,Valladolid,AP-61,si,,25.564709883398393
+Jaén,Valladolid,R-4,si,,52.81183212218603
+Jaén,Vitoria-Gasteiz,M-12,si,,3.448221038309856
+Jaén,Vitoria-Gasteiz,SIN REFERENCIA,si,,0.5217110907456313
+Jaén,Zamora,AP-6,si,,57.388109946824656
+Jaén,Zamora,R-4,si,,52.81183212218603
+Jaén,Zaragoza,R-4,si,,52.81183212218603
+León,A Coruña,AP-71,si,,34.995100699282425
+León,A Coruña,AP-9,si,,8.103699323663914
+León,A Coruña,AP-9M,si,,3.1185433720825975
+León,Albacete,AP-36,si,,118.5608711939573
+León,Albacete,AP-6,si,,56.35103048936333
+León,Albacete,R-4,si,,29.022807818911147
+León,Albacete,SIN REFERENCIA,si,,0.8783468302750279
+León,Alicante,AP-36,si,,118.5608711939573
+León,Alicante,AP-6,si,,56.35103048936333
+León,Alicante,R-4,si,,29.022807818911147
+León,Alicante,SIN REFERENCIA,si,,0.8783468302750279
+León,Almería,AP-6,si,,56.35103048936333
+León,Almería,R-4,si,,52.88072074206467
+León,Bilbao,AP-68,si,,68.13423128789289
+León,Bilbao,SIN REFERENCIA,si,,2.2737403645618506
+León,Castellón de la Plana,AP-6,si,,56.35103048936333
+León,Castellón de la Plana,R-3,si,,25.320749694144055
+León,Ciudad Real,AP-6,si,,56.35103048936333
+León,Ciudad Real,R-4,si,,52.88072074206467
+León,Córdoba,AP-6,si,,56.35103048936333
+León,Córdoba,R-4,si,,52.88072074206467
+León,Cuenca,AP-6,si,,56.35103048936333
+León,Cuenca,R-3,si,,25.320749694144055
+León,Donostia-San Sebastián,AP-1,si,,39.07137868036988
+León,Donostia-San Sebastián,AP-1;AP-8,si,,41.79006724136876
+León,Donostia-San Sebastián,SIN REFERENCIA,si,,1.0049016862789535
+León,Granada,AP-6,si,,56.35103048936333
+León,Granada,R-4,si,,52.88072074206467
+León,Guadalajara,AP-6,si,,56.35103048936333
+León,Jaén,AP-6,si,,56.35103048936333
+León,Jaén,R-4,si,,52.88072074206467
+León,Lugo,AP-71,si,,34.995100699282425
+León,Madrid,AP-6,si,,56.35103048936333
+León,Málaga,AP-6,si,,56.35103048936333
+León,Málaga,R-4,si,,52.88072074206467
+León,Murcia,AP-36,si,,118.5608711939573
+León,Murcia,AP-6,si,,56.35103048936333
+León,Murcia,R-4,si,,29.022807818911147
+León,Murcia,SIN REFERENCIA,si,,0.8783468302750279
+León,Oviedo,A-66,si,,0.4337582934844001
+León,Oviedo,AP-66,si,,75.88238557349703
+León,Oviedo,SIN REFERENCIA,si,,0.7980142051795229
+León,Pamplona,AP-15,si,,11.61963612971142
+León,Pamplona,PA-34,si,,0.010509972288029724
+León,Pamplona,SIN REFERENCIA,si,,1.2871180140545457
+León,Pontevedra,AP-71,si,,34.995100699282425
+León,Pontevedra,AP-9,si,,53.69846344658482
+León,Toledo,AP-6,si,,56.35103048936333
+León,Valencia,AP-6,si,,56.35103048936333
+León,Valencia,R-3,si,,25.320749694144055
+Lleida,A Coruña,AP-71,si,,33.97364125606683
+Lleida,A Coruña,AP-9,si,,8.103699323663914
+Lleida,A Coruña,AP-9M,si,,3.1185433720825975
+Lleida,A Coruña,SIN REFERENCIA,si,,1.1778216935009211
+Lleida,Ávila,AP-51,si,,23.130485929878688
+Lleida,Ávila,AP-6,si,,28.846515603936737
+Lleida,Ávila,R-2,si,,55.65246944733111
+Lleida,Bilbao,AP-68,si,,72.99038709537305
+Lleida,Donostia-San Sebastián,AP-15,si,,12.381590361580669
+Lleida,Lugo,AP-71,si,,33.97364125606683
+Lleida,Lugo,SIN REFERENCIA,si,,1.1778216935009211
+Lleida,Oviedo,AP-68,si,,70.72061483292026
+Lleida,Oviedo,AP-8,si,,14.235795967975564
+Lleida,Salamanca,AP-51,si,,23.130485929878688
+Lleida,Salamanca,AP-6,si,,28.846515603936737
+Lleida,Salamanca,R-2,si,,55.65246944733111
+Lleida,Santander,AP-68,si,,70.72061483292026
+Lleida,Santander,AP-8,si,,14.235795967975564
+Lleida,Segovia,AP-6,si,,9.089070224290072
+Lleida,Segovia,AP-61,si,,25.564709883398393
+Lleida,Segovia,R-2,si,,55.65246944733111
+Logroño,A Coruña,AP-71,si,,33.97364125606683
+Logroño,A Coruña,AP-9,si,,8.103699323663914
+Logroño,A Coruña,AP-9M,si,,3.1185433720825975
+Logroño,A Coruña,SIN REFERENCIA,si,,1.1778216935009211
+Logroño,Albacete,R-3,si,,14.991954873591006
+Logroño,Bilbao,AP-68,si,,72.99038709537305
+Logroño,Donostia-San Sebastián,AP-15,si,,12.381590361580669
+Logroño,Lugo,AP-71,si,,33.97364125606683
+Logroño,Lugo,SIN REFERENCIA,si,,1.1778216935009211
+Logroño,Oviedo,AP-68,si,,70.72061483292026
+Logroño,Oviedo,AP-8,si,,14.235795967975564
+Logroño,Santander,AP-68,si,,70.72061483292026
+Logroño,Santander,AP-8,si,,14.235795967975564
+Lugo,A Coruña,AP-9,si,,8.103699323663914
+Lugo,A Coruña,AP-9M,si,,3.1185433720825975
+Lugo,Albacete,AP-36,si,,118.5608711939573
+Lugo,Albacete,AP-6,si,,56.35103048936333
+Lugo,Albacete,R-4,si,,29.022807818911147
+Lugo,Albacete,SIN REFERENCIA,si,,0.8783468302750279
+Lugo,Alicante,AP-36,si,,118.5608711939573
+Lugo,Alicante,AP-6,si,,56.35103048936333
+Lugo,Alicante,R-4,si,,29.022807818911147
+Lugo,Alicante,SIN REFERENCIA,si,,0.8783468302750279
+Lugo,Almería,AP-6,si,,56.35103048936333
+Lugo,Almería,R-4,si,,52.88072074206467
+Lugo,Barcelona,AP-71,si,,34.312482028765714
+Lugo,Burgos,AP-71,si,,34.312482028765714
+Lugo,Castellón de la Plana,AP-6,si,,56.35103048936333
+Lugo,Castellón de la Plana,R-3,si,,25.320749694144055
+Lugo,Ciudad Real,AP-6,si,,56.35103048936333
+Lugo,Ciudad Real,R-4,si,,52.88072074206467
+Lugo,Córdoba,AP-6,si,,56.35103048936333
+Lugo,Córdoba,R-4,si,,52.88072074206467
+Lugo,Cuenca,AP-6,si,,56.35103048936333
+Lugo,Cuenca,R-3,si,,25.320749694144055
+Lugo,Donostia-San Sebastián,AP-1,si,,39.07137868036988
+Lugo,Donostia-San Sebastián,AP-1;AP-8,si,,41.79006724136876
+Lugo,Donostia-San Sebastián,AP-71,si,,34.312482028765714
+Lugo,Donostia-San Sebastián,SIN REFERENCIA,si,,1.0049016862789535
+Lugo,Girona,AP-71,si,,34.312482028765714
+Lugo,Granada,AP-6,si,,56.35103048936333
+Lugo,Granada,R-4,si,,52.88072074206467
+Lugo,Guadalajara,AP-6,si,,56.35103048936333
+Lugo,Huesca,AP-71,si,,34.312482028765714
+Lugo,Jaén,AP-6,si,,56.35103048936333
+Lugo,Jaén,R-4,si,,52.88072074206467
+Lugo,León,AP-71,si,,34.87693933563355
+Lugo,Lleida,AP-71,si,,34.312482028765714
+Lugo,Logroño,AP-71,si,,34.312482028765714
+Lugo,Madrid,AP-6,si,,56.35103048936333
+Lugo,Málaga,AP-6,si,,56.35103048936333
+Lugo,Málaga,R-4,si,,52.88072074206467
+Lugo,Murcia,AP-36,si,,118.5608711939573
+Lugo,Murcia,AP-6,si,,56.35103048936333
+Lugo,Murcia,R-4,si,,29.022807818911147
+Lugo,Murcia,SIN REFERENCIA,si,,0.8783468302750279
+Lugo,Palencia,AP-71,si,,34.312482028765714
+Lugo,Pamplona,AP-15,si,,11.61963612971142
+Lugo,Pamplona,AP-71,si,,34.312482028765714
+Lugo,Pamplona,PA-34,si,,0.010509972288029724
+Lugo,Pamplona,SIN REFERENCIA,si,,1.2871180140545457
+Lugo,Pontevedra,AP-9,si,,53.69846344658482
+Lugo,Soria,AP-71,si,,34.312482028765714
+Lugo,Tarragona,AP-71,si,,34.312482028765714
+Lugo,Teruel,AP-6,si,,56.35103048936333
+Lugo,Toledo,AP-6,si,,56.35103048936333
+Lugo,Valencia,AP-6,si,,56.35103048936333
+Lugo,Valencia,R-3,si,,25.320749694144055
+Lugo,Vitoria-Gasteiz,AP-71,si,,34.312482028765714
+Lugo,Zaragoza,AP-71,si,,34.312482028765714
+Madrid,A Coruña,AP-6,si,,57.388109946824656
+Madrid,A Coruña,AP-9,si,,8.103699323663914
+Madrid,A Coruña,AP-9M,si,,3.1185433720825975
+Madrid,Ávila,AP-51,si,,23.130485929878688
+Madrid,Ávila,AP-6,si,,28.846515603936737
+Madrid,Bilbao,AP-68,si,,68.13423128789289
+Madrid,Bilbao,SIN REFERENCIA,si,,2.2737403645618506
+Madrid,Donostia-San Sebastián,AP-1,si,,39.07137868036988
+Madrid,Donostia-San Sebastián,AP-1;AP-8,si,,41.79006724136876
+Madrid,Donostia-San Sebastián,SIN REFERENCIA,si,,1.0049016862789535
+Madrid,León,AP-6,si,,57.388109946824656
+Madrid,Lugo,AP-6,si,,57.388109946824656
+Madrid,Ourense,AP-6,si,,57.388109946824656
+Madrid,Oviedo,A-66,si,,0.4337582934844001
+Madrid,Oviedo,AP-6,si,,57.388109946824656
+Madrid,Oviedo,AP-66,si,,76.5726824551002
+Madrid,Oviedo,SIN REFERENCIA,si,,0.19176745047282864
+Madrid,Palencia,AP-6,si,,57.388109946824656
+Madrid,Pamplona,AP-15,si,,60.56420534700082
+Madrid,Pontevedra,AP-6,si,,57.388109946824656
+Madrid,Salamanca,AP-51,si,,23.130485929878688
+Madrid,Salamanca,AP-6,si,,28.846515603936737
+Madrid,Santander,AP-6,si,,57.388109946824656
+Madrid,Segovia,AP-6,si,,9.089070224290072
+Madrid,Segovia,AP-61,si,,25.564709883398393
+Madrid,Valladolid,AP-6,si,,9.089070224290072
+Madrid,Valladolid,AP-61,si,,25.564709883398393
+Madrid,Zamora,AP-6,si,,57.388109946824656
+Málaga,A Coruña,AP-6,si,,57.388109946824656
+Málaga,A Coruña,AP-9,si,,8.103699323663914
+Málaga,A Coruña,AP-9M,si,,3.1185433720825975
+Málaga,A Coruña,R-4,si,,52.81183212218603
+Málaga,Ávila,AP-51,si,,23.130485929878688
+Málaga,Ávila,AP-6,si,,28.846515603936737
+Málaga,Ávila,R-4,si,,52.81183212218603
+Málaga,Barcelona,C-32,si,,32.46770758095132
+Málaga,Bilbao,AP-68,si,,68.13423128789289
+Málaga,Bilbao,M-12,si,,3.448221038309856
+Málaga,Bilbao,SIN REFERENCIA,si,,2.7954514553074823
+Málaga,Burgos,M-12,si,,3.448221038309856
+Málaga,Burgos,SIN REFERENCIA,si,,0.5217110907456313
+Málaga,Cádiz,AP-7,si,,74.68990108002761
+Málaga,Donostia-San Sebastián,AP-1,si,,39.07137868036988
+Málaga,Donostia-San Sebastián,AP-1;AP-8,si,,41.79006724136876
+Málaga,Donostia-San Sebastián,M-12,si,,3.448221038309856
+Málaga,Donostia-San Sebastián,SIN REFERENCIA,si,,1.5266127770245848
+Málaga,Guadalajara,R-4,si,,52.81183212218603
+Málaga,Huesca,R-4,si,,52.81183212218603
+Málaga,León,AP-6,si,,57.388109946824656
+Málaga,León,R-4,si,,52.81183212218603
+Málaga,Logroño,R-4,si,,52.81183212218603
+Málaga,Lugo,AP-6,si,,57.388109946824656
+Málaga,Lugo,R-4,si,,52.81183212218603
+Málaga,Oviedo,A-66,si,,0.4337582934844001
+Málaga,Oviedo,AP-6,si,,57.388109946824656
+Málaga,Oviedo,AP-66,si,,76.5726824551002
+Málaga,Oviedo,R-4,si,,52.81183212218603
+Málaga,Oviedo,SIN REFERENCIA,si,,0.19176745047282864
+Málaga,Palencia,AP-6,si,,57.388109946824656
+Málaga,Palencia,R-4,si,,52.81183212218603
+Málaga,Pamplona,AP-15,si,,60.56420534700082
+Málaga,Pamplona,R-4,si,,52.81183212218603
+Málaga,Santander,AP-6,si,,57.388109946824656
+Málaga,Santander,R-4,si,,52.81183212218603
+Málaga,Segovia,AP-6,si,,9.089070224290072
+Málaga,Segovia,AP-61,si,,25.564709883398393
+Málaga,Segovia,R-4,si,,52.81183212218603
+Málaga,Soria,R-4,si,,52.81183212218603
+Málaga,Valladolid,AP-6,si,,9.089070224290072
+Málaga,Valladolid,AP-61,si,,25.564709883398393
+Málaga,Valladolid,R-4,si,,52.81183212218603
+Málaga,Vitoria-Gasteiz,M-12,si,,3.448221038309856
+Málaga,Vitoria-Gasteiz,SIN REFERENCIA,si,,0.5217110907456313
+Málaga,Zaragoza,R-4,si,,52.81183212218603
+Murcia,A Coruña,AP-36,si,,118.58227346919485
+Murcia,A Coruña,AP-6,si,,57.388109946824656
+Murcia,A Coruña,AP-9,si,,8.103699323663914
+Murcia,A Coruña,AP-9M,si,,3.1185433720825975
+Murcia,A Coruña,R-4,si,,50.94871507833042
+Murcia,Ávila,AP-36,si,,118.58227346919485
+Murcia,Ávila,AP-51,si,,23.130485929878688
+Murcia,Ávila,AP-6,si,,28.846515603936737
+Murcia,Ávila,R-4,si,,50.94871507833042
+Murcia,Barcelona,C-32,si,,32.46770758095132
+Murcia,Bilbao,AP-68,si,,68.13423128789289
+Murcia,Bilbao,R-3,si,,14.731722004331873
+Murcia,Bilbao,SIN REFERENCIA,si,,2.2737403645618506
+Murcia,Burgos,R-3,si,,14.731722004331873
+Murcia,Donostia-San Sebastián,AP-15,si,,81.08846204230473
+Murcia,Donostia-San Sebastián,SIN REFERENCIA,si,,0.008170951084131567
+Murcia,Guadalajara,R-3,si,,14.678350922688532
+Murcia,León,AP-36,si,,118.58227346919485
+Murcia,León,AP-6,si,,57.388109946824656
+Murcia,León,R-4,si,,50.94871507833042
+Murcia,Lugo,AP-36,si,,118.58227346919485
+Murcia,Lugo,AP-6,si,,57.388109946824656
+Murcia,Lugo,R-4,si,,50.94871507833042
+Murcia,Ourense,AP-36,si,,118.58227346919485
+Murcia,Ourense,AP-6,si,,57.388109946824656
+Murcia,Ourense,R-4,si,,50.94871507833042
+Murcia,Oviedo,A-66,si,,0.4337582934844001
+Murcia,Oviedo,AP-36,si,,118.58227346919485
+Murcia,Oviedo,AP-6,si,,57.388109946824656
+Murcia,Oviedo,AP-66,si,,76.5726824551002
+Murcia,Oviedo,R-4,si,,50.94871507833042
+Murcia,Oviedo,SIN REFERENCIA,si,,0.19176745047282864
+Murcia,Palencia,AP-36,si,,118.58227346919485
+Murcia,Palencia,AP-6,si,,57.388109946824656
+Murcia,Palencia,R-4,si,,50.94871507833042
+Murcia,Pamplona,AP-15,si,,68.70687168072405
+Murcia,Pamplona,SIN REFERENCIA,si,,0.008170951084131567
+Murcia,Pontevedra,AP-36,si,,118.58227346919485
+Murcia,Pontevedra,AP-6,si,,57.388109946824656
+Murcia,Pontevedra,R-4,si,,50.94871507833042
+Murcia,Salamanca,AP-36,si,,118.58227346919485
+Murcia,Salamanca,AP-51,si,,23.130485929878688
+Murcia,Salamanca,AP-6,si,,28.846515603936737
+Murcia,Salamanca,R-4,si,,50.94871507833042
+Murcia,Santander,R-3,si,,14.731722004331873
+Murcia,Segovia,AP-36,si,,118.58227346919485
+Murcia,Segovia,AP-6,si,,9.089070224290072
+Murcia,Segovia,AP-61,si,,25.564709883398393
+Murcia,Segovia,R-4,si,,50.94871507833042
+Murcia,Soria,R-3,si,,14.678350922688532
+Murcia,Valladolid,AP-36,si,,118.58227346919485
+Murcia,Valladolid,AP-6,si,,9.089070224290072
+Murcia,Valladolid,AP-61,si,,25.564709883398393
+Murcia,Valladolid,R-4,si,,50.94871507833042
+Murcia,Vitoria-Gasteiz,R-3,si,,14.731722004331873
+Murcia,Zamora,AP-36,si,,118.58227346919485
+Murcia,Zamora,AP-6,si,,57.388109946824656
+Murcia,Zamora,R-4,si,,50.94871507833042
+Ourense,A Coruña,AP-53,si,,40.22953117671761
+Ourense,A Coruña,AP-9,si,,58.15707075422475
+Ourense,Albacete,AP-36,si,,118.5608711939573
+Ourense,Albacete,AP-6,si,,56.35103048936333
+Ourense,Albacete,R-4,si,,29.022807818911147
+Ourense,Albacete,SIN REFERENCIA,si,,0.8783468302750279
+Ourense,Alicante,AP-36,si,,118.5608711939573
+Ourense,Alicante,AP-6,si,,56.35103048936333
+Ourense,Alicante,R-4,si,,29.022807818911147
+Ourense,Alicante,SIN REFERENCIA,si,,0.8783468302750279
+Ourense,Almería,AP-6,si,,56.35103048936333
+Ourense,Almería,R-4,si,,52.88072074206467
+Ourense,Bilbao,AP-68,si,,68.13423128789289
+Ourense,Bilbao,SIN REFERENCIA,si,,2.2737403645618506
+Ourense,Castellón de la Plana,AP-6,si,,56.35103048936333
+Ourense,Castellón de la Plana,R-3,si,,25.320749694144055
+Ourense,Ciudad Real,AP-6,si,,56.35103048936333
+Ourense,Ciudad Real,R-4,si,,52.88072074206467
+Ourense,Córdoba,AP-6,si,,56.35103048936333
+Ourense,Córdoba,R-4,si,,52.88072074206467
+Ourense,Cuenca,AP-6,si,,56.35103048936333
+Ourense,Cuenca,R-3,si,,25.320749694144055
+Ourense,Donostia-San Sebastián,AP-1,si,,39.07137868036988
+Ourense,Donostia-San Sebastián,AP-1;AP-8,si,,41.79006724136876
+Ourense,Donostia-San Sebastián,SIN REFERENCIA,si,,1.0049016862789535
+Ourense,Granada,AP-6,si,,56.35103048936333
+Ourense,Granada,R-4,si,,52.88072074206467
+Ourense,Guadalajara,AP-6,si,,56.35103048936333
+Ourense,Jaén,AP-6,si,,56.35103048936333
+Ourense,Jaén,R-4,si,,52.88072074206467
+Ourense,Madrid,AP-6,si,,56.35103048936333
+Ourense,Murcia,AP-36,si,,118.5608711939573
+Ourense,Murcia,AP-6,si,,56.35103048936333
+Ourense,Murcia,R-4,si,,29.022807818911147
+Ourense,Murcia,SIN REFERENCIA,si,,0.8783468302750279
+Ourense,Pamplona,AP-15,si,,11.61963612971142
+Ourense,Pamplona,PA-34,si,,0.010509972288029724
+Ourense,Pamplona,SIN REFERENCIA,si,,1.2871180140545457
+Ourense,Teruel,AP-6,si,,56.35103048936333
+Ourense,Toledo,AP-6,si,,56.35103048936333
+Ourense,Valencia,AP-6,si,,56.35103048936333
+Ourense,Valencia,R-3,si,,25.320749694144055
+Oviedo,A Coruña,AP-9,si,,8.103699323663914
+Oviedo,A Coruña,AP-9M,si,,3.1185433720825975
+Oviedo,Albacete,A-66,si,,0.3665727030745905
+Oviedo,Albacete,AP-36,si,,118.5608711939573
+Oviedo,Albacete,AP-6,si,,56.35103048936333
+Oviedo,Albacete,AP-66,si,,76.76501404165286
+Oviedo,Albacete,R-4,si,,29.022807818911147
+Oviedo,Albacete,SIN REFERENCIA,si,,0.8783468302750279
+Oviedo,Alicante,A-66,si,,0.3665727030745905
+Oviedo,Alicante,AP-36,si,,118.5608711939573
+Oviedo,Alicante,AP-6,si,,56.35103048936333
+Oviedo,Alicante,AP-66,si,,76.76501404165286
+Oviedo,Alicante,R-4,si,,29.022807818911147
+Oviedo,Alicante,SIN REFERENCIA,si,,0.8783468302750279
+Oviedo,Almería,A-66,si,,0.3665727030745905
+Oviedo,Almería,AP-6,si,,56.35103048936333
+Oviedo,Almería,AP-66,si,,76.76501404165286
+Oviedo,Almería,R-4,si,,52.88072074206467
+Oviedo,Ávila,A-66,si,,0.3665727030745905
+Oviedo,Ávila,AP-66,si,,76.76501404165286
+Oviedo,Badajoz,A-66,si,,0.3665727030745905
+Oviedo,Badajoz,AP-66,si,,76.76501404165286
+Oviedo,Barcelona,AP-68,si,,70.05796811275887
+Oviedo,Barcelona,AP-8,si,,17.707458528540368
+Oviedo,Burgos,A-66,si,,0.3665727030745905
+Oviedo,Burgos,AP-66,si,,76.76501404165286
+Oviedo,Cáceres,A-66,si,,0.3665727030745905
+Oviedo,Cáceres,AP-66,si,,76.76501404165286
+Oviedo,Cádiz,A-66,si,,0.3665727030745905
+Oviedo,Cádiz,AP-66,si,,76.76501404165286
+Oviedo,Castellón de la Plana,A-66,si,,0.3665727030745905
+Oviedo,Castellón de la Plana,AP-6,si,,56.35103048936333
+Oviedo,Castellón de la Plana,AP-66,si,,76.76501404165286
+Oviedo,Castellón de la Plana,R-3,si,,25.320749694144055
+Oviedo,Ciudad Real,A-66,si,,0.3665727030745905
+Oviedo,Ciudad Real,AP-6,si,,56.35103048936333
+Oviedo,Ciudad Real,AP-66,si,,76.76501404165286
+Oviedo,Ciudad Real,R-4,si,,52.88072074206467
+Oviedo,Córdoba,A-66,si,,0.3665727030745905
+Oviedo,Córdoba,AP-6,si,,56.35103048936333
+Oviedo,Córdoba,AP-66,si,,76.76501404165286
+Oviedo,Córdoba,R-4,si,,52.88072074206467
+Oviedo,Cuenca,A-66,si,,0.3665727030745905
+Oviedo,Cuenca,AP-6,si,,56.35103048936333
+Oviedo,Cuenca,AP-66,si,,76.76501404165286
+Oviedo,Cuenca,R-3,si,,25.320749694144055
+Oviedo,Donostia-San Sebastián,AP-1;AP-8,si,,41.79006724136876
+Oviedo,Donostia-San Sebastián,AP-8,si,,45.61474802450334
+Oviedo,Donostia-San Sebastián,SIN REFERENCIA,si,,4.11231949256676
+Oviedo,Girona,AP-68,si,,70.05796811275887
+Oviedo,Girona,AP-8,si,,17.707458528540368
+Oviedo,Granada,A-66,si,,0.3665727030745905
+Oviedo,Granada,AP-6,si,,56.35103048936333
+Oviedo,Granada,AP-66,si,,76.76501404165286
+Oviedo,Granada,R-4,si,,52.88072074206467
+Oviedo,Guadalajara,A-66,si,,0.3665727030745905
+Oviedo,Guadalajara,AP-6,si,,56.35103048936333
+Oviedo,Guadalajara,AP-66,si,,76.76501404165286
+Oviedo,Huelva,A-66,si,,0.3665727030745905
+Oviedo,Huelva,AP-66,si,,76.76501404165286
+Oviedo,Huesca,AP-15,si,,12.799275176396574
+Oviedo,Huesca,AP-68,si,,33.05189607605582
+Oviedo,Huesca,AP-8,si,,17.707458528540368
+Oviedo,Huesca,N-622,si,,0.3738889417828222
+Oviedo,Huesca,SIN REFERENCIA,si,,1.231953488134864
+Oviedo,Jaén,A-66,si,,0.3665727030745905
+Oviedo,Jaén,AP-6,si,,56.35103048936333
+Oviedo,Jaén,AP-66,si,,76.76501404165286
+Oviedo,Jaén,R-4,si,,52.88072074206467
+Oviedo,León,A-66,si,,0.3665727030745905
+Oviedo,León,AP-66,si,,76.11545690771625
+Oviedo,Lleida,AP-68,si,,70.05796811275887
+Oviedo,Lleida,AP-8,si,,17.707458528540368
+Oviedo,Logroño,AP-68,si,,70.05796811275887
+Oviedo,Logroño,AP-8,si,,17.707458528540368
+Oviedo,Madrid,A-66,si,,0.3665727030745905
+Oviedo,Madrid,AP-6,si,,56.35103048936333
+Oviedo,Madrid,AP-66,si,,76.76501404165286
+Oviedo,Málaga,A-66,si,,0.3665727030745905
+Oviedo,Málaga,AP-6,si,,56.35103048936333
+Oviedo,Málaga,AP-66,si,,76.76501404165286
+Oviedo,Málaga,R-4,si,,52.88072074206467
+Oviedo,Murcia,A-66,si,,0.3665727030745905
+Oviedo,Murcia,AP-36,si,,118.5608711939573
+Oviedo,Murcia,AP-6,si,,56.35103048936333
+Oviedo,Murcia,AP-66,si,,76.76501404165286
+Oviedo,Murcia,R-4,si,,29.022807818911147
+Oviedo,Murcia,SIN REFERENCIA,si,,0.8783468302750279
+Oviedo,Palencia,A-66,si,,0.3665727030745905
+Oviedo,Palencia,AP-66,si,,76.76501404165286
+Oviedo,Pamplona,AP-15,si,,11.61963612971142
+Oviedo,Pamplona,AP-68,si,,33.05189607605582
+Oviedo,Pamplona,AP-8,si,,17.707458528540368
+Oviedo,Pamplona,N-622,si,,0.3738889417828222
+Oviedo,Pamplona,PA-34,si,,0.010509972288029724
+Oviedo,Pamplona,SIN REFERENCIA,si,,2.51907150218941
+Oviedo,Pontevedra,AP-9,si,,102.9298977261074
+Oviedo,Pontevedra,AP-9M,si,,2.418551923968214
+Oviedo,Salamanca,A-66,si,,0.3665727030745905
+Oviedo,Salamanca,AP-66,si,,76.76501404165286
+Oviedo,Segovia,A-66,si,,0.3665727030745905
+Oviedo,Segovia,AP-66,si,,76.76501404165286
+Oviedo,Sevilla,A-66,si,,0.3665727030745905
+Oviedo,Sevilla,AP-66,si,,76.76501404165286
+Oviedo,Soria,A-66,si,,0.3665727030745905
+Oviedo,Soria,AP-66,si,,76.76501404165286
+Oviedo,Tarragona,AP-68,si,,70.05796811275887
+Oviedo,Tarragona,AP-8,si,,17.707458528540368
+Oviedo,Teruel,AP-68,si,,70.05796811275887
+Oviedo,Teruel,AP-8,si,,17.707458528540368
+Oviedo,Toledo,A-66,si,,0.3665727030745905
+Oviedo,Toledo,AP-6,si,,56.35103048936333
+Oviedo,Toledo,AP-66,si,,76.76501404165286
+Oviedo,Valencia,A-66,si,,0.3665727030745905
+Oviedo,Valencia,AP-6,si,,56.35103048936333
+Oviedo,Valencia,AP-66,si,,76.76501404165286
+Oviedo,Valencia,R-3,si,,25.320749694144055
+Oviedo,Valladolid,A-66,si,,0.3665727030745905
+Oviedo,Valladolid,AP-66,si,,76.76501404165286
+Oviedo,Vitoria-Gasteiz,AP-68,si,,33.05189607605582
+Oviedo,Vitoria-Gasteiz,AP-8,si,,17.707458528540368
+Oviedo,Vitoria-Gasteiz,N-622,si,,0.3738889417828222
+Oviedo,Vitoria-Gasteiz,SIN REFERENCIA,si,,1.231953488134864
+Oviedo,Zamora,A-66,si,,0.3665727030745905
+Oviedo,Zamora,AP-66,si,,76.76501404165286
+Oviedo,Zaragoza,AP-68,si,,70.05796811275887
+Oviedo,Zaragoza,AP-8,si,,17.707458528540368
+Palencia,A Coruña,AP-71,si,,33.97364125606683
+Palencia,A Coruña,AP-9,si,,8.103699323663914
+Palencia,A Coruña,AP-9M,si,,3.1185433720825975
+Palencia,A Coruña,SIN REFERENCIA,si,,1.1778216935009211
+Palencia,Albacete,AP-36,si,,118.5608711939573
+Palencia,Albacete,AP-6,si,,56.35103048936333
+Palencia,Albacete,R-4,si,,29.022807818911147
+Palencia,Albacete,SIN REFERENCIA,si,,0.8783468302750279
+Palencia,Alicante,AP-36,si,,118.5608711939573
+Palencia,Alicante,AP-6,si,,56.35103048936333
+Palencia,Alicante,R-4,si,,29.022807818911147
+Palencia,Alicante,SIN REFERENCIA,si,,0.8783468302750279
+Palencia,Almería,AP-6,si,,56.35103048936333
+Palencia,Almería,R-4,si,,52.88072074206467
+Palencia,Bilbao,AP-68,si,,68.13423128789289
+Palencia,Bilbao,SIN REFERENCIA,si,,2.2737403645618506
+Palencia,Ciudad Real,AP-6,si,,56.35103048936333
+Palencia,Ciudad Real,R-4,si,,52.88072074206467
+Palencia,Córdoba,AP-6,si,,56.35103048936333
+Palencia,Córdoba,R-4,si,,52.88072074206467
+Palencia,Cuenca,AP-6,si,,56.35103048936333
+Palencia,Cuenca,R-3,si,,25.320749694144055
+Palencia,Donostia-San Sebastián,AP-1,si,,39.07137868036988
+Palencia,Donostia-San Sebastián,AP-1;AP-8,si,,41.79006724136876
+Palencia,Donostia-San Sebastián,SIN REFERENCIA,si,,1.0049016862789535
+Palencia,Granada,AP-6,si,,56.35103048936333
+Palencia,Granada,R-4,si,,52.88072074206467
+Palencia,Guadalajara,R-2,si,,28.412678757236847
+Palencia,Guadalajara,SIN REFERENCIA,si,,0.7933504930200003
+Palencia,Jaén,AP-6,si,,56.35103048936333
+Palencia,Jaén,R-4,si,,52.88072074206467
+Palencia,Lugo,AP-71,si,,33.97364125606683
+Palencia,Lugo,SIN REFERENCIA,si,,1.1778216935009211
+Palencia,Madrid,AP-6,si,,56.35103048936333
+Palencia,Málaga,AP-6,si,,56.35103048936333
+Palencia,Málaga,R-4,si,,52.88072074206467
+Palencia,Murcia,AP-36,si,,118.5608711939573
+Palencia,Murcia,AP-6,si,,56.35103048936333
+Palencia,Murcia,R-4,si,,29.022807818911147
+Palencia,Murcia,SIN REFERENCIA,si,,0.8783468302750279
+Palencia,Oviedo,A-66,si,,0.4337582934844001
+Palencia,Oviedo,AP-66,si,,76.5726824551002
+Palencia,Oviedo,SIN REFERENCIA,si,,0.19176745047282864
+Palencia,Pamplona,AP-15,si,,11.61963612971142
+Palencia,Pamplona,PA-34,si,,0.010509972288029724
+Palencia,Pamplona,SIN REFERENCIA,si,,1.2871180140545457
+Palencia,Toledo,AP-6,si,,56.35103048936333
+Palencia,Valencia,AP-6,si,,56.35103048936333
+Palencia,Valencia,R-3,si,,25.320749694144055
+Pamplona,A Coruña,AP-15,si,,11.24518439073619
+Pamplona,A Coruña,AP-71,si,,33.97364125606683
+Pamplona,A Coruña,AP-9,si,,8.103699323663914
+Pamplona,A Coruña,AP-9M,si,,3.1185433720825975
+Pamplona,A Coruña,SIN REFERENCIA,si,,2.4635347772797433
+Pamplona,Albacete,AP-15,si,,69.4474954544586
+Pamplona,Alicante,AP-15,si,,69.4474954544586
+Pamplona,Almería,AP-15,si,,69.4474954544586
+Pamplona,Ávila,AP-15,si,,11.24518439073619
+Pamplona,Ávila,SIN REFERENCIA,si,,1.2857130837788222
+Pamplona,Badajoz,AP-15,si,,11.24518439073619
+Pamplona,Badajoz,SIN REFERENCIA,si,,1.2857130837788222
+Pamplona,Bilbao,AP-15,si,,11.24518439073619
+Pamplona,Bilbao,AP-68,si,,35.821710986408796
+Pamplona,Bilbao,N-622,si,,0.7229987617998674
+Pamplona,Bilbao,SIN REFERENCIA,si,,2.223342769713559
+Pamplona,Burgos,AP-15,si,,11.24518439073619
+Pamplona,Burgos,SIN REFERENCIA,si,,1.2857130837788222
+Pamplona,Cáceres,AP-15,si,,11.24518439073619
+Pamplona,Cáceres,SIN REFERENCIA,si,,1.2857130837788222
+Pamplona,Cádiz,AP-15,si,,11.24518439073619
+Pamplona,Cádiz,SIN REFERENCIA,si,,1.2857130837788222
+Pamplona,Castellón de la Plana,AP-15,si,,69.4474954544586
+Pamplona,Ciudad Real,AP-15,si,,62.403066028853814
+Pamplona,Córdoba,AP-15,si,,62.403066028853814
+Pamplona,Cuenca,AP-15,si,,69.4474954544586
+Pamplona,Donostia-San Sebastián,AP-15,si,,11.24518439073619
+Pamplona,Donostia-San Sebastián,SIN REFERENCIA,si,,1.2857130837788222
+Pamplona,Granada,AP-15,si,,62.403066028853814
+Pamplona,Guadalajara,AP-15,si,,62.403066028853814
+Pamplona,Huelva,AP-15,si,,11.24518439073619
+Pamplona,Huelva,SIN REFERENCIA,si,,1.2857130837788222
+Pamplona,Jaén,AP-15,si,,62.403066028853814
+Pamplona,León,AP-15,si,,11.24518439073619
+Pamplona,León,SIN REFERENCIA,si,,1.2857130837788222
+Pamplona,Lugo,AP-15,si,,11.24518439073619
+Pamplona,Lugo,AP-71,si,,33.97364125606683
+Pamplona,Lugo,SIN REFERENCIA,si,,2.4635347772797433
+Pamplona,Madrid,AP-15,si,,62.403066028853814
+Pamplona,Málaga,AP-15,si,,62.403066028853814
+Pamplona,Murcia,AP-15,si,,69.4474954544586
+Pamplona,Ourense,AP-15,si,,11.24518439073619
+Pamplona,Ourense,SIN REFERENCIA,si,,1.2857130837788222
+Pamplona,Oviedo,AP-15,si,,11.24518439073619
+Pamplona,Oviedo,AP-68,si,,33.551938723956006
+Pamplona,Oviedo,AP-8,si,,14.235795967975564
+Pamplona,Oviedo,N-622,si,,0.7229987617998674
+Pamplona,Oviedo,SIN REFERENCIA,si,,2.223342769713559
+Pamplona,Palencia,AP-15,si,,11.24518439073619
+Pamplona,Palencia,SIN REFERENCIA,si,,1.2857130837788222
+Pamplona,Pontevedra,AP-15,si,,11.24518439073619
+Pamplona,Pontevedra,SIN REFERENCIA,si,,1.2857130837788222
+Pamplona,Salamanca,AP-15,si,,11.24518439073619
+Pamplona,Salamanca,SIN REFERENCIA,si,,1.2857130837788222
+Pamplona,Santander,AP-15,si,,11.24518439073619
+Pamplona,Santander,AP-68,si,,33.551938723956006
+Pamplona,Santander,AP-8,si,,14.235795967975564
+Pamplona,Santander,N-622,si,,0.7229987617998674
+Pamplona,Santander,SIN REFERENCIA,si,,2.223342769713559
+Pamplona,Segovia,AP-15,si,,11.24518439073619
+Pamplona,Segovia,SIN REFERENCIA,si,,1.2857130837788222
+Pamplona,Sevilla,AP-15,si,,11.24518439073619
+Pamplona,Sevilla,SIN REFERENCIA,si,,1.2857130837788222
+Pamplona,Soria,AP-15,si,,62.403066028853814
+Pamplona,Tarragona,AP-15,si,,69.4474954544586
+Pamplona,Teruel,AP-15,si,,69.4474954544586
+Pamplona,Toledo,AP-15,si,,62.403066028853814
+Pamplona,Valencia,AP-15,si,,69.4474954544586
+Pamplona,Valladolid,AP-15,si,,11.24518439073619
+Pamplona,Valladolid,SIN REFERENCIA,si,,1.2857130837788222
+Pamplona,Vitoria-Gasteiz,AP-15,si,,11.24518439073619
+Pamplona,Vitoria-Gasteiz,SIN REFERENCIA,si,,1.2857130837788222
+Pamplona,Zamora,AP-15,si,,11.24518439073619
+Pamplona,Zamora,SIN REFERENCIA,si,,1.2857130837788222
+Pamplona,Zaragoza,AP-15,si,,69.4474954544586
+Pontevedra,A Coruña,AP-9,si,,112.11652116019661
+Pontevedra,Albacete,AP-36,si,,118.5608711939573
+Pontevedra,Albacete,AP-6,si,,56.35103048936333
+Pontevedra,Albacete,R-4,si,,29.022807818911147
+Pontevedra,Albacete,SIN REFERENCIA,si,,0.8783468302750279
+Pontevedra,Alicante,AP-36,si,,118.5608711939573
+Pontevedra,Alicante,AP-6,si,,56.35103048936333
+Pontevedra,Alicante,R-4,si,,29.022807818911147
+Pontevedra,Alicante,SIN REFERENCIA,si,,0.8783468302750279
+Pontevedra,Almería,AP-6,si,,56.35103048936333
+Pontevedra,Almería,R-4,si,,52.88072074206467
+Pontevedra,Bilbao,AP-9,si,,102.57412074153451
+Pontevedra,Bilbao,AP-9M,si,,1.7404227234318035
+Pontevedra,Castellón de la Plana,AP-6,si,,56.35103048936333
+Pontevedra,Castellón de la Plana,R-3,si,,25.320749694144055
+Pontevedra,Ciudad Real,AP-6,si,,56.35103048936333
+Pontevedra,Ciudad Real,R-4,si,,52.88072074206467
+Pontevedra,Córdoba,AP-6,si,,56.35103048936333
+Pontevedra,Córdoba,R-4,si,,52.88072074206467
+Pontevedra,Cuenca,AP-6,si,,56.35103048936333
+Pontevedra,Cuenca,R-3,si,,25.320749694144055
+Pontevedra,Donostia-San Sebastián,AP-1;AP-8,si,,41.79006724136876
+Pontevedra,Donostia-San Sebastián,AP-8,si,,45.61474802450334
+Pontevedra,Donostia-San Sebastián,AP-9,si,,102.57412074153451
+Pontevedra,Donostia-San Sebastián,AP-9M,si,,1.7404227234318035
+Pontevedra,Donostia-San Sebastián,SIN REFERENCIA,si,,4.11231949256676
+Pontevedra,Granada,AP-6,si,,56.35103048936333
+Pontevedra,Granada,R-4,si,,52.88072074206467
+Pontevedra,Guadalajara,AP-6,si,,56.35103048936333
+Pontevedra,Jaén,AP-6,si,,56.35103048936333
+Pontevedra,Jaén,R-4,si,,52.88072074206467
+Pontevedra,León,AP-71,si,,34.87693933563355
+Pontevedra,León,AP-9,si,,53.95945040597185
+Pontevedra,Lugo,AP-9,si,,53.95945040597185
+Pontevedra,Madrid,AP-6,si,,56.35103048936333
+Pontevedra,Murcia,AP-36,si,,118.5608711939573
+Pontevedra,Murcia,AP-6,si,,56.35103048936333
+Pontevedra,Murcia,R-4,si,,29.022807818911147
+Pontevedra,Murcia,SIN REFERENCIA,si,,0.8783468302750279
+Pontevedra,Oviedo,AP-9,si,,102.57412074153451
+Pontevedra,Oviedo,AP-9M,si,,1.7404227234318035
+Pontevedra,Pamplona,AP-15,si,,11.61963612971142
+Pontevedra,Pamplona,PA-34,si,,0.010509972288029724
+Pontevedra,Pamplona,SIN REFERENCIA,si,,1.2871180140545457
+Pontevedra,Santander,AP-9,si,,102.57412074153451
+Pontevedra,Santander,AP-9M,si,,1.7404227234318035
+Pontevedra,Teruel,AP-6,si,,56.35103048936333
+Pontevedra,Toledo,AP-6,si,,56.35103048936333
+Pontevedra,Valencia,AP-6,si,,56.35103048936333
+Pontevedra,Valencia,R-3,si,,25.320749694144055
+Salamanca,A Coruña,AP-9,si,,8.103699323663914
+Salamanca,A Coruña,AP-9M,si,,3.1185433720825975
+Salamanca,Albacete,AP-36,si,,118.5608711939573
+Salamanca,Albacete,AP-51,si,,23.436159316334912
+Salamanca,Albacete,AP-6,si,,27.534567198271994
+Salamanca,Albacete,R-4,si,,29.022807818911147
+Salamanca,Albacete,SIN REFERENCIA,si,,0.8783468302750279
+Salamanca,Alicante,AP-36,si,,118.5608711939573
+Salamanca,Alicante,AP-51,si,,23.436159316334912
+Salamanca,Alicante,AP-6,si,,27.534567198271994
+Salamanca,Alicante,R-4,si,,29.022807818911147
+Salamanca,Alicante,SIN REFERENCIA,si,,0.8783468302750279
+Salamanca,Almería,AP-51,si,,23.436159316334912
+Salamanca,Almería,AP-6,si,,27.534567198271994
+Salamanca,Almería,R-4,si,,52.88072074206467
+Salamanca,Barcelona,AP-51,si,,23.436159316334912
+Salamanca,Barcelona,AP-6,si,,27.534567198271994
+Salamanca,Bilbao,AP-68,si,,68.13423128789289
+Salamanca,Bilbao,SIN REFERENCIA,si,,2.2737403645618506
+Salamanca,Castellón de la Plana,AP-51,si,,23.436159316334912
+Salamanca,Castellón de la Plana,AP-6,si,,27.534567198271994
+Salamanca,Castellón de la Plana,R-3,si,,25.320749694144055
+Salamanca,Ciudad Real,AP-51,si,,23.436159316334912
+Salamanca,Ciudad Real,AP-6,si,,27.534567198271994
+Salamanca,Ciudad Real,R-4,si,,52.88072074206467
+Salamanca,Cuenca,AP-51,si,,23.436159316334912
+Salamanca,Cuenca,AP-6,si,,27.534567198271994
+Salamanca,Cuenca,R-3,si,,25.320749694144055
+Salamanca,Donostia-San Sebastián,AP-1,si,,39.07137868036988
+Salamanca,Donostia-San Sebastián,AP-1;AP-8,si,,41.79006724136876
+Salamanca,Donostia-San Sebastián,SIN REFERENCIA,si,,1.0049016862789535
+Salamanca,Girona,AP-51,si,,23.436159316334912
+Salamanca,Girona,AP-6,si,,27.534567198271994
+Salamanca,Granada,AP-51,si,,23.436159316334912
+Salamanca,Granada,AP-6,si,,27.534567198271994
+Salamanca,Granada,R-4,si,,52.88072074206467
+Salamanca,Guadalajara,AP-51,si,,23.436159316334912
+Salamanca,Guadalajara,AP-6,si,,27.534567198271994
+Salamanca,Huesca,AP-51,si,,23.436159316334912
+Salamanca,Huesca,AP-6,si,,27.534567198271994
+Salamanca,Jaén,AP-51,si,,23.436159316334912
+Salamanca,Jaén,AP-6,si,,27.534567198271994
+Salamanca,Jaén,R-4,si,,52.88072074206467
+Salamanca,Lleida,AP-51,si,,23.436159316334912
+Salamanca,Lleida,AP-6,si,,27.534567198271994
+Salamanca,Madrid,AP-51,si,,23.436159316334912
+Salamanca,Madrid,AP-6,si,,27.534567198271994
+Salamanca,Murcia,AP-36,si,,118.5608711939573
+Salamanca,Murcia,AP-51,si,,23.436159316334912
+Salamanca,Murcia,AP-6,si,,27.534567198271994
+Salamanca,Murcia,R-4,si,,29.022807818911147
+Salamanca,Murcia,SIN REFERENCIA,si,,0.8783468302750279
+Salamanca,Oviedo,A-66,si,,0.4337582934844001
+Salamanca,Oviedo,AP-66,si,,76.5726824551002
+Salamanca,Oviedo,SIN REFERENCIA,si,,0.19176745047282864
+Salamanca,Pamplona,AP-15,si,,11.61963612971142
+Salamanca,Pamplona,PA-34,si,,0.010509972288029724
+Salamanca,Pamplona,SIN REFERENCIA,si,,1.2871180140545457
+Salamanca,Tarragona,AP-51,si,,23.436159316334912
+Salamanca,Tarragona,AP-6,si,,27.534567198271994
+Salamanca,Teruel,AP-51,si,,23.436159316334912
+Salamanca,Teruel,AP-6,si,,27.534567198271994
+Salamanca,Valencia,AP-51,si,,23.436159316334912
+Salamanca,Valencia,AP-6,si,,27.534567198271994
+Salamanca,Valencia,R-3,si,,25.320749694144055
+Salamanca,Zaragoza,AP-51,si,,23.436159316334912
+Salamanca,Zaragoza,AP-6,si,,27.534567198271994
+Santander,A Coruña,AP-9,si,,8.103699323663914
+Santander,A Coruña,AP-9M,si,,3.1185433720825975
+Santander,Albacete,R-3,si,,15.20311725613779
+Santander,Alicante,R-3,si,,15.20311725613779
+Santander,Almería,AP-6,si,,56.35103048936333
+Santander,Almería,R-4,si,,52.88072074206467
+Santander,Barcelona,AP-68,si,,70.05796811275887
+Santander,Barcelona,AP-8,si,,17.707458528540368
+Santander,Castellón de la Plana,AP-68,si,,70.05796811275887
+Santander,Castellón de la Plana,AP-8,si,,17.707458528540368
+Santander,Ciudad Real,AP-6,si,,56.35103048936333
+Santander,Ciudad Real,R-4,si,,52.88072074206467
+Santander,Córdoba,AP-6,si,,56.35103048936333
+Santander,Córdoba,R-4,si,,52.88072074206467
+Santander,Cuenca,R-3,si,,15.20311725613779
+Santander,Donostia-San Sebastián,AP-1;AP-8,si,,41.79006724136876
+Santander,Donostia-San Sebastián,AP-8,si,,45.61474802450334
+Santander,Donostia-San Sebastián,SIN REFERENCIA,si,,4.11231949256676
+Santander,Girona,AP-68,si,,70.05796811275887
+Santander,Girona,AP-8,si,,17.707458528540368
+Santander,Granada,AP-6,si,,56.35103048936333
+Santander,Granada,R-4,si,,52.88072074206467
+Santander,Guadalajara,R-2,si,,28.412678757236847
+Santander,Guadalajara,SIN REFERENCIA,si,,0.7933504930200003
+Santander,Huesca,AP-15,si,,12.799275176396574
+Santander,Huesca,AP-68,si,,33.05189607605582
+Santander,Huesca,AP-8,si,,17.707458528540368
+Santander,Huesca,N-622,si,,0.3738889417828222
+Santander,Huesca,SIN REFERENCIA,si,,1.231953488134864
+Santander,Jaén,AP-6,si,,56.35103048936333
+Santander,Jaén,R-4,si,,52.88072074206467
+Santander,Lleida,AP-68,si,,70.05796811275887
+Santander,Lleida,AP-8,si,,17.707458528540368
+Santander,Logroño,AP-68,si,,70.05796811275887
+Santander,Logroño,AP-8,si,,17.707458528540368
+Santander,Málaga,AP-6,si,,56.35103048936333
+Santander,Málaga,R-4,si,,52.88072074206467
+Santander,Murcia,R-3,si,,15.20311725613779
+Santander,Pamplona,AP-15,si,,11.61963612971142
+Santander,Pamplona,AP-68,si,,33.05189607605582
+Santander,Pamplona,AP-8,si,,17.707458528540368
+Santander,Pamplona,N-622,si,,0.3738889417828222
+Santander,Pamplona,PA-34,si,,0.010509972288029724
+Santander,Pamplona,SIN REFERENCIA,si,,2.51907150218941
+Santander,Pontevedra,AP-9,si,,102.9298977261074
+Santander,Pontevedra,AP-9M,si,,2.418551923968214
+Santander,Soria,AP-68,si,,70.05796811275887
+Santander,Soria,AP-8,si,,17.707458528540368
+Santander,Tarragona,AP-68,si,,70.05796811275887
+Santander,Tarragona,AP-8,si,,17.707458528540368
+Santander,Teruel,AP-68,si,,70.05796811275887
+Santander,Teruel,AP-8,si,,17.707458528540368
+Santander,Toledo,AP-6,si,,56.35103048936333
+Santander,Valencia,AP-68,si,,70.05796811275887
+Santander,Valencia,AP-8,si,,17.707458528540368
+Santander,Vitoria-Gasteiz,AP-68,si,,33.05189607605582
+Santander,Vitoria-Gasteiz,AP-8,si,,17.707458528540368
+Santander,Vitoria-Gasteiz,N-622,si,,0.3738889417828222
+Santander,Vitoria-Gasteiz,SIN REFERENCIA,si,,1.231953488134864
+Santander,Zaragoza,AP-68,si,,70.05796811275887
+Santander,Zaragoza,AP-8,si,,17.707458528540368
+Segovia,A Coruña,AP-9,si,,8.103699323663914
+Segovia,A Coruña,AP-9M,si,,3.1185433720825975
+Segovia,Albacete,AP-36,si,,118.5608711939573
+Segovia,Albacete,AP-6,si,,8.342148467002946
+Segovia,Albacete,AP-61,si,,25.840195782669056
+Segovia,Albacete,R-4,si,,29.022807818911147
+Segovia,Albacete,SIN REFERENCIA,si,,0.8783468302750279
+Segovia,Alicante,AP-36,si,,118.5608711939573
+Segovia,Alicante,AP-6,si,,8.342148467002946
+Segovia,Alicante,AP-61,si,,25.840195782669056
+Segovia,Alicante,R-4,si,,29.022807818911147
+Segovia,Alicante,SIN REFERENCIA,si,,0.8783468302750279
+Segovia,Almería,AP-6,si,,8.342148467002946
+Segovia,Almería,AP-61,si,,25.840195782669056
+Segovia,Almería,R-4,si,,52.88072074206467
+Segovia,Ávila,AP-51,si,,21.720278740699744
+Segovia,Ávila,SIN REFERENCIA,si,,0.5082792141834451
+Segovia,Badajoz,AP-6,si,,8.342148467002946
+Segovia,Badajoz,AP-61,si,,25.840195782669056
+Segovia,Barcelona,AP-6,si,,8.342148467002946
+Segovia,Barcelona,AP-61,si,,25.840195782669056
+Segovia,Bilbao,AP-68,si,,68.13423128789289
+Segovia,Bilbao,SIN REFERENCIA,si,,2.2737403645618506
+Segovia,Cáceres,AP-51,si,,21.720278740699744
+Segovia,Cáceres,SIN REFERENCIA,si,,0.5082792141834451
+Segovia,Cádiz,AP-6,si,,8.342148467002946
+Segovia,Cádiz,AP-61,si,,25.840195782669056
+Segovia,Castellón de la Plana,AP-6,si,,8.342148467002946
+Segovia,Castellón de la Plana,AP-61,si,,25.840195782669056
+Segovia,Castellón de la Plana,R-3,si,,25.320749694144055
+Segovia,Ciudad Real,AP-6,si,,8.342148467002946
+Segovia,Ciudad Real,AP-61,si,,25.840195782669056
+Segovia,Ciudad Real,R-4,si,,52.88072074206467
+Segovia,Córdoba,AP-6,si,,8.342148467002946
+Segovia,Córdoba,AP-61,si,,25.840195782669056
+Segovia,Córdoba,R-4,si,,52.88072074206467
+Segovia,Cuenca,AP-6,si,,8.342148467002946
+Segovia,Cuenca,AP-61,si,,25.840195782669056
+Segovia,Cuenca,R-3,si,,25.320749694144055
+Segovia,Donostia-San Sebastián,AP-1,si,,39.07137868036988
+Segovia,Donostia-San Sebastián,AP-1;AP-8,si,,41.79006724136876
+Segovia,Donostia-San Sebastián,SIN REFERENCIA,si,,1.0049016862789535
+Segovia,Girona,AP-6,si,,8.342148467002946
+Segovia,Girona,AP-61,si,,25.840195782669056
+Segovia,Granada,AP-6,si,,8.342148467002946
+Segovia,Granada,AP-61,si,,25.840195782669056
+Segovia,Granada,R-4,si,,52.88072074206467
+Segovia,Guadalajara,AP-6,si,,8.342148467002946
+Segovia,Guadalajara,AP-61,si,,25.840195782669056
+Segovia,Huelva,AP-6,si,,8.342148467002946
+Segovia,Huelva,AP-61,si,,25.840195782669056
+Segovia,Huesca,AP-6,si,,8.342148467002946
+Segovia,Huesca,AP-61,si,,25.840195782669056
+Segovia,Jaén,AP-6,si,,8.342148467002946
+Segovia,Jaén,AP-61,si,,25.840195782669056
+Segovia,Jaén,R-4,si,,52.88072074206467
+Segovia,Lleida,AP-6,si,,8.342148467002946
+Segovia,Lleida,AP-61,si,,25.840195782669056
+Segovia,Madrid,AP-6,si,,8.342148467002946
+Segovia,Madrid,AP-61,si,,25.840195782669056
+Segovia,Málaga,AP-6,si,,8.342148467002946
+Segovia,Málaga,AP-61,si,,25.840195782669056
+Segovia,Málaga,R-4,si,,52.88072074206467
+Segovia,Murcia,AP-36,si,,118.5608711939573
+Segovia,Murcia,AP-6,si,,8.342148467002946
+Segovia,Murcia,AP-61,si,,25.840195782669056
+Segovia,Murcia,R-4,si,,29.022807818911147
+Segovia,Murcia,SIN REFERENCIA,si,,0.8783468302750279
+Segovia,Oviedo,A-66,si,,0.4337582934844001
+Segovia,Oviedo,AP-66,si,,76.5726824551002
+Segovia,Oviedo,SIN REFERENCIA,si,,0.19176745047282864
+Segovia,Pamplona,AP-15,si,,11.61963612971142
+Segovia,Pamplona,PA-34,si,,0.010509972288029724
+Segovia,Pamplona,SIN REFERENCIA,si,,1.2871180140545457
+Segovia,Salamanca,AP-51,si,,21.720278740699744
+Segovia,Salamanca,SIN REFERENCIA,si,,0.5082792141834451
+Segovia,Sevilla,AP-6,si,,8.342148467002946
+Segovia,Sevilla,AP-61,si,,25.840195782669056
+Segovia,Tarragona,AP-6,si,,8.342148467002946
+Segovia,Tarragona,AP-61,si,,25.840195782669056
+Segovia,Teruel,AP-6,si,,8.342148467002946
+Segovia,Teruel,AP-61,si,,25.840195782669056
+Segovia,Toledo,AP-6,si,,8.342148467002946
+Segovia,Toledo,AP-61,si,,25.840195782669056
+Segovia,Valencia,AP-6,si,,8.342148467002946
+Segovia,Valencia,AP-61,si,,25.840195782669056
+Segovia,Valencia,R-3,si,,25.320749694144055
+Segovia,Zaragoza,AP-6,si,,8.342148467002946
+Segovia,Zaragoza,AP-61,si,,25.840195782669056
+Sevilla,A Coruña,AP-9,si,,8.103699323663914
+Sevilla,A Coruña,AP-9M,si,,3.1185433720825975
+Sevilla,Barcelona,C-32,si,,32.46770758095132
+Sevilla,Bilbao,AP-68,si,,68.13423128789289
+Sevilla,Bilbao,SIN REFERENCIA,si,,2.2737403645618506
+Sevilla,Donostia-San Sebastián,AP-1,si,,39.07137868036988
+Sevilla,Donostia-San Sebastián,AP-1;AP-8,si,,41.79006724136876
+Sevilla,Donostia-San Sebastián,SIN REFERENCIA,si,,1.0049016862789535
+Sevilla,Oviedo,A-66,si,,0.4337582934844001
+Sevilla,Oviedo,AP-66,si,,76.5726824551002
+Sevilla,Oviedo,SIN REFERENCIA,si,,0.19176745047282864
+Sevilla,Pamplona,AP-15,si,,11.61963612971142
+Sevilla,Pamplona,PA-34,si,,0.010509972288029724
+Sevilla,Pamplona,SIN REFERENCIA,si,,1.2871180140545457
+Sevilla,Segovia,AP-6,si,,9.089070224290072
+Sevilla,Segovia,AP-61,si,,25.564709883398393
+Soria,A Coruña,AP-71,si,,33.97364125606683
+Soria,A Coruña,AP-9,si,,8.103699323663914
+Soria,A Coruña,AP-9M,si,,3.1185433720825975
+Soria,A Coruña,SIN REFERENCIA,si,,1.1778216935009211
+Soria,Albacete,R-3,si,,14.991954873591006
+Soria,Ávila,AP-51,si,,21.720278740699744
+Soria,Ávila,SIN REFERENCIA,si,,0.5082792141834451
+Soria,Bilbao,AP-68,si,,72.99038709537305
+Soria,Donostia-San Sebastián,AP-15,si,,72.9457957085815
+Soria,Lugo,AP-71,si,,33.97364125606683
+Soria,Lugo,SIN REFERENCIA,si,,1.1778216935009211
+Soria,Murcia,R-3,si,,14.991954873591006
+Soria,Oviedo,A-66,si,,0.4337582934844001
+Soria,Oviedo,AP-66,si,,76.5726824551002
+Soria,Oviedo,SIN REFERENCIA,si,,0.19176745047282864
+Soria,Pamplona,AP-15,si,,60.56420534700082
+Soria,Santander,AP-68,si,,70.72061483292026
+Soria,Santander,AP-8,si,,14.235795967975564
+Tarragona,A Coruña,AP-71,si,,33.97364125606683
+Tarragona,A Coruña,AP-9,si,,8.103699323663914
+Tarragona,A Coruña,AP-9M,si,,3.1185433720825975
+Tarragona,A Coruña,SIN REFERENCIA,si,,1.1778216935009211
+Tarragona,Ávila,AP-51,si,,23.130485929878688
+Tarragona,Ávila,AP-6,si,,28.846515603936737
+Tarragona,Ávila,R-2,si,,55.65246944733111
+Tarragona,Barcelona,C-32,si,,32.46770758095132
+Tarragona,Bilbao,AP-68,si,,72.99038709537305
+Tarragona,Donostia-San Sebastián,AP-15,si,,81.08846204230473
+Tarragona,Donostia-San Sebastián,SIN REFERENCIA,si,,0.008170951084131567
+Tarragona,Lugo,AP-71,si,,33.97364125606683
+Tarragona,Lugo,SIN REFERENCIA,si,,1.1778216935009211
+Tarragona,Oviedo,AP-68,si,,70.72061483292026
+Tarragona,Oviedo,AP-8,si,,14.235795967975564
+Tarragona,Pamplona,AP-15,si,,68.70687168072405
+Tarragona,Pamplona,SIN REFERENCIA,si,,0.008170951084131567
+Tarragona,Salamanca,AP-51,si,,23.130485929878688
+Tarragona,Salamanca,AP-6,si,,28.846515603936737
+Tarragona,Salamanca,R-2,si,,55.65246944733111
+Tarragona,Santander,AP-68,si,,70.72061483292026
+Tarragona,Santander,AP-8,si,,14.235795967975564
+Tarragona,Segovia,AP-6,si,,9.089070224290072
+Tarragona,Segovia,AP-61,si,,25.564709883398393
+Tarragona,Segovia,R-2,si,,55.65246944733111
+Teruel,A Coruña,AP-6,si,,57.388109946824656
+Teruel,A Coruña,AP-9,si,,8.103699323663914
+Teruel,A Coruña,AP-9M,si,,3.1185433720825975
+Teruel,A Coruña,R-2,si,,55.65246944733111
+Teruel,Ávila,AP-51,si,,23.130485929878688
+Teruel,Ávila,AP-6,si,,28.846515603936737
+Teruel,Ávila,R-2,si,,55.65246944733111
+Teruel,Badajoz,R-4,si,,4.744848399161171
+Teruel,Badajoz,SIN REFERENCIA,si,,0.9470669056401533
+Teruel,Barcelona,C-32,si,,32.46770758095132
+Teruel,Bilbao,AP-68,si,,72.99038709537305
+Teruel,Cáceres,R-4,si,,4.744848399161171
+Teruel,Cáceres,SIN REFERENCIA,si,,0.9470669056401533
+Teruel,Donostia-San Sebastián,AP-15,si,,81.08846204230473
+Teruel,Donostia-San Sebastián,SIN REFERENCIA,si,,0.008170951084131567
+Teruel,Lugo,AP-6,si,,57.388109946824656
+Teruel,Lugo,R-2,si,,55.65246944733111
+Teruel,Ourense,AP-6,si,,57.388109946824656
+Teruel,Ourense,R-2,si,,55.65246944733111
+Teruel,Oviedo,AP-68,si,,70.72061483292026
+Teruel,Oviedo,AP-8,si,,14.235795967975564
+Teruel,Pamplona,AP-15,si,,68.70687168072405
+Teruel,Pamplona,SIN REFERENCIA,si,,0.008170951084131567
+Teruel,Pontevedra,AP-6,si,,57.388109946824656
+Teruel,Pontevedra,R-2,si,,55.65246944733111
+Teruel,Salamanca,AP-51,si,,23.130485929878688
+Teruel,Salamanca,AP-6,si,,28.846515603936737
+Teruel,Salamanca,R-2,si,,55.65246944733111
+Teruel,Santander,AP-68,si,,70.72061483292026
+Teruel,Santander,AP-8,si,,14.235795967975564
+Teruel,Segovia,AP-6,si,,9.089070224290072
+Teruel,Segovia,AP-61,si,,25.564709883398393
+Teruel,Segovia,R-2,si,,55.65246944733111
+Teruel,Toledo,R-4,si,,4.744848399161171
+Teruel,Toledo,SIN REFERENCIA,si,,0.9470669056401533
+Teruel,Zamora,AP-6,si,,57.388109946824656
+Teruel,Zamora,R-2,si,,55.65246944733111
+Toledo,A Coruña,AP-6,si,,57.388109946824656
+Toledo,A Coruña,AP-9,si,,8.103699323663914
+Toledo,A Coruña,AP-9M,si,,3.1185433720825975
+Toledo,Bilbao,AP-68,si,,68.13423128789289
+Toledo,Bilbao,M-12,si,,3.448221038309856
+Toledo,Bilbao,SIN REFERENCIA,si,,2.7954514553074823
+Toledo,Burgos,M-12,si,,3.448221038309856
+Toledo,Burgos,SIN REFERENCIA,si,,0.5217110907456313
+Toledo,Donostia-San Sebastián,AP-1,si,,39.07137868036988
+Toledo,Donostia-San Sebastián,AP-1;AP-8,si,,41.79006724136876
+Toledo,Donostia-San Sebastián,M-12,si,,3.448221038309856
+Toledo,Donostia-San Sebastián,SIN REFERENCIA,si,,1.5266127770245848
+Toledo,León,AP-6,si,,57.388109946824656
+Toledo,Lugo,AP-6,si,,57.388109946824656
+Toledo,Ourense,AP-6,si,,57.388109946824656
+Toledo,Oviedo,A-66,si,,0.4337582934844001
+Toledo,Oviedo,AP-6,si,,57.388109946824656
+Toledo,Oviedo,AP-66,si,,76.5726824551002
+Toledo,Oviedo,SIN REFERENCIA,si,,0.19176745047282864
+Toledo,Palencia,AP-6,si,,57.388109946824656
+Toledo,Pamplona,AP-15,si,,60.56420534700082
+Toledo,Pontevedra,AP-6,si,,57.388109946824656
+Toledo,Santander,AP-6,si,,57.388109946824656
+Toledo,Segovia,AP-6,si,,9.089070224290072
+Toledo,Segovia,AP-61,si,,25.564709883398393
+Toledo,Valladolid,AP-6,si,,9.089070224290072
+Toledo,Valladolid,AP-61,si,,25.564709883398393
+Toledo,Vitoria-Gasteiz,M-12,si,,3.448221038309856
+Toledo,Vitoria-Gasteiz,SIN REFERENCIA,si,,0.5217110907456313
+Toledo,Zamora,AP-6,si,,57.388109946824656
+Valencia,A Coruña,AP-6,si,,57.388109946824656
+Valencia,A Coruña,AP-9,si,,8.103699323663914
+Valencia,A Coruña,AP-9M,si,,3.1185433720825975
+Valencia,Ávila,AP-51,si,,23.130485929878688
+Valencia,Ávila,AP-6,si,,28.846515603936737
+Valencia,Barcelona,C-32,si,,32.46770758095132
+Valencia,Bilbao,AP-68,si,,72.99038709537305
+Valencia,Burgos,R-3,si,,14.731722004331873
+Valencia,Cáceres,R-4,si,,4.744848399161171
+Valencia,Cáceres,SIN REFERENCIA,si,,0.9470669056401533
+Valencia,Donostia-San Sebastián,AP-15,si,,81.08846204230473
+Valencia,Donostia-San Sebastián,SIN REFERENCIA,si,,0.008170951084131567
+Valencia,Guadalajara,R-3,si,,14.678350922688532
+Valencia,León,AP-6,si,,57.388109946824656
+Valencia,Lugo,AP-6,si,,57.388109946824656
+Valencia,Ourense,AP-6,si,,57.388109946824656
+Valencia,Oviedo,A-66,si,,0.4337582934844001
+Valencia,Oviedo,AP-6,si,,57.388109946824656
+Valencia,Oviedo,AP-66,si,,76.5726824551002
+Valencia,Oviedo,SIN REFERENCIA,si,,0.19176745047282864
+Valencia,Palencia,AP-6,si,,57.388109946824656
+Valencia,Pamplona,AP-15,si,,68.70687168072405
+Valencia,Pamplona,SIN REFERENCIA,si,,0.008170951084131567
+Valencia,Pontevedra,AP-6,si,,57.388109946824656
+Valencia,Salamanca,AP-51,si,,23.130485929878688
+Valencia,Salamanca,AP-6,si,,28.846515603936737
+Valencia,Santander,AP-68,si,,70.72061483292026
+Valencia,Santander,AP-8,si,,14.235795967975564
+Valencia,Segovia,AP-6,si,,9.089070224290072
+Valencia,Segovia,AP-61,si,,25.564709883398393
+Valencia,Valladolid,AP-6,si,,9.089070224290072
+Valencia,Valladolid,AP-61,si,,25.564709883398393
+Valencia,Zamora,AP-6,si,,57.388109946824656
+Valladolid,A Coruña,AP-9,si,,8.103699323663914
+Valladolid,A Coruña,AP-9M,si,,3.1185433720825975
+Valladolid,Albacete,AP-36,si,,118.5608711939573
+Valladolid,Albacete,AP-6,si,,8.342148467002946
+Valladolid,Albacete,AP-61,si,,25.840195782669056
+Valladolid,Albacete,R-4,si,,29.022807818911147
+Valladolid,Albacete,SIN REFERENCIA,si,,0.8783468302750279
+Valladolid,Alicante,AP-36,si,,118.5608711939573
+Valladolid,Alicante,AP-6,si,,8.342148467002946
+Valladolid,Alicante,AP-61,si,,25.840195782669056
+Valladolid,Alicante,R-4,si,,29.022807818911147
+Valladolid,Alicante,SIN REFERENCIA,si,,0.8783468302750279
+Valladolid,Almería,AP-6,si,,8.342148467002946
+Valladolid,Almería,AP-61,si,,25.840195782669056
+Valladolid,Almería,R-4,si,,52.88072074206467
+Valladolid,Bilbao,AP-68,si,,68.13423128789289
+Valladolid,Bilbao,SIN REFERENCIA,si,,2.2737403645618506
+Valladolid,Castellón de la Plana,AP-6,si,,8.342148467002946
+Valladolid,Castellón de la Plana,AP-61,si,,25.840195782669056
+Valladolid,Castellón de la Plana,R-3,si,,25.320749694144055
+Valladolid,Ciudad Real,AP-6,si,,8.342148467002946
+Valladolid,Ciudad Real,AP-61,si,,25.840195782669056
+Valladolid,Ciudad Real,R-4,si,,52.88072074206467
+Valladolid,Córdoba,AP-6,si,,8.342148467002946
+Valladolid,Córdoba,AP-61,si,,25.840195782669056
+Valladolid,Córdoba,R-4,si,,52.88072074206467
+Valladolid,Cuenca,AP-6,si,,8.342148467002946
+Valladolid,Cuenca,AP-61,si,,25.840195782669056
+Valladolid,Cuenca,R-3,si,,25.320749694144055
+Valladolid,Donostia-San Sebastián,AP-1,si,,39.07137868036988
+Valladolid,Donostia-San Sebastián,AP-1;AP-8,si,,41.79006724136876
+Valladolid,Donostia-San Sebastián,SIN REFERENCIA,si,,1.0049016862789535
+Valladolid,Granada,AP-6,si,,8.342148467002946
+Valladolid,Granada,AP-61,si,,25.840195782669056
+Valladolid,Granada,R-4,si,,52.88072074206467
+Valladolid,Guadalajara,AP-6,si,,8.342148467002946
+Valladolid,Guadalajara,AP-61,si,,25.840195782669056
+Valladolid,Jaén,AP-6,si,,8.342148467002946
+Valladolid,Jaén,AP-61,si,,25.840195782669056
+Valladolid,Jaén,R-4,si,,52.88072074206467
+Valladolid,Madrid,AP-6,si,,8.342148467002946
+Valladolid,Madrid,AP-61,si,,25.840195782669056
+Valladolid,Málaga,AP-6,si,,8.342148467002946
+Valladolid,Málaga,AP-61,si,,25.840195782669056
+Valladolid,Málaga,R-4,si,,52.88072074206467
+Valladolid,Murcia,AP-36,si,,118.5608711939573
+Valladolid,Murcia,AP-6,si,,8.342148467002946
+Valladolid,Murcia,AP-61,si,,25.840195782669056
+Valladolid,Murcia,R-4,si,,29.022807818911147
+Valladolid,Murcia,SIN REFERENCIA,si,,0.8783468302750279
+Valladolid,Oviedo,A-66,si,,0.4337582934844001
+Valladolid,Oviedo,AP-66,si,,76.5726824551002
+Valladolid,Oviedo,SIN REFERENCIA,si,,0.19176745047282864
+Valladolid,Pamplona,AP-15,si,,11.61963612971142
+Valladolid,Pamplona,PA-34,si,,0.010509972288029724
+Valladolid,Pamplona,SIN REFERENCIA,si,,1.2871180140545457
+Valladolid,Toledo,AP-6,si,,8.342148467002946
+Valladolid,Toledo,AP-61,si,,25.840195782669056
+Valladolid,Valencia,AP-6,si,,8.342148467002946
+Valladolid,Valencia,AP-61,si,,25.840195782669056
+Valladolid,Valencia,R-3,si,,25.320749694144055
+Vitoria-Gasteiz,A Coruña,AP-71,si,,33.97364125606683
+Vitoria-Gasteiz,A Coruña,AP-9,si,,8.103699323663914
+Vitoria-Gasteiz,A Coruña,AP-9M,si,,3.1185433720825975
+Vitoria-Gasteiz,A Coruña,SIN REFERENCIA,si,,1.1778216935009211
+Vitoria-Gasteiz,Albacete,R-3,si,,15.20311725613779
+Vitoria-Gasteiz,Bilbao,AP-68,si,,35.821710986408796
+Vitoria-Gasteiz,Bilbao,N-622,si,,0.7229987617998674
+Vitoria-Gasteiz,Bilbao,SIN REFERENCIA,si,,0.9376296859347366
+Vitoria-Gasteiz,Cuenca,R-3,si,,15.20311725613779
+Vitoria-Gasteiz,Donostia-San Sebastián,AP-1,si,,39.07137868036988
+Vitoria-Gasteiz,Donostia-San Sebastián,AP-1;AP-8,si,,41.79006724136876
+Vitoria-Gasteiz,Donostia-San Sebastián,SIN REFERENCIA,si,,1.0049016862789535
+Vitoria-Gasteiz,Guadalajara,R-2,si,,28.412678757236847
+Vitoria-Gasteiz,Guadalajara,SIN REFERENCIA,si,,0.7933504930200003
+Vitoria-Gasteiz,Huesca,AP-15,si,,12.799275176396574
+Vitoria-Gasteiz,Lugo,AP-71,si,,33.97364125606683
+Vitoria-Gasteiz,Lugo,SIN REFERENCIA,si,,1.1778216935009211
+Vitoria-Gasteiz,Murcia,R-3,si,,15.20311725613779
+Vitoria-Gasteiz,Oviedo,AP-68,si,,33.551938723956006
+Vitoria-Gasteiz,Oviedo,AP-8,si,,14.235795967975564
+Vitoria-Gasteiz,Oviedo,N-622,si,,0.7229987617998674
+Vitoria-Gasteiz,Oviedo,SIN REFERENCIA,si,,0.9376296859347366
+Vitoria-Gasteiz,Pamplona,AP-15,si,,11.61963612971142
+Vitoria-Gasteiz,Pamplona,PA-34,si,,0.010509972288029724
+Vitoria-Gasteiz,Pamplona,SIN REFERENCIA,si,,1.2871180140545457
+Vitoria-Gasteiz,Santander,AP-68,si,,33.551938723956006
+Vitoria-Gasteiz,Santander,AP-8,si,,14.235795967975564
+Vitoria-Gasteiz,Santander,N-622,si,,0.7229987617998674
+Vitoria-Gasteiz,Santander,SIN REFERENCIA,si,,0.9376296859347366
+Zamora,A Coruña,AP-9,si,,8.103699323663914
+Zamora,A Coruña,AP-9M,si,,3.1185433720825975
+Zamora,Albacete,AP-36,si,,118.5608711939573
+Zamora,Albacete,AP-6,si,,56.35103048936333
+Zamora,Albacete,R-4,si,,29.022807818911147
+Zamora,Albacete,SIN REFERENCIA,si,,0.8783468302750279
+Zamora,Alicante,AP-36,si,,118.5608711939573
+Zamora,Alicante,AP-6,si,,56.35103048936333
+Zamora,Alicante,R-4,si,,29.022807818911147
+Zamora,Alicante,SIN REFERENCIA,si,,0.8783468302750279
+Zamora,Almería,AP-6,si,,56.35103048936333
+Zamora,Almería,R-4,si,,52.88072074206467
+Zamora,Bilbao,AP-68,si,,68.13423128789289
+Zamora,Bilbao,SIN REFERENCIA,si,,2.2737403645618506
+Zamora,Castellón de la Plana,AP-6,si,,56.35103048936333
+Zamora,Castellón de la Plana,R-3,si,,25.320749694144055
+Zamora,Ciudad Real,AP-6,si,,56.35103048936333
+Zamora,Ciudad Real,R-4,si,,52.88072074206467
+Zamora,Córdoba,AP-6,si,,56.35103048936333
+Zamora,Córdoba,R-4,si,,52.88072074206467
+Zamora,Cuenca,AP-6,si,,56.35103048936333
+Zamora,Cuenca,R-3,si,,25.320749694144055
+Zamora,Donostia-San Sebastián,AP-1,si,,39.07137868036988
+Zamora,Donostia-San Sebastián,AP-1;AP-8,si,,41.79006724136876
+Zamora,Donostia-San Sebastián,SIN REFERENCIA,si,,1.0049016862789535
+Zamora,Granada,AP-6,si,,56.35103048936333
+Zamora,Granada,R-4,si,,52.88072074206467
+Zamora,Guadalajara,AP-6,si,,56.35103048936333
+Zamora,Jaén,AP-6,si,,56.35103048936333
+Zamora,Jaén,R-4,si,,52.88072074206467
+Zamora,Madrid,AP-6,si,,56.35103048936333
+Zamora,Murcia,AP-36,si,,118.5608711939573
+Zamora,Murcia,AP-6,si,,56.35103048936333
+Zamora,Murcia,R-4,si,,29.022807818911147
+Zamora,Murcia,SIN REFERENCIA,si,,0.8783468302750279
+Zamora,Oviedo,A-66,si,,0.4337582934844001
+Zamora,Oviedo,AP-66,si,,76.5726824551002
+Zamora,Oviedo,SIN REFERENCIA,si,,0.19176745047282864
+Zamora,Pamplona,AP-15,si,,11.61963612971142
+Zamora,Pamplona,PA-34,si,,0.010509972288029724
+Zamora,Pamplona,SIN REFERENCIA,si,,1.2871180140545457
+Zamora,Teruel,AP-6,si,,56.35103048936333
+Zamora,Toledo,AP-6,si,,56.35103048936333
+Zamora,Valencia,AP-6,si,,56.35103048936333
+Zamora,Valencia,R-3,si,,25.320749694144055
+Zaragoza,A Coruña,AP-71,si,,33.97364125606683
+Zaragoza,A Coruña,AP-9,si,,8.103699323663914
+Zaragoza,A Coruña,AP-9M,si,,3.1185433720825975
+Zaragoza,A Coruña,SIN REFERENCIA,si,,1.1778216935009211
+Zaragoza,Ávila,AP-51,si,,23.130485929878688
+Zaragoza,Ávila,AP-6,si,,28.846515603936737
+Zaragoza,Ávila,R-2,si,,55.65246944733111
+Zaragoza,Bilbao,AP-68,si,,72.99038709537305
+Zaragoza,Donostia-San Sebastián,AP-15,si,,81.08846204230473
+Zaragoza,Donostia-San Sebastián,SIN REFERENCIA,si,,0.008170951084131567
+Zaragoza,Lugo,AP-71,si,,33.97364125606683
+Zaragoza,Lugo,SIN REFERENCIA,si,,1.1778216935009211
+Zaragoza,Oviedo,AP-68,si,,70.72061483292026
+Zaragoza,Oviedo,AP-8,si,,14.235795967975564
+Zaragoza,Pamplona,AP-15,si,,68.70687168072405
+Zaragoza,Pamplona,SIN REFERENCIA,si,,0.008170951084131567
+Zaragoza,Salamanca,AP-51,si,,23.130485929878688
+Zaragoza,Salamanca,AP-6,si,,28.846515603936737
+Zaragoza,Salamanca,R-2,si,,55.65246944733111
+Zaragoza,Santander,AP-68,si,,70.72061483292026
+Zaragoza,Santander,AP-8,si,,14.235795967975564
+Zaragoza,Segovia,AP-6,si,,9.089070224290072
+Zaragoza,Segovia,AP-61,si,,25.564709883398393
+Zaragoza,Segovia,R-2,si,,55.65246944733111

@@ -1,0 +1,48 @@
+﻿ciudad,latitud,longitud,nombre_osm,fuente,fecha_consulta
+A Coruña,43.3454621,-8.4138519,"A Coruña, Galicia, España",OpenStreetMap / Nominatim,2026-12-05T20:37:39.009826+00:00
+Albacete,38.9950921,-1.8559154,"Albacete, Castilla-La Mancha, España",OpenStreetMap / Nominatim,2026-12-05T20:37:41.694003+00:00
+Alicante,38.3436365,-0.4881708,"Alacant / Alicante, l'Alacantí, Alacant / Alicante, Comunitat Valenciana, España",OpenStreetMap / Nominatim,2026-12-05T20:37:44.253971+00:00
+Almería,36.8685739,-2.3120282,"Almería, Andalucía, España",OpenStreetMap / Nominatim,2026-12-05T20:37:47.100434+00:00
+Ávila,40.657195,-4.6626677,"Ávila, Castilla y León, España",OpenStreetMap / Nominatim,2026-12-05T20:37:49.717474+00:00
+Badajoz,38.878187,-6.9701115,"Badajoz, Extremadura, España",OpenStreetMap / Nominatim,2026-12-05T20:37:52.204496+00:00
+Barcelona,41.3825802,2.177073,"Barcelona, Barcelonès, Barcelona, Catalunya, España",OpenStreetMap / Nominatim,2026-12-05T20:37:54.942885+00:00
+Bilbao,43.2630018,-2.9350039,"Bilbao, Bizkaia, Euskadi, España",OpenStreetMap / Nominatim,2026-12-05T20:37:57.668769+00:00
+Burgos,42.3448498,-3.6812477,"Burgos, Castilla y León, España",OpenStreetMap / Nominatim,2026-12-05T20:38:00.215696+00:00
+Cáceres,39.4745175,-6.3716761,"Cáceres, Extremadura, España",OpenStreetMap / Nominatim,2026-12-05T20:38:02.715358+00:00
+Cádiz,36.5297438,-6.2928976,"Cádiz, Bahía de Cádiz, Cádiz, Andalucía, España",OpenStreetMap / Nominatim,2026-12-05T20:38:05.226433+00:00
+Castellón de la Plana,39.9860347,-0.0377354,"Castelló de la Plana / Castellón de la Plana, la Plana Alta, Castelló / Castellón, Comunitat Valenciana, España",OpenStreetMap / Nominatim,2026-12-05T20:38:07.585145+00:00
+Ciudad Real,38.9854201,-3.9285138,"Ciudad Real, Castilla-La Mancha, España",OpenStreetMap / Nominatim,2026-12-05T20:38:10.410558+00:00
+Córdoba,37.8845813,-4.7760138,"Córdoba, Andalucía, España",OpenStreetMap / Nominatim,2026-12-05T20:38:12.877723+00:00
+Cuenca,40.0661031,-2.1313528,"Cuenca, Castilla-La Mancha, España",OpenStreetMap / Nominatim,2026-12-05T20:38:15.611856+00:00
+Donostia-San Sebastián,43.3224219,-1.9838889,"Donostia / San Sebastián, Gipuzkoa, Euskadi, España",OpenStreetMap / Nominatim,2026-12-05T20:38:17.797382+00:00
+Girona,41.9793006,2.8199439,"Girona, Gironès, Girona, Catalunya, España",OpenStreetMap / Nominatim,2026-12-05T20:38:20.449294+00:00
+Granada,37.1734995,-3.5995337,"Granada, Comarca de la Vega de Granada, Granada, Andalucía, España",OpenStreetMap / Nominatim,2026-12-05T20:38:22.981812+00:00
+Guadalajara,40.6326979,-3.1646067,"Guadalajara, Castilla-La Mancha, España",OpenStreetMap / Nominatim,2026-12-05T20:38:25.453636+00:00
+Huelva,37.2575874,-6.9484945,"Huelva, Comarca Metropolitana de Huelva, Huelva, Andalucía, España",OpenStreetMap / Nominatim,2026-12-05T20:38:28.101051+00:00
+Huesca,42.1382539,-0.4080901,"Huesca/Uesca, Hoya de Huesca / Plana de Uesca, Huesca, Aragón, España",OpenStreetMap / Nominatim,2026-12-05T20:38:30.535347+00:00
+Jaén,37.7728858,-3.7883289,"Jaén, Andalucía, España",OpenStreetMap / Nominatim,2026-12-05T20:38:32.994098+00:00
+León,42.5934528,-5.5616416,"León, Castilla y León, España",OpenStreetMap / Nominatim,2026-12-05T20:38:35.373568+00:00
+Lleida,41.6147605,0.6267842,"Lleida, Segrià, Lleida, Catalunya, España",OpenStreetMap / Nominatim,2026-12-05T20:38:37.913142+00:00
+Logroño,42.4661196,-2.4396676,"Logroño, La Rioja, España",OpenStreetMap / Nominatim,2026-12-05T20:38:40.332466+00:00
+Lugo,42.9913123,-7.5908294,"Lugo, Galicia, España",OpenStreetMap / Nominatim,2026-12-05T20:38:43.160201+00:00
+Madrid,40.416782,-3.703507,"Madrid, Comunidad de Madrid, España",OpenStreetMap / Nominatim,2026-12-05T20:38:45.457239+00:00
+Málaga,36.7647913,-4.4422005,"Málaga, Málaga-Costa del Sol, Málaga, Andalucía, España",OpenStreetMap / Nominatim,2026-12-05T20:38:47.816248+00:00
+Murcia,37.9347521,-1.1131029,"Murcia, Área Metropolitana de Murcia, Región de Murcia, España",OpenStreetMap / Nominatim,2026-12-05T20:38:50.325637+00:00
+Ourense,42.3438932,-7.8571773,"Ourense, Galicia, España",OpenStreetMap / Nominatim,2026-12-05T20:38:52.744718+00:00
+Oviedo,43.3533452,-5.8795096,"Oviedo, Asturias / Asturies, España",OpenStreetMap / Nominatim,2026-12-05T20:38:56.676825+00:00
+Palencia,41.9951569,-4.5442676,"Palencia, Castilla y León, España",OpenStreetMap / Nominatim,2026-12-05T20:38:59.002929+00:00
+Pamplona,42.815686,-1.6522353,"Pamplona / Iruña, Iruñerria, Navarra, Navarra / Nafarroa, España",OpenStreetMap / Nominatim,2026-12-05T20:39:01.488613+00:00
+Pontevedra,42.428065,-8.6041447,"Pontevedra, Galicia, España",OpenStreetMap / Nominatim,2026-12-05T20:39:03.927345+00:00
+Salamanca,40.9651572,-5.6640182,"Salamanca, Castilla y León, España",OpenStreetMap / Nominatim,2026-12-05T20:39:06.922334+00:00
+Santander,43.4618932,-3.8100255,"Santander, Cantabria, España",OpenStreetMap / Nominatim,2026-12-05T20:39:09.586862+00:00
+Segovia,40.9481192,-4.1172101,"Segovia, Castilla y León, España",OpenStreetMap / Nominatim,2026-12-05T20:39:12.002050+00:00
+Sevilla,37.3886303,-5.9953403,"Sevilla, Andalucía, España",OpenStreetMap / Nominatim,2026-12-05T20:39:14.462359+00:00
+Soria,41.7633842,-2.4642041,"Soria, Castilla y León, España",OpenStreetMap / Nominatim,2026-12-05T20:39:16.947927+00:00
+Tarragona,41.1172364,1.2546057,"Tarragona, Tarragonès, Tarragona, Catalunya, España",OpenStreetMap / Nominatim,2026-12-05T20:39:19.406554+00:00
+Teruel,40.3436719,-1.1081939,"Teruel, Comunidad de Teruel, Teruel, Aragón, España",OpenStreetMap / Nominatim,2026-12-05T20:39:21.496966+00:00
+Toledo,39.8558913,-4.024265,"Toledo, Castilla-La Mancha, España",OpenStreetMap / Nominatim,2026-12-05T20:39:24.076512+00:00
+Valencia,39.4697065,-0.3763353,"València, Comarca de València, València / Valencia, Comunitat Valenciana, España",OpenStreetMap / Nominatim,2026-12-05T20:39:26.551285+00:00
+Valladolid,41.6200024,-4.7259906,"Valladolid, Castilla y León, España",OpenStreetMap / Nominatim,2026-12-05T20:39:28.883876+00:00
+Vitoria-Gasteiz,42.8505845,-2.66145,"Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, España",OpenStreetMap / Nominatim,2026-12-05T20:39:31.303026+00:00
+Zamora,41.5162772,-5.7736011,"Zamora, Castilla y León, España",OpenStreetMap / Nominatim,2026-12-05T20:39:33.970449+00:00
+Zaragoza,41.6915847,-0.9101268,"Zaragoza, Aragón, España",OpenStreetMap / Nominatim,2026-12-05T20:39:36.588585+00:00

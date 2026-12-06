@@ -1,0 +1,54 @@
+{
+    "semilla": 42,
+    "proporcion_calibracion": 0.8,
+    "factor": 1.2617618855692359,
+    "metodo": "Mediana de cocientes OSRM/local",
+    "calibracion_antes": {
+        "trayectos": 1728,
+        "mae_horas": 1.2510290763028837,
+        "rmse_horas": 1.369793612904377,
+        "mape_porcentaje": 20.94795331555397,
+        "sesgo_porcentual": -20.935484363249266,
+        "percentil_95_error_porcentual": 24.27742445340111
+    },
+    "calibracion_despues": {
+        "trayectos": 1728,
+        "mae_horas": 0.08171986899584278,
+        "rmse_horas": 0.15142204486077213,
+        "mape_porcentaje": 1.6662269651227684,
+        "sesgo_porcentual": -0.2394076685550631,
+        "percentil_95_error_porcentual": 5.722855186205763
+    },
+    "validacion_antes": {
+        "trayectos": 434,
+        "mae_horas": 1.2403679000658743,
+        "rmse_horas": 1.3622673654331325,
+        "mape_porcentaje": 20.873925396326857,
+        "sesgo_porcentual": -20.873925396326857,
+        "percentil_95_error_porcentual": 24.725045309831156
+    },
+    "validacion_despues": {
+        "trayectos": 434,
+        "mae_horas": 0.09032527141523436,
+        "rmse_horas": 0.15452827446563777,
+        "mape_porcentaje": 1.830872511398468,
+        "sesgo_porcentual": -0.16173491037735,
+        "percentil_95_error_porcentual": 6.830440610708564
+    },
+    "global_antes": {
+        "trayectos": 2162,
+        "mae_horas": 1.2488889511933268,
+        "rmse_horas": 1.3682861145984193,
+        "mape_porcentaje": 20.933092946939464,
+        "sesgo_porcentual": -20.923127012812483,
+        "percentil_95_error_porcentual": 24.344853118543494
+    },
+    "global_despues": {
+        "trayectos": 2162,
+        "mae_horas": 0.08344731795514712,
+        "rmse_horas": 0.15205068027109703,
+        "mape_porcentaje": 1.6992779212206655,
+        "sesgo_porcentual": -0.22381563476730762,
+        "percentil_95_error_porcentual": 5.992635685214003
+    }
+}

@@ -1,0 +1,7 @@
+{
+  "fuente": "OpenStreetMap / Overpass API",
+  "url": "https://overpass-api.de/api/interpreter",
+  "fecha_consulta": "2026-12-05T21:10:30.074077+00:00",
+  "consulta": "\n[out:json][timeout:180];\n\narea[\"ISO3166-1\"=\"ES\"]\n    [\"admin_level\"=\"2\"]->.espana;\n\nway[\"highway\"][\"toll\"=\"yes\"](area.espana);\n\nout geom;\n",
+  "atribucion": "© OpenStreetMap contributors"
+}

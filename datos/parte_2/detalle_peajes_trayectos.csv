@@ -1,0 +1,173 @@
+﻿origen,destino,referencia,longitud_coincidente_km,supera_umbral
+A Coruña,Albacete,AP-6,64.9347221651888,True
+A Coruña,Albacete,AP-9,9.321407916147633,True
+A Coruña,Albacete,AP-9M,2.244544235839473,True
+A Coruña,Albacete,AP-9 M,0.7268794366540272,False
+A Coruña,Albacete,AP-9FS,0.2189863288518078,False
+A Coruña,Albacete,AP-51,0.24877075992383207,False
+A Coruña,Albacete,R-3,0.3151178176720172,False
+A Coruña,Albacete,AP-61,0.26289890412378775,False
+A Coruña,Albacete,AP-9F,0.08423410076887108,False
+A Coruña,Albacete,Sin referencia,0.022981883969365676,False
+A Coruña,Alicante,AP-6,64.9347221651888,True
+A Coruña,Alicante,AP-9,9.321407916147633,True
+A Coruña,Alicante,AP-9M,2.244544235839473,True
+A Coruña,Alicante,AP-9 M,0.7268794366540272,False
+A Coruña,Alicante,AP-9FS,0.2189863288518078,False
+A Coruña,Alicante,AP-51,0.24877075992383207,False
+A Coruña,Alicante,R-3,0.3151178176720172,False
+A Coruña,Alicante,AP-61,0.26289890412378775,False
+A Coruña,Alicante,AP-9F,0.08423410076887108,False
+A Coruña,Alicante,Sin referencia,0.022981883969365676,False
+A Coruña,Almería,AP-6,64.9347221651888,True
+A Coruña,Almería,R-4,55.975664868107394,True
+A Coruña,Almería,AP-9,9.321407916147633,True
+A Coruña,Almería,AP-9M,2.244544235839473,True
+A Coruña,Almería,AP-9 M,0.7268794366540272,False
+A Coruña,Almería,AP-9FS,0.2189863288518078,False
+A Coruña,Almería,AP-51,0.24877075992383207,False
+A Coruña,Almería,AP-61,0.26289890412378775,False
+A Coruña,Almería,AP-9F,0.08423410076887108,False
+A Coruña,Almería,R-5,0.06066274486260734,False
+A Coruña,Almería,Sin referencia,0.07305149832677932,False
+A Coruña,Ávila,AP-9,9.321407916147633,True
+A Coruña,Ávila,AP-9M,2.244544235839473,True
+A Coruña,Ávila,AP-9 M,0.7268794366540272,False
+A Coruña,Ávila,AP-9FS,0.2189863288518078,False
+A Coruña,Ávila,AP-9F,0.08423410076887108,False
+A Coruña,Ávila,Sin referencia,0.09923665533434181,False
+A Coruña,Badajoz,AP-9,143.5815551292567,True
+A Coruña,Badajoz,AP-9FS,0.2189863288518078,False
+A Coruña,Badajoz,AP-9M,0.23616429067882488,False
+A Coruña,Badajoz,AP-9F,0.08423410076887108,False
+A Coruña,Badajoz,Sin referencia,0.8693828528568828,False
+A Coruña,Barcelona,AP-71,34.55028612122689,True
+A Coruña,Barcelona,AP-9,9.321407916147633,True
+A Coruña,Barcelona,AP-9M,2.244544235839473,True
+A Coruña,Barcelona,AP-9 M,0.7268794366540272,False
+A Coruña,Barcelona,AP-9FS,0.2189863288518078,False
+A Coruña,Barcelona,AP-15,0.41590928162812707,False
+A Coruña,Barcelona,AP-9F,0.08423410076887108,False
+A Coruña,Barcelona,Sin referencia,0.4034815482552227,False
+A Coruña,Bilbao,AP-9,9.321407916147633,True
+A Coruña,Bilbao,AP-9M,2.244544235839473,True
+A Coruña,Bilbao,AP-8,0.7701488972760262,False
+A Coruña,Bilbao,AP-9 M,0.7268794366540272,False
+A Coruña,Bilbao,AP-9FS,0.2189863288518078,False
+A Coruña,Bilbao,AP-9F,0.08423410076887108,False
+A Coruña,Bilbao,Sin referencia,0.49311968214145946,False
+A Coruña,Burgos,AP-71,34.55028612122689,True
+A Coruña,Burgos,AP-9,9.321407916147633,True
+A Coruña,Burgos,AP-9M,2.244544235839473,True
+A Coruña,Burgos,AP-9 M,0.7268794366540272,False
+A Coruña,Burgos,AP-9FS,0.2189863288518078,False
+A Coruña,Burgos,AP-9F,0.08423410076887108,False
+A Coruña,Burgos,Sin referencia,0.03101117235355169,False
+A Coruña,Cáceres,AP-9,9.321407916147633,True
+A Coruña,Cáceres,AP-9M,2.244544235839473,True
+A Coruña,Cáceres,AP-9 M,0.7268794366540272,False
+A Coruña,Cáceres,AP-9FS,0.2189863288518078,False
+A Coruña,Cáceres,AP-9F,0.08423410076887108,False
+A Coruña,Cáceres,Sin referencia,0.09923665533434181,False
+A Coruña,Cádiz,AP-9,9.321407916147633,True
+A Coruña,Cádiz,AP-9M,2.244544235839473,True
+A Coruña,Cádiz,AP-9 M,0.7268794366540272,False
+A Coruña,Cádiz,AP-9FS,0.2189863288518078,False
+A Coruña,Cádiz,AP-9F,0.08423410076887108,False
+A Coruña,Cádiz,Sin referencia,0.09923665533434181,False
+A Coruña,Castellón de la Plana,AP-6,64.9347221651888,True
+A Coruña,Castellón de la Plana,AP-9,9.321407916147633,True
+A Coruña,Castellón de la Plana,AP-9M,2.244544235839473,True
+A Coruña,Castellón de la Plana,AP-9 M,0.7268794366540272,False
+A Coruña,Castellón de la Plana,AP-9FS,0.2189863288518078,False
+A Coruña,Castellón de la Plana,AP-51,0.24877075992383207,False
+A Coruña,Castellón de la Plana,R-3,0.3151178176720172,False
+A Coruña,Castellón de la Plana,AP-61,0.26289890412378775,False
+A Coruña,Castellón de la Plana,AP-9F,0.08423410076887108,False
+A Coruña,Castellón de la Plana,Sin referencia,0.022981883969365676,False
+A Coruña,Ciudad Real,AP-6,64.9347221651888,True
+A Coruña,Ciudad Real,AP-9,9.321407916147633,True
+A Coruña,Ciudad Real,AP-9M,2.244544235839473,True
+A Coruña,Ciudad Real,AP-9 M,0.7268794366540272,False
+A Coruña,Ciudad Real,AP-9FS,0.2189863288518078,False
+A Coruña,Ciudad Real,AP-51,0.24877075992383207,False
+A Coruña,Ciudad Real,AP-61,0.26289890412378775,False
+A Coruña,Ciudad Real,AP-9F,0.08423410076887108,False
+A Coruña,Ciudad Real,R-5,0.06066274486260734,False
+A Coruña,Ciudad Real,AP-41,0.06000982086657262,False
+A Coruña,Ciudad Real,Sin referencia,0.05500745596368837,False
+A Coruña,Córdoba,AP-6,64.9347221651888,True
+A Coruña,Córdoba,R-4,55.975664868107394,True
+A Coruña,Córdoba,AP-9,9.321407916147633,True
+A Coruña,Córdoba,AP-9M,2.244544235839473,True
+A Coruña,Córdoba,AP-9 M,0.7268794366540272,False
+A Coruña,Córdoba,AP-9FS,0.2189863288518078,False
+A Coruña,Córdoba,AP-51,0.24877075992383207,False
+A Coruña,Córdoba,AP-61,0.26289890412378775,False
+A Coruña,Córdoba,AP-9F,0.08423410076887108,False
+A Coruña,Córdoba,R-5,0.06066274486260734,False
+A Coruña,Córdoba,Sin referencia,0.07305149832677932,False
+A Coruña,Cuenca,AP-6,64.9347221651888,True
+A Coruña,Cuenca,AP-9,9.321407916147633,True
+A Coruña,Cuenca,AP-9M,2.244544235839473,True
+A Coruña,Cuenca,AP-9 M,0.7268794366540272,False
+A Coruña,Cuenca,AP-9FS,0.2189863288518078,False
+A Coruña,Cuenca,AP-51,0.24877075992383207,False
+A Coruña,Cuenca,R-3,0.3151178176720172,False
+A Coruña,Cuenca,AP-61,0.26289890412378775,False
+A Coruña,Cuenca,AP-9F,0.08423410076887108,False
+A Coruña,Cuenca,Sin referencia,0.022981883969365676,False
+A Coruña,Donostia-San Sebastián,AP-8,46.63565104260487,True
+A Coruña,Donostia-San Sebastián,AP-1;AP-8,41.96468906725945,True
+A Coruña,Donostia-San Sebastián,AP-9,9.321407916147633,True
+A Coruña,Donostia-San Sebastián,DO,0.5390660712322533,False
+A Coruña,Donostia-San Sebastián,AP-9M,2.244544235839473,True
+A Coruña,Donostia-San Sebastián,GI-20,2.358440013336931,True
+A Coruña,Donostia-San Sebastián,AP-9 M,0.7268794366540272,False
+A Coruña,Donostia-San Sebastián,AP-9FS,0.2189863288518078,False
+A Coruña,Donostia-San Sebastián,AP-68,0.32165943933394364,False
+A Coruña,Donostia-San Sebastián,AP-1,0.21707755274384094,False
+A Coruña,Donostia-San Sebastián,AP-9F,0.08423410076887108,False
+A Coruña,Donostia-San Sebastián,N-634-D,0.0005825610659222164,False
+A Coruña,Donostia-San Sebastián,Sin referencia,3.720386258795575,True
+A Coruña,Girona,AP-71,34.55028612122689,True
+A Coruña,Girona,AP-9,9.321407916147633,True
+A Coruña,Girona,AP-9M,2.244544235839473,True
+A Coruña,Girona,AP-9 M,0.7268794366540272,False
+A Coruña,Girona,AP-9FS,0.2189863288518078,False
+A Coruña,Girona,AP-15,0.41590928162812707,False
+A Coruña,Girona,AP-9F,0.08423410076887108,False
+A Coruña,Girona,Sin referencia,0.4034815482552227,False
+A Coruña,Granada,AP-6,64.9347221651888,True
+A Coruña,Granada,R-4,55.975664868107394,True
+A Coruña,Granada,AP-9,9.321407916147633,True
+A Coruña,Granada,AP-9M,2.244544235839473,True
+A Coruña,Granada,AP-9 M,0.7268794366540272,False
+A Coruña,Granada,AP-9FS,0.2189863288518078,False
+A Coruña,Granada,AP-51,0.24877075992383207,False
+A Coruña,Granada,AP-61,0.26289890412378775,False
+A Coruña,Granada,AP-9F,0.08423410076887108,False
+A Coruña,Granada,R-5,0.06066274486260734,False
+A Coruña,Granada,Sin referencia,0.07305149832677932,False
+A Coruña,Guadalajara,AP-6,64.9347221651888,True
+A Coruña,Guadalajara,AP-9,9.321407916147633,True
+A Coruña,Guadalajara,AP-9M,2.244544235839473,True
+A Coruña,Guadalajara,AP-9 M,0.7268794366540272,False
+A Coruña,Guadalajara,AP-9FS,0.2189863288518078,False
+A Coruña,Guadalajara,AP-51,0.24877075992383207,False
+A Coruña,Guadalajara,AP-61,0.26289890412378775,False
+A Coruña,Guadalajara,AP-9F,0.08423410076887108,False
+A Coruña,Guadalajara,Sin referencia,0.022981883969365676,False
+A Coruña,Huelva,AP-9,143.5815551292567,True
+A Coruña,Huelva,AP-9FS,0.2189863288518078,False
+A Coruña,Huelva,AP-9M,0.23616429067882488,False
+A Coruña,Huelva,AP-9F,0.08423410076887108,False
+A Coruña,Huelva,Sin referencia,0.8693828528568828,False
+A Coruña,Huesca,AP-71,34.55028612122689,True
+A Coruña,Huesca,AP-9,9.321407916147633,True
+A Coruña,Huesca,AP-9M,2.244544235839473,True
+A Coruña,Huesca,AP-9 M,0.7268794366540272,False
+A Coruña,Huesca,AP-9FS,0.2189863288518078,False
+A Coruña,Huesca,AP-15,0.41590928162812707,False
+A Coruña,Huesca,AP-9F,0.08423410076887108,False
+A Coruña,Huesca,Sin referencia,0.4034815482552227,False

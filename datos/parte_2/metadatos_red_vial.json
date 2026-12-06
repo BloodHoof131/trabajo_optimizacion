@@ -1,0 +1,38 @@
+{
+    "fuente": "https://download.geofabrik.de/europe/spain.html",
+    "licencia": "ODbL 1.0",
+    "fecha_datos": "2026-12-04T21:21:30Z",
+    "archivo_original": "spain-latest.osm.pbf",
+    "tamano_original_bytes": 1509214601,
+    "tipos_carreteras": [
+        "motorway",
+        "motorway_link",
+        "primary",
+        "primary_link",
+        "secondary",
+        "secondary_link",
+        "tertiary",
+        "tertiary_link",
+        "trunk",
+        "trunk_link"
+    ],
+    "vias_examinadas": 18903362,
+    "vias_seleccionadas": 725584,
+    "vias_peaje": 5430,
+    "distribucion_tipos": {
+        "secondary": 135444,
+        "primary": 98726,
+        "tertiary": 275099,
+        "motorway": 45598,
+        "motorway_link": 41303,
+        "primary_link": 17726,
+        "trunk": 61107,
+        "trunk_link": 20758,
+        "tertiary_link": 14710,
+        "secondary_link": 15113
+    },
+    "nodos_necesarios": 7101508,
+    "nodos_guardados": 7101508,
+    "nodos_faltantes": 0,
+    "tiempo_segundos": 2548.534804199997
+}

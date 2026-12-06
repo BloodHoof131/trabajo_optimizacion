@@ -1,0 +1,43 @@
+
+# Entornos virtuales
+.venv/
+.venv_respaldo/
+venv/
+env/
+
+# Archivos temporales de Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Configuracion local
+.vscode/
+.idea/
+.env
+
+# Archivos temporales
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
+
+# Datos geograficos de gran tamano
+*.osm.pbf
+*.pbf
+
+# Red vial sin comprimir
+datos/parte_2/red_vial_nodos.csv
+datos/parte_2/red_vial_vias.jsonl
+
+# Grafo vial intermedio
+datos/parte_2/grafo_vial/
+
+# Cache de consultas OSRM
+datos/parte_2/rutas_osrm/
+
+# Geometrias de trayectos intermedios
+datos/parte_2/trayectos_locales/rutas.jsonl
+
+# Respuestas originales voluminosas
+datos/parte_2/respuesta_overpass_peajes.json
