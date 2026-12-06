@@ -199,7 +199,10 @@ def algoritmo_genetico_tsp(
         costos[indice_mejor]
     )
 
+    # Inicializacion de los historiales.
     historial_costos = [mejor_costo]
+
+    historial_rutas = [mejor_ruta.copy()]
 
     historial_evaluaciones = [
         evaluaciones
@@ -294,6 +297,11 @@ def algoritmo_genetico_tsp(
 
         generaciones += 1
 
+        # Registrar la evolucion de la mejor solucion.
+        historial_rutas.append(
+            mejor_ruta.copy()
+        )
+
         historial_costos.append(
             mejor_costo
         )
@@ -302,11 +310,19 @@ def algoritmo_genetico_tsp(
             evaluaciones
         )
 
+    # Verificar la consistencia de los historiales.
+    assert (
+        len(historial_rutas)
+        == len(historial_costos)
+        == len(historial_evaluaciones)
+    ), "Los historiales tienen longitudes diferentes"
+
     return {
         "mejor_ruta": mejor_ruta,
         "mejor_costo": mejor_costo,
         "historial_costos": historial_costos,
         "historial_evaluaciones": historial_evaluaciones,
+        "historial_rutas": historial_rutas,
         "evaluaciones_funcion": evaluaciones,
         "generaciones": generaciones
     }

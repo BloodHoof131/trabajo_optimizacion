@@ -57,17 +57,13 @@ def parte_1():
 
 def parte_2():
 
-    ejecutar_modulo(
-        "parte_2.experimentos"
-    )
+    ejecutar_modulo("parte_2.experimentos")
 
-    ejecutar_modulo(
-        "parte_2.sensibilidad"
-    )
+    ejecutar_modulo("parte_2.sensibilidad")
 
-    ejecutar_modulo(
-        "parte_2.visualizaciones"
-    )
+    ejecutar_modulo("parte_2.visualizaciones")
+
+    ejecutar_modulo("parte_2.generar_animaciones")
 
 
 def demo():

@@ -1,4 +1,3 @@
-
 # Optimización numérica, metaheurística y combinatoria
 
 ## Información académica
@@ -230,6 +229,7 @@ trabajo_optimizacion/
 |   |-- experimentos.py
 |   |-- sensibilidad.py
 |   |-- visualizaciones.py
+|   |-- generar_animaciones.py
 |   |-- Scripts de procesamiento y validacion vial
 |
 |-- datos/
@@ -241,6 +241,7 @@ trabajo_optimizacion/
 |
 |-- animaciones/
     |-- parte_1/
+    |-- parte_2/
 ```
 
 ## Instalación
@@ -337,7 +338,7 @@ py main.py sensibilidad
 py main.py --help
 ```
 
-Los experimentos completos pueden requerir un tiempo considerable, dependiendo de las características del equipo.
+Los experimentos completos pueden requerir un tiempo considerable, dependiendo de las características del equipo. Los módulos de experimentos y sensibilidad del TSP reutilizan ejecuciones guardadas cuando están disponibles. Para repetirlas desde cero, respalde y retire previamente los directorios de resultados correspondientes.
 
 ## Configuración de parámetros
 
@@ -413,19 +414,44 @@ Por lo tanto, las diferencias entre ambos escenarios no pueden atribuirse exclus
 
 ## Animaciones
 
-Las animaciones permiten observar la evolución de las soluciones durante el proceso de optimización.
+Las animaciones permiten observar la evolución de las mejores soluciones durante la optimización.
 
-Se generan mediante:
+### Parte 1. Optimización numérica
 
 ```cmd
 py -m parte_1.generar_animaciones
 ```
 
-Se almacenan en:
+Se almacenan en `animaciones/parte_1/`. Se incluyen animaciones del descenso de gradiente y PSO sobre Rosenbrock y Rastrigin en dos dimensiones.
 
-```text
-animaciones/parte_1/
+### Parte 2. Problema del viajero (TSP)
+
+```cmd
+py -m parte_2.generar_animaciones
 ```
+
+Se almacenan en `animaciones/parte_2/`:
+
+| Archivo | Semilla | Evaluaciones | Fotogramas | Costo final |
+|---|---:|---:|---:|---:|
+| `evolucion_genetico.gif` | 42 | 50.000 | 78 | 2.223,29 € |
+| `evolucion_aco.gif` | 42 | 50.000 | 10 | 2.278,49 € |
+
+![Evolución del algoritmo genético](animaciones/parte_2/evolucion_genetico.gif)
+
+![Evolución de la colonia de hormigas](animaciones/parte_2/evolucion_aco.gif)
+
+Los GIF muestran las mejoras registradas durante una ejecución de cada algoritmo, con un máximo de 120 fotogramas y una velocidad de 4 fotogramas por segundo. Se comprueba la validez de las rutas, la consistencia de los costos y el cumplimiento del presupuesto.
+
+La cartografía de Natural Earth, a escala 1:50 millones, se almacena en `datos/parte_2/paises.geojson`. La generación de los GIF no requiere conexión a internet si este archivo y las matrices están disponibles localmente.
+
+Si falta el archivo cartográfico, puede descargarse desde la raíz del proyecto:
+
+```cmd
+curl -L --fail -o datos\parte_2\paises.geojson https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_50m_admin_0_countries.geojson
+```
+
+Las líneas representan el orden de visita de las capitales, no el trazado exacto de las carreteras. Los costos se calculan con la red vial local, los tiempos calibrados y los peajes estimados. Los resultados de estas dos ejecuciones ilustrativas no sustituyen la comparación estadística de 30 semillas por algoritmo.
 
 ## Mapas interactivos
 
@@ -460,7 +486,7 @@ Las líneas representan el orden de visita de las ciudades y no la geometría ex
 
 Los experimentos utilizan semillas aleatorias documentadas y presupuestos computacionales definidos.
 
-Las matrices necesarias para ejecutar el TSP se almacenan localmente:
+Las matrices y los datos complementarios del TSP se almacenan localmente:
 
 ```text
 datos/parte_2/coordenadas.csv
@@ -471,6 +497,8 @@ datos/parte_2/trayectos_locales/distancias_km.csv
 datos/parte_2/trayectos_locales/tiempos_horas.csv
 datos/parte_2/trayectos_locales/tiempos_horas_calibrados.csv
 datos/parte_2/costos_eur.csv
+datos/parte_2/asignacion_tramos_peajes_final.csv
+datos/parte_2/paises.geojson
 ```
 
 Los experimentos de optimización no requieren consultas a servicios externos.
@@ -496,6 +524,8 @@ proyecto original.
 - Tiempo de ejecución: 12.73 segundos.
 - Tiempo máximo permitido: 120 segundos.
 - Resultado: satisfactorio.
+
+Esta prueba se realizó en un directorio independiente del mismo computador, antes de incorporar las animaciones geográficas del TSP. Queda pendiente verificar la versión final mediante una clonación limpia en otro computador.
 
 
 ## Reconstrucción de la red vial
@@ -540,6 +570,9 @@ Esta tabla debe corresponder a la misma red vial y a los mismos identificadores 
 - Toyota España: https://www.toyota.es/
 - Ministerio para la Transición Ecológica y el Reto Demográfico: https://www.miteco.gob.es/
 - Boletín Oficial del Estado: https://www.boe.es/
+- Natural Earth (cartografía 1:50 millones): https://www.naturalearthdata.com/
+
+Los datos cartográficos de Natural Earth son de dominio público.
 
 Los datos cartográficos de OpenStreetMap se encuentran sujetos a la licencia Open Database License (ODbL).
 
@@ -578,7 +611,7 @@ Durante el desarrollo se utilizaron herramientas de inteligencia artificial como
 
 Las propuestas generadas por IA se sometieron a verificaciones matemáticas, pruebas de código y comparaciones experimentales.
 
-Los errores identificados, sus evidencias y las correcciones se documentan en la sección Cacería de la alucinación del informe técnico.
+Los errores identificados, sus evidencias y las correcciones se documentarán en la sección Cacería de la alucinación del informe técnico.
 
 ## Autor
 

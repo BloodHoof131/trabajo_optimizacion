@@ -175,6 +175,7 @@ def construir_rutas_vectorizadas(
 
     return rutas
 
+
 def actualizar_feromonas(
     feromonas,
     rutas,
@@ -314,7 +315,10 @@ def colonia_hormigas_tsp(
 
     mejor_costo = np.inf
 
+    # Inicializacion de los historiales.
     historial_costos = []
+
+    historial_rutas = []
 
     historial_evaluaciones = []
 
@@ -322,7 +326,6 @@ def colonia_hormigas_tsp(
 
     iteraciones = 0
 
-    
     while evaluaciones < presupuesto_maximo:
 
         hormigas_actuales = min(
@@ -382,6 +385,11 @@ def colonia_hormigas_tsp(
 
         iteraciones += 1
 
+        # Registrar la evolucion de la mejor solucion.
+        historial_rutas.append(
+            mejor_ruta.copy()
+        )
+
         historial_costos.append(
             mejor_costo
         )
@@ -390,11 +398,19 @@ def colonia_hormigas_tsp(
             evaluaciones
         )
 
+    # Verificar la consistencia de los historiales.
+    assert (
+        len(historial_rutas)
+        == len(historial_costos)
+        == len(historial_evaluaciones)
+    ), "Los historiales tienen longitudes diferentes"
+
     return {
         "mejor_ruta": mejor_ruta,
         "mejor_costo": mejor_costo,
         "historial_costos": historial_costos,
         "historial_evaluaciones": historial_evaluaciones,
+        "historial_rutas": historial_rutas,
         "evaluaciones_funcion": evaluaciones,
         "iteraciones": iteraciones
     }
