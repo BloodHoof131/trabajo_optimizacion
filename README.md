@@ -479,6 +479,25 @@ Los tiempos de ejecución pueden variar dependiendo del hardware y del sistema o
 
 Los archivos intermedios de gran tamaño de la red vial se excluyen mediante .gitignore.
 
+
+### Verificación de reproducibilidad
+
+Se realizó una clonación limpia del repositorio en un
+directorio independiente, creando un nuevo entorno virtual
+e instalando las dependencias desde requirements.txt.
+
+La demostración rápida reprodujo los resultados del
+proyecto original.
+
+- Sistema operativo: Windows 10.
+- Procesador: AMD A10-9600P.
+- Memoria RAM: 12 GB.
+- Python: 3.14.4.
+- Tiempo de ejecución: 12.73 segundos.
+- Tiempo máximo permitido: 120 segundos.
+- Resultado: satisfactorio.
+
+
 ## Reconstrucción de la red vial
 
 Este procedimiento es opcional para ejecutar los experimentos de optimización.
