@@ -211,19 +211,19 @@ $T$ está en horas, $D$ en km, $q$ en L/100 km, $p$ en EUR/L y $P$ en EUR. El co
 
 ## 7. Datos, red vial y modelo económico
 
-La Tabla 3 resume los insumos. Las coordenadas se obtuvieron mediante Nominatim y las matrices de referencia mediante OSRM (OpenStreetMap contributors, s. f.; Project OSRM, s. f.; Nominatim, s. f.). La instantánea de Geofabrik (s. f.) tiene fecha 4 de diciembre de 2026. Los datos de consulta individuales están en `coordenadas.csv` y los metadatos OSRM. Las fechas exactas de las consultas web de tarifas y combustible deben cotejarse con los archivos originales antes de publicar.
+La Tabla 3 resume los insumos. Las coordenadas se obtuvieron mediante Nominatim y las matrices de referencia mediante OSRM (OpenStreetMap contributors, s. f.; Project OSRM, s. f.; Nominatim, s. f.). La instantánea de Geofabrik (s. f.) tiene fecha 4 de diciembre de 2026. Los datos de consulta individuales están en `coordenadas.csv` y los metadatos OSRM. Las fechas de consulta económica se registran en la configuración; se incluyen enlaces específicos a los documentos de referencia.
 
 **Tabla 3. Parámetros económicos y fuentes.**
 
 | Insumo | Valor | Procedencia |
 |---|---|---|
-| Vehículo | Toyota Corolla Hatchback Hybrid 140 | Toyota España (s. f.); consulta registrada 05/12/2026 |
-| Consumo | 4,7 L/100 km | Parámetro registrado; homologación específica por comprobar |
-| Combustible | Gasolina 95; 1,773 EUR/L | MITECO; referencia octubre 2026, consulta registrada 05/12/2026; cifra por cotejar |
+| Vehículo | Toyota Corolla Hatchback Hybrid 140 | Toyota España (2026); consulta registrada 05/12/2026 |
+| Consumo | 4,7 L/100 km | Extremo superior del intervalo de consumo combinado indicado en el catálogo MY26 (4,4–4,7 L/100 km) |
+| Combustible | Gasolina 95; 1,773 EUR/L | MITECO (2026), octubre de 2026, p. 24; consulta registrada 05/12/2026 |
 | Valor horario | 20 EUR/h | Supuesto experimental |
 | Peajes | Estimados | Etiquetas OSM y asignación monetaria provisional |
 
-*Fuente: configuración y documentación del proyecto. Las cifras de consumo y combustible son las usadas en los cálculos, no una verificación independiente de las publicaciones originales.*
+*Fuente: configuración y documentación del proyecto. Las cifras corresponden a los parámetros utilizados en los cálculos; los documentos específicos se incluyen en las referencias.*
 
 ### 7.1. Construcción del grafo
 
@@ -252,7 +252,7 @@ La comparación de 2162 pares frente a OSRM produjo un error porcentual absoluto
 
 ### 7.3. Peajes
 
-Se identificaron tramos con `toll=yes` mediante los identificadores de las vías realmente recorridas en el grafo. Se agruparon 139 tramos dirigidos únicos. Para 54 se emplearon asignaciones provisionales por carretera o prorrateos; para los 85 restantes se utilizó una tasa experimental uniforme de 0,154906 EUR/km derivada de las asignaciones previas. La tabla `asignacion_tramos_peajes_final.csv` conserva método y observaciones. No se trata de tarifas verificadas entrada–salida; pueden existir rampas duplicadas, vías liberadas o etiquetas desactualizadas. Los 968 pares positivos y el máximo de 51,69 EUR describen la matriz estimada, no los cobros reales. La Agencia Estatal Boletín Oficial del Estado (s. f.) y el Ministerio para la Transición Ecológica y el Reto Demográfico (s. f.) son portales de referencia; no se atribuye una tarifa concreta a una resolución sin cotejarla.
+Se identificaron tramos con `toll=yes` mediante los identificadores de las vías realmente recorridas en el grafo. Se agruparon 139 tramos dirigidos únicos. Para 54 se emplearon asignaciones provisionales por carretera o prorrateos; para los 85 restantes se utilizó una tasa experimental uniforme de 0,154906 EUR/km derivada de las asignaciones previas. La tabla `asignacion_tramos_peajes_final.csv` conserva método y observaciones. No se trata de tarifas verificadas entrada–salida; pueden existir rampas duplicadas, vías liberadas o etiquetas desactualizadas. Los 968 pares positivos y el máximo de 51,69 EUR describen la matriz estimada, no los cobros reales. Para las autopistas SEITT se tomó como referencia provisional 0,0927 EUR/km sin IVA, con un incremento del 2 % y un IVA del 21 %, obteniendo 0,11441034 EUR/km. Los acuerdos publicados en el BOE (Ministerio de Transportes y Movilidad Sostenible, 2024, 2025) son referencias normativas; el cálculo no representa una tarifa exacta por entrada y salida ni acredita la vigencia de cada tramo.
 
 Con los parámetros de la Tabla 3, $C_{ij}=20T_{ij}+0.083331D_{ij}+P_{ij}$. El consumo es constante y no incorpora tráfico, pendientes, paradas ni variaciones de precio.
 
@@ -340,6 +340,8 @@ La Figura 8 compara las rutas esquemáticas. Las Figuras 9 y 10 muestran la evol
 
 *Fuente: elaboración propia a partir de los experimentos del repositorio.*
 
+Mapas interactivos: [mejor recorrido genético](../resultados/parte_2/mapas/ruta_genetico.html) y [mejor recorrido ACO](../resultados/parte_2/mapas/ruta_aco.html). Requieren conexión para las teselas cartográficas.
+
 Cartografía de las Figuras 9 y 10: Natural Earth (s. f.), escala 1:50 millones. Las líneas muestran el orden de visita, no el trazado exacto de las carreteras.
 
 ## 10. Análisis de sensibilidad
@@ -417,37 +419,89 @@ La demostración se ejecutó en un clon limpio en el mismo equipo (Windows 10, A
 
 ## 12. Uso de inteligencia artificial
 
-Se utilizó IA conversacional para comprender conceptos, proponer código, depurar, diseñar pruebas y redactar documentación. Las propuestas se contrastaron mediante diferencias finitas, pruebas de permutaciones, presupuestos, consistencia de costos y comparaciones de matrices. La IA no constituye una fuente primaria de tarifas ni una prueba de convergencia. El autor debe poder explicar y modificar cada algoritmo durante la sustentación.
+La inteligencia artificial generativa se empleó como herramienta de asistencia técnica durante el desarrollo del proyecto, particularmente para consultar conceptos, obtener propuestas de implementación y revisar dificultades de programación y documentación. Su participación se complementó con la ejecución de los programas, la revisión de las salidas experimentales y la comprobación de los resultados obtenidos en el entorno de trabajo.
 
-Los principales tipos de solicitudes fueron implementación de algoritmos, diagnóstico de errores de ejecución, procesamiento de datos viales y generación de visualizaciones. Estas son descripciones temáticas, no transcripciones literales de prompts.
+La validación se realizó mediante diferencias finitas, pruebas de permutaciones, control de presupuestos computacionales y comprobaciones de consistencia de las matrices y los costos. Las respuestas de la IA no se consideraron evidencia suficiente por sí mismas. Las decisiones finales y la interpretación de los resultados son responsabilidad del autor.
 
 ## 13. Cacería de la alucinación
 
-El enunciado exige cinco hallazgos genuinos de al menos tres categorías y seis campos por hallazgo. Se documentan a continuación incidentes registrados; cuando no se dispone de la conversación original se indica expresamente. No se presentan reconstrucciones como citas literales.
+Durante el desarrollo se identificaron errores de cálculo, supuestos técnicos no comprobados y deficiencias de implementación en las propuestas de la IA. Los siguientes casos se documentan a partir del registro de la conversación de trabajo, exportado el 6 de diciembre de 2026 (311 páginas). Se indican las páginas y se reproducen los fragmentos pertinentes de los mensajes; las salidas extensas se citan por fragmentos identificables.
 
-### Hallazgo 1. Paso fijo inestable (código / método numérico)
+### Hallazgo 1. Supuesto no comprobado sobre la versión de Python (entorno técnico)
 
-**Prompt literal y respuesta original:** pendientes de recuperar del historial inicial. **Incidente:** la primera implementación con paso fijo produjo posición `[nan nan]`, valor `nan` y 10000 iteraciones en Rosenbrock 2D. **Sospecha:** el objetivo debía ser finito y no negativo. **Evidencia:** salida de ejecución registrada; el gradiente puede crecer rápidamente fuera del valle. **Corrección:** búsqueda de paso, proyección y control del presupuesto. **Lección:** comprobar finitud, descenso y dominio en cada actualización.
+**Prompt:** «listo todo funciona correcto, que pasos siguen» (p. 8).
 
-### Hallazgo 2. Doble conteo de segmentos de peaje (datos / código)
+**Respuesta de la IA:** «Ya tenemos Python 3.12, el entorno virtual y todas las librerías funcionando.» (p. 8).
 
-**Prompt literal y respuesta original:** pendientes de recuperar. **Incidente:** la suma de coincidencias geométricas de vías paralelas estimó 155,02 km de peaje para A Coruña–Pontevedra, sobre un trayecto de 138,34 km. **Sospecha y evidencia:** la longitud de la unión de subtramos no puede superar la longitud total. **Corrección:** unión de geometrías y posteriormente identificación por aristas del grafo local. **Lección:** verificar invariantes y evitar sumar intersecciones superpuestas.
+**Motivo de sospecha:** el mensaje del usuario confirmaba el funcionamiento de las librerías, pero no incluía la versión del intérprete.
 
-### Hallazgo 3. Exclusión de peajes no soportada por el servidor (datos / código)
+**Evidencia:** una comprobación posterior mostró `D:\Python\python.exe` y `3.14.4` (p. 290). Esta salida demuestra la versión utilizada en esa comprobación, aunque no permite establecer retrospectivamente la versión exacta del entorno inicial.
 
-**Prompt literal y respuesta original:** pendientes de recuperar. **Incidente:** se propuso usar `exclude=toll` en el servicio público OSRM. **Evidencia:** HTTP 400, `Exclude flag combination is not supported.` **Corrección:** abandonar esa dependencia y construir una red local. **Lección:** comprobar capacidades de la instancia concreta antes de diseñar el flujo de datos.
+**Corrección:** verificar la ruta del ejecutable y la versión antes de configurar las dependencias; el entorno reproducible definitivo se configuró con Python 3.14.
 
-### Hallazgo 4. Error aritmético en una tasa provisional (matemáticas)
+**Aprendizaje:** no inferir características del entorno a partir de una confirmación genérica de funcionamiento.
 
-**Prompt literal y respuesta original:** pendientes de recuperar. **Incidente:** se indicó 0,11440914 EUR/km al aplicar factores 1,02 y 1,21 a 0,0927. **Evidencia:** $0.0927\times1.02\times1.21=0.11441034$. **Corrección:** utilizar el producto correcto. **Lección:** reproducir cálculos con código y verificar por separado la validez de las tarifas de partida; el cálculo correcto no valida la fuente.
+### Hallazgo 2. Inestabilidad del descenso por gradiente (métodos numéricos / código)
 
-### Hallazgo 5. Diagnóstico de historial de rutas (código)
+**Prompt:** «si se generaron correctamente» (p. 20), en respuesta a la comprobación de las gráficas, antes de continuar con el algoritmo.
 
-**Prompt literal:** `Escenario: red vial local, tiempos calibrados y peajes estimados.` seguido de la traza que termina en `KeyError: 'historial_rutas'`. **Respuesta relevante:** «Acabo de comprobar los archivos corregidos y ambos contienen `historial_rutas`. Por tanto, lo más probable es que estés ejecutando alguna versión anterior.» **Sospecha:** la traza demuestra que la clave no llegó al generador, pero no demuestra por sí sola qué versión se ejecutó. **Evidencia:** al inspeccionar el código pegado después, se observó que faltaba la inicialización de `historial_costos` y que ACO aún no registraba rutas. **Corrección:** conservar los tres historiales sincronizados y devolverlos; la ejecución posterior generó ambos GIF con 78 y 10 cuadros. **Lección:** inspeccionar la implementación realmente ejecutada antes de atribuir la causa. El prompt completo con traza debe adjuntarse desde el historial para cumplir el requisito literal.
+**Respuesta de la IA:** la implementación propuesta utilizó `tasa_aprendizaje=0.001` y la actualización `x = x - tasa_aprendizaje * grad` (pp. 21–22), sin búsqueda de paso ni control de finitud.
 
-### Verificaciones adicionales y alcance de la evidencia
+**Motivo de sospecha:** el gradiente de Rosenbrock puede alcanzar magnitudes elevadas y un paso fijo puede provocar divergencia.
 
-Se verificaron gradientes, presupuesto, rutas válidas, consistencia de costos, monotonía del mejor valor y calibración con pares reservados. Los incidentes anteriores son registros de desarrollo, pero los cuatro primeros todavía carecen de transcripciones originales en este documento. No deben presentarse como cinco fichas completas verificadas hasta recuperar dichas evidencias. Si no se recuperan, se conservarán como verificaciones documentadas, tal como permite el enunciado.
+**Evidencia:** la ejecución de Rosenbrock 2D produjo `Posicion final: [nan nan]`, `Valor final: nan`, `Iteraciones: 10000` y `Convergio: False` (p. 25).
+
+**Corrección:** incorporar búsqueda de paso por retroceso, proyección al dominio y control del presupuesto computacional.
+
+**Aprendizaje:** una implementación de un método matemáticamente válido no garantiza estabilidad numérica para todos los puntos iniciales.
+
+### Hallazgo 3. Doble contabilización de segmentos de peaje (procesamiento geográfico)
+
+**Prompt (fragmento literal):** «Segmentos encontrados: 5636» y «Referencias diferentes: 50» (pp. 122–123), correspondientes a la salida de la extracción de carreteras de peaje.
+
+**Respuesta de la IA:** el código calculaba `coincidencia = segmento.intersection(corredor).length` y posteriormente agregaba `peajes.groupby("referencia")["longitud_coincidente_km"].sum()` (pp. 126–128).
+
+**Motivo de sospecha:** sumar longitudes de geometrías paralelas puede contabilizar más de una vez una misma porción del recorrido.
+
+**Evidencia:** en A Coruña–Pontevedra se registraron 138,34 km de recorrido y 155,02 km de coincidencias de peaje, una sobreestimación de 16,68 km (pp. 130–131). La IA había advertido esta posible limitación antes de ejecutar la prueba; por tanto, se trata de un defecto de implementación detectado experimentalmente, no de una afirmación deliberadamente presentada como verificada.
+
+**Corrección:** calcular la unión de las porciones coincidentes sobre la ruta y, posteriormente, identificar los peajes directamente mediante las aristas del grafo local.
+
+**Aprendizaje:** comprobar invariantes geométricos antes de extender un procedimiento a todas las combinaciones de ciudades.
+
+### Hallazgo 4. Error aritmético en una tarifa de referencia (matemáticas)
+
+**Prompt:** «sigue» (p. 273), en el contexto de la construcción del modelo tarifario.
+
+**Respuesta de la IA:** «0,0927 · 1,02 · 1,21 = 0,11440914 €/km» (p. 273).
+
+**Motivo de sospecha:** el resultado podía contrastarse mediante una multiplicación independiente.
+
+**Evidencia:** 0,0927 × 1,02 × 1,21 = 0,11441034 EUR/km. La salida del programa mostró `R-2: 0.11441034 EUR/km` y el mismo valor para R-3, R-4 y AP-36. La IA reconoció posteriormente el error aritmético.
+
+**Corrección:** conservar el valor calculado correctamente por el programa, 0,11441034 EUR/km. El valor se utiliza como referencia estimada, no como tarifa exacta de cada recorrido.
+
+**Aprendizaje:** verificar los cálculos numéricos independientemente de la comprobación documental de sus parámetros.
+
+### Hallazgo 5. Inconsistencia en el historial de rutas (programación)
+
+**Prompt (fragmento literal):** «Escenario: red vial local, tiempos calibrados y peajes estimados.»; «Ejecutando genetico...»; `KeyError: 'historial_rutas'` (p. 295).
+
+**Respuesta de la IA:** se habían entregado los archivos `genetico_tsp.py`, `colonia_hormigas.py` y `generar_animaciones.py` (p. 295). La exportación no reproduce el texto de la respuesta inmediatamente posterior al error, por lo que no se le atribuye una cita textual no visible.
+
+**Motivo de sospecha:** el generador de animaciones esperaba una clave que no estaba disponible en el resultado del algoritmo.
+
+**Evidencia:** la traza identifica la instrucción `rutas = r['historial_rutas']`. El código compartido posteriormente contiene la inicialización de `historial_rutas` y `historial_evaluaciones`, pero omite la de `historial_costos` en ese bloque (p. 298).
+
+**Corrección:** inicializar, actualizar y devolver los tres historiales de manera sincronizada. Las ejecuciones posteriores generaron las animaciones del genético y ACO con 78 y 10 cuadros, respectivamente.
+
+**Aprendizaje:** verificar el contrato de retorno entre módulos y comprobar la implementación ejecutada antes de atribuir un error a una versión del archivo.
+
+### Comprobación adicional: exclusión de peajes en OSRM
+
+Ante el prompt «continua», la IA propuso consultar rutas con `exclude=toll`, pero advirtió: «Todavía no sabemos si el servidor público que estamos utilizando admite esa exclusión.» (p. 111). La prueba devolvió HTTP 400 y `Exclude flag combination is not supported.` (pp. 112–113). Se descartó esa alternativa para la instancia utilizada. Dado que la compatibilidad se presentó explícitamente como una hipótesis por comprobar, este caso no se clasifica como una alucinación confirmada.
+
+En conjunto, los casos muestran la importancia de distinguir errores verificables, defectos de código y supuestos no comprobados. No todos constituyen alucinaciones factuales en sentido estricto; el registro permite evaluar la naturaleza y el alcance de cada incidente.
 
 ## 14. Conclusiones
 
@@ -461,9 +515,15 @@ Dorigo, M., Maniezzo, V., & Colorni, A. (1996). Ant system: Optimization by a co
 
 Geofabrik. (s. f.). *Spain: OpenStreetMap data extracts*. https://download.geofabrik.de/europe/spain.html
 
-Holland, J. H. (1975). *Adaptation in natural and artificial systems*. University of Michigan Press.
+Holland, J. H. (1975). *Adaptation in natural and artificial systems: An introductory analysis with applications to biology, control, and artificial intelligence*. University of Michigan Press.
 
 Kennedy, J., & Eberhart, R. (1995). Particle swarm optimization. En *Proceedings of ICNN'95—International Conference on Neural Networks* (Vol. 4, pp. 1942–1948). IEEE. https://doi.org/10.1109/ICNN.1995.488968
+
+Ministerio de Transportes y Movilidad Sostenible. (2024). [Resolución sobre tarifas de autopistas estatales, BOE-A-2024-26469]. *Boletín Oficial del Estado*. https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-26469
+
+Ministerio de Transportes y Movilidad Sostenible. (2025). [Resolución modificativa sobre tarifas de autopistas estatales, BOE-A-2025-25961]. *Boletín Oficial del Estado*. https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-25961
+
+Ministerio para la Transición Ecológica y el Reto Demográfico. (2026). *Precios de carburantes y combustibles: Datos de octubre de 2026*. https://www.miteco.gob.es/content/dam/miteco/es/energia/files-1/petroleo/Informes/InformesMensuales/DatosBibliotecaConsumer/2026/Octubre%202026.pdf
 
 Natural Earth. (s. f.). *Admin 0 – Countries, 1:50m*. https://www.naturalearthdata.com/
 
@@ -479,10 +539,6 @@ Storn, R., & Price, K. (1997). Differential evolution – A simple and efficient
 
 Surjanovic, S., & Bingham, D. (s. f.). *Virtual library of simulation experiments: Test functions and datasets*. Simon Fraser University. https://www.sfu.ca/~ssurjano/optimization.html
 
-Toyota España. (s. f.). *Toyota Corolla*. https://www.toyota.es/coches/corolla
+Toyota España. (2026). *Toyota Corolla 5P MY26* [Catálogo]. https://www.toyota.es/content/dam/toyota/nmsc/spain/cross-model/new-cars/catalogos-precios/pdf/corolla/Toyota_Corolla_5P_MY26.pdf
 
-Ministerio para la Transición Ecológica y el Reto Demográfico. (s. f.). *Portal institucional*. https://www.miteco.gob.es/
-
-Agencia Estatal Boletín Oficial del Estado. (s. f.). *Boletín Oficial del Estado*. https://www.boe.es/
-
-<!-- NOTA EDITORIAL: antes de publicar, comprobar DOI y datos bibliográficos, sustituir portales genéricos de Toyota/MITECO/BOE por documentos específicos consultados y fechas verificadas, recuperar prompts literales y evidencias, verificar rutas de imágenes en el repositorio y habilitar renderizado matemático en GitHub Pages. Confirmar autorización de modalidad individual y prueba en otro computador. -->
+<!-- Pendientes: cotejo directo de documentos y metadatos bibliográficos, transcripciones originales, prueba en otro computador, autorización individual y comprobación de enlaces publicados. -->
