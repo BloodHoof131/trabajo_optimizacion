@@ -16,11 +16,11 @@ __pycache__/
 .idea/
 .env
 
-# Archivos temporales
-*.tmp
-*.log
-.DS_Store
-Thumbs.db
+# Archivos temporales de Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
 
 # Datos geograficos de gran tamano
 *.osm.pbf
@@ -41,3 +41,4 @@ datos/parte_2/trayectos_locales/rutas.jsonl
 
 # Respuestas originales voluminosas
 datos/parte_2/respuesta_overpass_peajes.json
+
