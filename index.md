@@ -26,3 +26,7 @@ Universidad Nacional de Colombia – Sede Medellín
 ### Colonia de hormigas
 
 ![Colonia de hormigas](animaciones/parte_2/evolucion_aco.gif)
+
+## Video de presentación
+
+[Ver video narrado del Trabajo 1 en Google Drive](https://drive.google.com/file/d/1nhvxxL4m_6ja5w4PAM8WpLjLtiDfEOzu/view?usp=drive_link)
